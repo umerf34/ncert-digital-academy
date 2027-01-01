@@ -1,0 +1,1142 @@
+{
+  "id": "C8-MATH-P1-CH01",
+  "class": 8,
+  "subject": "Mathematics",
+  "title": "A Square and a Cube",
+  "ncert_book": "Ganita Prakash — Textbook of Mathematics for Grade 8, Part I",
+  "ncert_chapter_no": 1,
+  "part": "I",
+  "pilot": true,
+  "objectives": [
+    "Recognise square and cube numbers and the patterns they follow.",
+    "Decide whether a number is a perfect square or a perfect cube using prime factors.",
+    "Find and estimate square roots and cube roots.",
+    "Use squares and cubes in area and volume problems."
+  ],
+  "prerequisites": [
+    "Multiplication tables up to 20.",
+    "Factors, multiples and prime numbers.",
+    "Area of a square and volume of a cube."
+  ],
+  "learn_html": "<p>A square number is formed when an integer is multiplied by itself. We write 7 × 7 = 7<sup>2</sup> = 49. Squares of natural numbers are called <strong>perfect squares</strong>: 1, 4, 9, 16, 25, …</p><p>A cube number is formed when an integer is multiplied by itself three times. We write 4 × 4 × 4 = 4<sup>3</sup> = 64. Perfect cubes begin 1, 8, 27, 64, 125, …</p><h3>Why squares have an odd number of factors</h3><p>Factors usually come in pairs. In 36 = 6 × 6 the middle factor is repeated, so 36 has an odd count of factors. Only square numbers have this property. This idea explains the locker puzzle: a locker is toggled once for each factor, so only square-numbered lockers stay open.</p><h3>Units digits of squares</h3><p>A perfect square can end only with 0, 1, 4, 5, 6 or 9. If a number ends with 2, 3, 7 or 8, it is definitely not a square. Ending with 0, 1, 4, 5, 6 or 9 does not prove that the number is a square. For example, 26 ends with 6 but is not a square.</p><p>A square can end only with an even number of zeros. If a number ends with three zeros, its square ends with six zeros.</p><h3>Odd numbers and squares</h3><div class='formula'>1 + 3 + 5 + … + (2n − 1) = n<sup>2</sup></div><p>The difference of consecutive squares is the next odd number: (n + 1)<sup>2</sup> − n<sup>2</sup> = 2n + 1. So if 35<sup>2</sup> = 1225, then 36<sup>2</sup> = 1225 + 71 = 1296, because the 36th odd number is 71.</p><p>Between n<sup>2</sup> and (n + 1)<sup>2</sup> there are 2n whole numbers. Between 16<sup>2</sup> and 17<sup>2</sup> there are 32 numbers.</p><h3>Square roots</h3><p>If y = x<sup>2</sup>, then x is a square root of y. Every positive perfect square has two integer square roots, one positive and one negative. In this class we usually take the positive root, written √y.</p><p>To test a number, write its prime factorisation. If every prime has an even exponent, the number is a perfect square. Pair the factors; the product of one from each pair is the square root.</p><div class='formula'>324 = 2<sup>2</sup> × 3<sup>4</sup> = (2 × 3<sup>2</sup>)<sup>2</sup> = 18<sup>2</sup></div><p>To estimate a root, trap the number between two known squares. For √250: 15<sup>2</sup> = 225 and 16<sup>2</sup> = 256, so √250 is a little less than 16.</p><h3>Cubes</h3><p>A cube of side n units contains n<sup>3</sup> unit cubes. Cubes can end with any digit 0 to 9. The cube of an odd number is odd; the cube of an even number is even. The cube of a 2-digit number has 4, 5 or 6 digits, never 3 digits and never 7 or more.</p><p>The smallest number that is the sum of two positive cubes in two different ways is 1729:</p><div class='formula'>1729 = 1<sup>3</sup> + 12<sup>3</sup> = 9<sup>3</sup> + 10<sup>3</sup></div><p>This is the Hardy–Ramanujan number. Numbers with this property are called taxicab numbers.</p><h3>Cubes and odd numbers</h3><p>Cubes can also be written as sums of consecutive odd numbers:</p><ul><li>1 = 1<sup>3</sup></li><li>3 + 5 = 8 = 2<sup>3</sup></li><li>7 + 9 + 11 = 27 = 3<sup>3</sup></li><li>13 + 15 + 17 + 19 = 64 = 4<sup>3</sup></li></ul><h3>Cube roots</h3><p>If y = x<sup>3</sup>, then x is the cube root of y, written ∛y. In the prime factorisation of a perfect cube, every exponent is a multiple of 3. Group the primes in triplets; the product of one from each triplet is the cube root.</p><div class='formula'>3375 = 3<sup>3</sup> × 5<sup>3</sup> = 15<sup>3</sup>, so ∛3375 = 15</div><h3>A pinch of history</h3><p>Babylonian clay tablets listed squares and cubes for measurement. In Sanskrit, a square was called <em>varga</em> and a cube <em>ghana</em>. The square root was <em>varga-mula</em> and the cube root <em>ghana-mula</em>. The word <em>mula</em> means root, which is why we still say “square root”.</p><h3>Applications</h3><ul><li>Side of a square field = square root of its area.</li><li>Edge of a cube-shaped tank = cube root of its volume.</li><li>Smallest multiplier to make a square or cube: raise each prime exponent to the next even number or next multiple of 3.</li></ul>",
+  "exam_points": [
+    "A square never ends with 2, 3, 7 or 8.",
+    "Even exponents in prime factorisation → perfect square. Multiples of 3 → perfect cube.",
+    "Sum of the first n odd numbers is n².",
+    "There are 2n whole numbers between n² and (n + 1)².",
+    "√(n²) in this chapter means the positive root.",
+    "1729 = 1³ + 12³ = 9³ + 10³."
+  ],
+  "definitions": [
+    {
+      "term": "Square number",
+      "meaning": "A number obtained by multiplying an integer by itself."
+    },
+    {
+      "term": "Perfect square",
+      "meaning": "The square of a natural number."
+    },
+    {
+      "term": "Cube number",
+      "meaning": "A number obtained by multiplying an integer by itself three times."
+    },
+    {
+      "term": "Perfect cube",
+      "meaning": "The cube of a natural number."
+    },
+    {
+      "term": "Square root",
+      "meaning": "A number which, multiplied by itself, gives the original number."
+    },
+    {
+      "term": "Cube root",
+      "meaning": "A number which, used as a factor three times, gives the original number."
+    },
+    {
+      "term": "Taxicab number",
+      "meaning": "A number that can be written as a sum of two positive cubes in two different ways."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Square",
+      "expr": "n² = n × n"
+    },
+    {
+      "name": "Cube",
+      "expr": "n³ = n × n × n"
+    },
+    {
+      "name": "Odd-number sum",
+      "expr": "1 + 3 + … + (2n − 1) = n²"
+    },
+    {
+      "name": "Consecutive squares",
+      "expr": "(n + 1)² − n² = 2n + 1"
+    },
+    {
+      "name": "Numbers between squares",
+      "expr": "Between n² and (n+1)² there are 2n natural numbers"
+    },
+    {
+      "name": "Perfect square test",
+      "expr": "Every prime exponent is even"
+    },
+    {
+      "name": "Perfect cube test",
+      "expr": "Every prime exponent is a multiple of 3"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "S-SE-1",
+      "q": "Is 1764 a perfect square? If yes, find its positive square root.",
+      "steps": [
+        "1764 = 2² × 3² × 7².",
+        "Every exponent is even, so 1764 is a perfect square.",
+        "√1764 = 2 × 3 × 7 = 42."
+      ],
+      "answer": "Yes; √1764 = 42",
+      "check": {
+        "type": "square_root",
+        "n": 1764,
+        "root": 42
+      }
+    },
+    {
+      "id": "S-SE-2",
+      "q": "Find the smallest number by which 648 must be multiplied to make a perfect square. Then find the square root of the product.",
+      "steps": [
+        "648 = 2³ × 3⁴.",
+        "The exponent of 2 is odd, so multiply by 2.",
+        "Product = 1296 = 2⁴ × 3⁴ = (2² × 3²)² = 36²."
+      ],
+      "answer": "Multiply by 2; √1296 = 36",
+      "check": {
+        "type": "make_square",
+        "n": 648,
+        "mult": 2,
+        "root": 36
+      }
+    },
+    {
+      "id": "S-SE-3",
+      "q": "Find ∛13824.",
+      "steps": [
+        "13824 = 2⁹ × 3³.",
+        "Each exponent is a multiple of 3.",
+        "∛13824 = 2³ × 3 = 24."
+      ],
+      "answer": "24",
+      "check": {
+        "type": "cube_root",
+        "n": 13824,
+        "root": 24
+      }
+    },
+    {
+      "id": "S-SE-4",
+      "q": "What is the smallest number by which 1323 must be multiplied to make it a perfect cube?",
+      "steps": [
+        "1323 = 3³ × 7².",
+        "The exponent of 7 is 2, so multiply by 7.",
+        "1323 × 7 = 9261 = 21³."
+      ],
+      "answer": "7",
+      "check": {
+        "type": "make_cube",
+        "n": 1323,
+        "mult": 7,
+        "root": 21
+      }
+    },
+    {
+      "id": "S-SE-5",
+      "q": "A square park has area 784 m². Find the length of one side.",
+      "steps": [
+        "Side = √784.",
+        "784 = 2⁴ × 7², so √784 = 2² × 7 = 28."
+      ],
+      "answer": "28 m",
+      "check": {
+        "type": "square_root",
+        "n": 784,
+        "root": 28
+      }
+    },
+    {
+      "id": "S-SE-6",
+      "q": "Estimate √180 to the nearest integer.",
+      "steps": [
+        "13² = 169 and 14² = 196.",
+        "180 is closer to 169 than to 196, but 13.5² = 182.25, so √180 is a little less than 13.5.",
+        "To the nearest integer, √180 ≈ 13."
+      ],
+      "answer": "13",
+      "check": {
+        "type": "estimate_sqrt",
+        "n": 180,
+        "nearest": 13
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "M1",
+      "type": "square_root",
+      "n": 2025,
+      "root": 45
+    },
+    {
+      "id": "M2",
+      "type": "cube_root",
+      "n": 2197,
+      "root": 13
+    },
+    {
+      "id": "M3",
+      "type": "make_square",
+      "n": 9408,
+      "mult": 3,
+      "root": 168
+    },
+    {
+      "id": "M4",
+      "type": "make_cube",
+      "n": 500,
+      "mult": 2,
+      "root": 10
+    },
+    {
+      "id": "M5",
+      "type": "odd_sum",
+      "n": 12,
+      "sum": 144
+    },
+    {
+      "id": "M6",
+      "type": "cube",
+      "n": 15,
+      "value": 3375
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Which of the following is a perfect square?",
+      "options": [
+        "50",
+        "72",
+        "81",
+        "90"
+      ],
+      "answer": 2,
+      "explanation": "9 × 9 = 81."
+    },
+    {
+      "q": "Which of the following is a perfect cube?",
+      "options": [
+        "64",
+        "16",
+        "36",
+        "48"
+      ],
+      "answer": 0,
+      "explanation": "4 × 4 × 4 = 64."
+    },
+    {
+      "q": "A perfect square cannot end with the digit",
+      "options": [
+        "0",
+        "1",
+        "5",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Squares never end with 2, 3, 7 or 8."
+    },
+    {
+      "q": "The square of 15 is",
+      "options": [
+        "30",
+        "125",
+        "225",
+        "215"
+      ],
+      "answer": 2,
+      "explanation": "15 × 15 = 225."
+    },
+    {
+      "q": "The cube of 6 is",
+      "options": [
+        "36",
+        "216",
+        "18",
+        "666"
+      ],
+      "answer": 1,
+      "explanation": "6 × 6 × 6 = 216."
+    },
+    {
+      "q": "The sum of the first 10 odd numbers is",
+      "options": [
+        "20",
+        "50",
+        "100",
+        "110"
+      ],
+      "answer": 2,
+      "explanation": "The sum of the first n odd numbers is n², so 10² = 100."
+    },
+    {
+      "q": "The 12th odd number is",
+      "options": [
+        "12",
+        "23",
+        "24",
+        "25"
+      ],
+      "answer": 1,
+      "explanation": "The nth odd number is 2n − 1, so 24 − 1 = 23."
+    },
+    {
+      "q": "If 20² = 400, then 21² equals",
+      "options": [
+        "400 + 20",
+        "400 + 21",
+        "400 + 41",
+        "400 + 42"
+      ],
+      "answer": 2,
+      "explanation": "21² = 20² + (2×20 + 1) = 400 + 41."
+    },
+    {
+      "q": "How many natural numbers lie between 10² and 11²?",
+      "options": [
+        "10",
+        "19",
+        "20",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "There are 2n numbers between n² and (n+1)², so 20."
+    },
+    {
+      "q": "The positive square root of 144 is",
+      "options": [
+        "11",
+        "12",
+        "14",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "12 × 12 = 144."
+    },
+    {
+      "q": "Every positive perfect square has",
+      "options": [
+        "one integer square root",
+        "two integer square roots",
+        "no integer square root",
+        "three integer square roots"
+      ],
+      "answer": 1,
+      "explanation": "Both +k and −k square to k²."
+    },
+    {
+      "q": "324 = 2² × 3⁴. √324 is",
+      "options": [
+        "16",
+        "18",
+        "36",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "√324 = 2 × 3² = 18."
+    },
+    {
+      "q": "A number is a perfect square if, in its prime factorisation,",
+      "options": [
+        "every exponent is odd",
+        "every exponent is even",
+        "there is only one prime",
+        "the number is even"
+      ],
+      "answer": 1,
+      "explanation": "Even exponents allow the factors to be split into two identical groups."
+    },
+    {
+      "q": "A number is a perfect cube if, in its prime factorisation,",
+      "options": [
+        "every exponent is even",
+        "every exponent is a multiple of 3",
+        "every exponent is 1",
+        "the number ends with 0"
+      ],
+      "answer": 1,
+      "explanation": "Each prime must appear in groups of three."
+    },
+    {
+      "q": "∛729 equals",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "27"
+      ],
+      "answer": 2,
+      "explanation": "9 × 9 × 9 = 729."
+    },
+    {
+      "q": "The cube of an odd number is",
+      "options": [
+        "even",
+        "odd",
+        "a square always",
+        "ending with 2"
+      ],
+      "answer": 1,
+      "explanation": "Odd × odd × odd is odd."
+    },
+    {
+      "q": "The cube of a 2-digit number cannot have",
+      "options": [
+        "4 digits",
+        "5 digits",
+        "6 digits",
+        "3 digits"
+      ],
+      "answer": 3,
+      "explanation": "10³ = 1000, which already has 4 digits."
+    },
+    {
+      "q": "1729 equals",
+      "options": [
+        "1³ + 12³ only",
+        "9³ + 10³ only",
+        "1³ + 12³ and 9³ + 10³",
+        "7³ + 10³"
+      ],
+      "answer": 2,
+      "explanation": "1729 is the Hardy–Ramanujan number: 1 + 1728 = 729 + 1000 = 1729."
+    },
+    {
+      "q": "The side of a square of area 196 cm² is",
+      "options": [
+        "12 cm",
+        "13 cm",
+        "14 cm",
+        "16 cm"
+      ],
+      "answer": 2,
+      "explanation": "√196 = 14 cm."
+    },
+    {
+      "q": "The edge of a cube of volume 512 cm³ is",
+      "options": [
+        "6 cm",
+        "7 cm",
+        "8 cm",
+        "9 cm"
+      ],
+      "answer": 2,
+      "explanation": "8³ = 512."
+    },
+    {
+      "q": "Which number is not a perfect square?",
+      "options": [
+        "1089",
+        "1024",
+        "2025",
+        "2032"
+      ],
+      "answer": 3,
+      "explanation": "2032 ends with 2, so it cannot be a square."
+    },
+    {
+      "q": "The smallest number by which 12 must be multiplied to make a square is",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "12 = 2² × 3, so multiply by 3 to get 36."
+    },
+    {
+      "q": "The smallest number by which 4 must be multiplied to make a cube is",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "4 = 2², so multiply by 2 to get 8 = 2³."
+    },
+    {
+      "q": "√2.25 equals",
+      "options": [
+        "0.15",
+        "1.5",
+        "2.5",
+        "1.25"
+      ],
+      "answer": 1,
+      "explanation": "1.5 × 1.5 = 2.25."
+    },
+    {
+      "q": "The square of an even number is",
+      "options": [
+        "odd",
+        "even",
+        "prime",
+        "ending with 5"
+      ],
+      "answer": 1,
+      "explanation": "Even × even is even."
+    },
+    {
+      "q": "If a number ends with 5, its square ends with",
+      "options": [
+        "0",
+        "5",
+        "25 only written as 5",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Numbers ending with 5 have squares ending with 25, so the units digit is 5."
+    },
+    {
+      "q": "1³ + 2³ + 3³ equals",
+      "options": [
+        "6",
+        "36",
+        "14",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "1 + 8 + 27 = 36, which is also (1+2+3)²."
+    },
+    {
+      "q": "The cube root of 1000 is",
+      "options": [
+        "10",
+        "100",
+        "30",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "10³ = 1000."
+    },
+    {
+      "q": "Between 1 and 100 there are how many perfect squares?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "1² through 10², so 10 squares."
+    },
+    {
+      "q": "The units digit of 17² is",
+      "options": [
+        "1",
+        "7",
+        "9",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "7² = 49, so the units digit is 9."
+    },
+    {
+      "q": "Which statement is true?",
+      "options": [
+        "Every number ending with 6 is a square",
+        "A square can end with 3",
+        "If a number ends with 7 it is not a square",
+        "Cubes cannot end with 8"
+      ],
+      "answer": 2,
+      "explanation": "Ending with 7 rules a square out. Cubes can end with 8, as 2³ = 8."
+    },
+    {
+      "q": "The value of 11³ is",
+      "options": [
+        "121",
+        "1111",
+        "1331",
+        "1221"
+      ],
+      "answer": 2,
+      "explanation": "11 × 11 × 11 = 1331."
+    }
+  ],
+  "test": [
+    {
+      "q": "Which number is a perfect square?",
+      "options": [
+        "200",
+        "225",
+        "250",
+        "275"
+      ],
+      "answer": 1,
+      "explanation": "15² = 225."
+    },
+    {
+      "q": "The sum 1 + 3 + 5 + 7 + 9 equals",
+      "options": [
+        "16",
+        "25",
+        "36",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "Five odd numbers sum to 5² = 25."
+    },
+    {
+      "q": "√576 equals",
+      "options": [
+        "22",
+        "24",
+        "26",
+        "28"
+      ],
+      "answer": 1,
+      "explanation": "24² = 576."
+    },
+    {
+      "q": "∛2197 equals",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "17"
+      ],
+      "answer": 2,
+      "explanation": "13³ = 2197."
+    },
+    {
+      "q": "The smallest multiplier that makes 18 a perfect square is",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "18 = 2 × 3², so multiply by 2 to get 36."
+    },
+    {
+      "q": "A cube number can end with",
+      "options": [
+        "only 0, 1, 8",
+        "any digit from 0 to 9",
+        "only even digits",
+        "never 7"
+      ],
+      "answer": 1,
+      "explanation": "Unlike squares, cubes may end with any digit."
+    },
+    {
+      "q": "How many natural numbers lie between 7² and 8²?",
+      "options": [
+        "7",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "2 × 7 = 14."
+    },
+    {
+      "q": "The edge of a cube whose volume is 729 cm³ is",
+      "options": [
+        "7 cm",
+        "8 cm",
+        "9 cm",
+        "27 cm"
+      ],
+      "answer": 2,
+      "explanation": "9³ = 729."
+    },
+    {
+      "q": "Which is the Hardy–Ramanujan number?",
+      "options": [
+        "1728",
+        "1729",
+        "4104 only",
+        "1000"
+      ],
+      "answer": 1,
+      "explanation": "1729 = 1³ + 12³ = 9³ + 10³."
+    },
+    {
+      "q": "If 35² = 1225, then 36² is",
+      "options": [
+        "1225 + 35",
+        "1225 + 36",
+        "1225 + 71",
+        "1225 + 72"
+      ],
+      "answer": 2,
+      "explanation": "Add the 36th odd number, 71."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "Which of the following is a perfect square?",
+          "options": [
+            "50",
+            "72",
+            "81",
+            "90"
+          ],
+          "answer": 2,
+          "explanation": "9 × 9 = 81."
+        },
+        {
+          "q": "Which of the following is a perfect cube?",
+          "options": [
+            "64",
+            "16",
+            "36",
+            "48"
+          ],
+          "answer": 0,
+          "explanation": "4 × 4 × 4 = 64."
+        },
+        {
+          "q": "A perfect square cannot end with the digit",
+          "options": [
+            "0",
+            "1",
+            "5",
+            "8"
+          ],
+          "answer": 3,
+          "explanation": "Squares never end with 2, 3, 7 or 8."
+        },
+        {
+          "q": "The square of 15 is",
+          "options": [
+            "30",
+            "125",
+            "225",
+            "215"
+          ],
+          "answer": 2,
+          "explanation": "15 × 15 = 225."
+        },
+        {
+          "q": "The cube of 6 is",
+          "options": [
+            "36",
+            "216",
+            "18",
+            "666"
+          ],
+          "answer": 1,
+          "explanation": "6 × 6 × 6 = 216."
+        },
+        {
+          "q": "The sum of the first 10 odd numbers is",
+          "options": [
+            "20",
+            "50",
+            "100",
+            "110"
+          ],
+          "answer": 2,
+          "explanation": "The sum of the first n odd numbers is n², so 10² = 100."
+        }
+      ],
+      "fill": [
+        "The square of 9 is ______.",
+        "The cube of 5 is ______.",
+        "A perfect square cannot end with the digit 2, 3, 7 or ______.",
+        "The positive square root of 64 is ______.",
+        "The cube root of 27 is ______."
+      ],
+      "tf": [
+        "Every number ending with 6 is a perfect square.",
+        "The cube of an odd number is odd.",
+        "1 is both a square and a cube.",
+        "A square can end with exactly three zeros.",
+        "√81 = 9."
+      ],
+      "match": [
+        [
+          "16",
+          "4²"
+        ],
+        [
+          "125",
+          "5³"
+        ],
+        [
+          "√49",
+          "7"
+        ],
+        [
+          "∛8",
+          "2"
+        ]
+      ],
+      "vsa": [
+        "Define a perfect square.",
+        "Write the first five perfect cubes.",
+        "What is the units digit of 14²?",
+        "Find √121."
+      ],
+      "short": [
+        "Why is 26 not a perfect square?",
+        "Show that 1 + 3 + 5 + 7 = 16.",
+        "Find the side of a square of area 81 cm²."
+      ],
+      "long": [
+        "Explain how prime factorisation shows whether a number is a perfect square. Use 324 as your example.",
+        "Describe the pattern of sums of odd numbers that gives square numbers."
+      ],
+      "numerical": [
+        "Find 18².",
+        "Find 7³.",
+        "Find √196."
+      ],
+      "application": [
+        "A square tile has area 225 cm². Find its side."
+      ],
+      "hots": [
+        "How many natural numbers lie between 9² and 10²?"
+      ],
+      "case": [
+        "A locker puzzle opens only lockers whose numbers are squares. (a) Is locker 36 open? (b) Is locker 40 open? (c) Why do square lockers stay open?"
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "The 12th odd number is",
+          "options": [
+            "12",
+            "23",
+            "24",
+            "25"
+          ],
+          "answer": 1,
+          "explanation": "The nth odd number is 2n − 1, so 24 − 1 = 23."
+        },
+        {
+          "q": "If 20² = 400, then 21² equals",
+          "options": [
+            "400 + 20",
+            "400 + 21",
+            "400 + 41",
+            "400 + 42"
+          ],
+          "answer": 2,
+          "explanation": "21² = 20² + (2×20 + 1) = 400 + 41."
+        },
+        {
+          "q": "How many natural numbers lie between 10² and 11²?",
+          "options": [
+            "10",
+            "19",
+            "20",
+            "21"
+          ],
+          "answer": 2,
+          "explanation": "There are 2n numbers between n² and (n+1)², so 20."
+        },
+        {
+          "q": "The positive square root of 144 is",
+          "options": [
+            "11",
+            "12",
+            "14",
+            "16"
+          ],
+          "answer": 1,
+          "explanation": "12 × 12 = 144."
+        },
+        {
+          "q": "Every positive perfect square has",
+          "options": [
+            "one integer square root",
+            "two integer square roots",
+            "no integer square root",
+            "three integer square roots"
+          ],
+          "answer": 1,
+          "explanation": "Both +k and −k square to k²."
+        },
+        {
+          "q": "324 = 2² × 3⁴. √324 is",
+          "options": [
+            "16",
+            "18",
+            "36",
+            "12"
+          ],
+          "answer": 1,
+          "explanation": "√324 = 2 × 3² = 18."
+        }
+      ],
+      "fill": [
+        "The nth odd number is ______.",
+        "If 15² = 225, then 16² = 225 + ______.",
+        "1729 = 1³ + 12³ = 9³ + ______."
+      ],
+      "tf": [
+        "The cube of a 2-digit number can have 3 digits.",
+        "∛1000 = 10.",
+        "If every prime exponent is even, the number is a square."
+      ],
+      "match": [
+        [
+          "Even exponents",
+          "Perfect square"
+        ],
+        [
+          "Exponents multiple of 3",
+          "Perfect cube"
+        ],
+        [
+          "varga",
+          "Square"
+        ],
+        [
+          "ghana",
+          "Cube"
+        ]
+      ],
+      "vsa": [
+        "Find ∛64.",
+        "Is 200 a perfect square? Give a reason."
+      ],
+      "short": [
+        "Find √2025 by prime factorisation.",
+        "Estimate √50 to the nearest integer.",
+        "Find the smallest number by which 24 must be multiplied to make a square."
+      ],
+      "long": [
+        "Find whether 1156 is a perfect square using prime factors, and find its square root.",
+        "Explain how to find a cube root by grouping prime factors in triplets. Use 3375."
+      ],
+      "numerical": [
+        "Find ∛13824.",
+        "Find the smallest multiplier that makes 648 a square, and the square root of the product.",
+        "A cube has volume 512 cm³. Find its edge."
+      ],
+      "application": [
+        "A cubical vessel has volume 1331 cm³. Find the length of its inner edge."
+      ],
+      "hots": [
+        "Find the smallest square number divisible by 4, 9 and 10."
+      ],
+      "case": [
+        "Ravi must pack 216 small cubes into one large cube. (a) What is the edge of the large cube? (b) How many small cubes lie on one face? (c) Is 216 also a square?"
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "A number is a perfect square if, in its prime factorisation,",
+          "options": [
+            "every exponent is odd",
+            "every exponent is even",
+            "there is only one prime",
+            "the number is even"
+          ],
+          "answer": 1,
+          "explanation": "Even exponents allow the factors to be split into two identical groups."
+        },
+        {
+          "q": "A number is a perfect cube if, in its prime factorisation,",
+          "options": [
+            "every exponent is even",
+            "every exponent is a multiple of 3",
+            "every exponent is 1",
+            "the number ends with 0"
+          ],
+          "answer": 1,
+          "explanation": "Each prime must appear in groups of three."
+        },
+        {
+          "q": "∛729 equals",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "27"
+          ],
+          "answer": 2,
+          "explanation": "9 × 9 × 9 = 729."
+        },
+        {
+          "q": "The cube of an odd number is",
+          "options": [
+            "even",
+            "odd",
+            "a square always",
+            "ending with 2"
+          ],
+          "answer": 1,
+          "explanation": "Odd × odd × odd is odd."
+        },
+        {
+          "q": "The cube of a 2-digit number cannot have",
+          "options": [
+            "4 digits",
+            "5 digits",
+            "6 digits",
+            "3 digits"
+          ],
+          "answer": 3,
+          "explanation": "10³ = 1000, which already has 4 digits."
+        },
+        {
+          "q": "1729 equals",
+          "options": [
+            "1³ + 12³ only",
+            "9³ + 10³ only",
+            "1³ + 12³ and 9³ + 10³",
+            "7³ + 10³"
+          ],
+          "answer": 2,
+          "explanation": "1729 is the Hardy–Ramanujan number: 1 + 1728 = 729 + 1000 = 1729."
+        }
+      ],
+      "fill": [
+        "The next taxicab number after 1729 is 4104 = 2³ + 16³ = ______³ + ______³.",
+        "√180 to the nearest integer is ______."
+      ],
+      "tf": [
+        "There is no perfect cube that ends with 8.",
+        "The cube of a 2-digit number may have seven digits."
+      ],
+      "match": [
+        [
+          "4104",
+          "2³ + 16³ = 9³ + 15³"
+        ],
+        [
+          "13832",
+          "18³ + 20³ = 2³ + 24³"
+        ],
+        [
+          "36²",
+          "1296"
+        ]
+      ],
+      "vsa": [
+        "Guess ∛1331 without full factorisation."
+      ],
+      "short": [
+        "Find the smallest number by which 1323 must be multiplied to make a cube.",
+        "Show that 500 is not a perfect cube."
+      ],
+      "long": [
+        "Without listing all squares, estimate √250 and justify the estimate.",
+        "Compare 67³ − 66³ with 67² − 66² and explain which is greater."
+      ],
+      "numerical": [
+        "Find √1764.",
+        "Find the smallest multiplier that makes 9408 a square, and the square root of the product.",
+        "Find ∛10648."
+      ],
+      "application": [
+        "A square handkerchief of integer side must be cut from a cloth of area 125 cm². What is the largest possible integer side?"
+      ],
+      "hots": [
+        "The successive differences of cubes become constant at which level? Compute the first three levels for 1, 8, 27, 64, 125."
+      ],
+      "case": [
+        "A designer wants a square mosaic of 2025 small tiles. (a) How many tiles lie on one side? (b) If 2025 tiles are rearranged, can they form a cube? (c) What is the units digit of 45²?"
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "List all perfect squares between 50 and 150.",
+      "Find √1089 by prime factorisation.",
+      "Find ∛2744.",
+      "Find the smallest number by which 180 must be multiplied to make a cube.",
+      "A square garden has area 441 m². Find the cost of fencing it at ₹20 per metre."
+    ],
+    "extra": [
+      "Show that 4104 = 2³ + 16³ = 9³ + 15³.",
+      "Find how many cubes there are between 100 and 1000."
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Build a square",
+      "body": "Open the square visualiser. Set n = 5. Count 25 dots. A square number is a square array."
+    },
+    {
+      "title": "Add the next odd number",
+      "body": "The next L-shaped border around a 5×5 square has 11 dots. 25 + 11 = 36 = 6². This is why the sum of the first n odd numbers is n²."
+    },
+    {
+      "title": "Read the units digit",
+      "body": "If a number ends with 2, 3, 7 or 8, stop: it is not a square. If it ends with 6, it might still fail, so check further."
+    },
+    {
+      "title": "Factor to test",
+      "body": "Write the prime factors. Pair them for a square root, or group them in threes for a cube root. The simulator shows the groups."
+    },
+    {
+      "title": "Build a cube",
+      "body": "A cube of edge 4 has 4 layers of 16 unit cubes, so 64 unit cubes. Volume problems ask for this count, or for the edge when the count is known."
+    },
+    {
+      "title": "Estimate when needed",
+      "body": "If the number is not a perfect square, trap it between two known squares and choose the nearer root."
+    }
+  ],
+  "activity": {
+    "title": "Odd borders and cube towers",
+    "steps": [
+      "Draw a 1×1 square of dots. Add an L of 3 dots, then an L of 5, then an L of 7. Record the totals.",
+      "Build 1, 8 and 27 unit cubes if cubes are available, or use the 3D visualiser.",
+      "Pick three numbers from a calendar. Use units digits and prime factors to test which are squares or cubes."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "Can 148 be a perfect square?",
+      "a": "No. It ends with 8."
+    },
+    {
+      "q": "How do you know 216 is a cube?",
+      "a": "216 = 2³ × 3³, so ∛216 = 6."
+    },
+    {
+      "q": "What is the next square after 20² = 400?",
+      "a": "21² = 400 + 41 = 441."
+    }
+  ],
+  "summary": [
+    "Perfect squares are 1, 4, 9, 16, … and perfect cubes are 1, 8, 27, 64, …",
+    "Squares end only with 0, 1, 4, 5, 6 or 9.",
+    "The sum of the first n odd numbers is n².",
+    "Prime factorisation tests squares and cubes and finds roots.",
+    "Square root undoes squaring; cube root undoes cubing.",
+    "Area and volume problems use these roots."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Num[Whole numbers] --> Sq[Square n²]\n  Num --> Cu[Cube n³]\n  Sq --> Pat[Patterns: units digits, odd sums]\n  Sq --> SR[Square root]\n  Cu --> CR[Cube root]\n  SR --> PF[Prime factorisation]\n  CR --> PF\n  PF --> TestS[Even exponents: square]\n  PF --> TestC[Exponents multiple of 3: cube]\n  SR --> Area[Side of a square = √area]\n  CR --> Vol[Edge of a cube = ∛volume]",
+  "revision_points": [
+    "n² = n × n; n³ = n × n × n.",
+    "Squares end with 0, 1, 4, 5, 6 or 9 only.",
+    "1 + 3 + … + (2n − 1) = n².",
+    "Even exponents → square; exponents multiple of 3 → cube.",
+    "√ and ∛ undo square and cube.",
+    "1729 = 1³ + 12³ = 9³ + 10³."
+  ]
+}

@@ -1,0 +1,343 @@
+#!/usr/bin/env python3
+"""Verify numerical answers, MCQ keys, units and internal links."""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import re
+import sys
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+ERRORS: list[str] = []
+CHECKS: list[str] = []
+
+
+def fail(msg: str):
+    ERRORS.append(msg)
+
+
+def ok(msg: str):
+    CHECKS.append(msg)
+
+
+def almost(a, b, tol=1e-3):
+    return abs(a - b) <= tol
+
+
+def mirror_v_m(f, u):
+    v = 1 / (1 / f - 1 / u)
+    m = -v / u
+    return v, m
+
+
+def lens_v_m(f, u):
+    v = 1 / (1 / f + 1 / u)
+    m = v / u
+    return v, m
+
+
+def snell_r(n1, n2, i_deg):
+    i = math.radians(i_deg)
+    return math.degrees(math.asin((n1 / n2) * math.sin(i)))
+
+
+def verify_chapter(path: Path):
+    data = json.loads(path.read_text())
+    cid = data["id"]
+    if len(data.get("mcq", [])) < 30:
+        fail(f"{cid}: MCQ bank has {len(data.get('mcq', []))} items, need at least 30")
+    else:
+        ok(f"{cid}: MCQ bank has {len(data['mcq'])} questions")
+
+    for bank_name in ("mcq", "test"):
+        for i, item in enumerate(data.get(bank_name, []), start=1):
+            if not (0 <= item["answer"] < len(item["options"])):
+                fail(f"{cid} {bank_name} Q{i}: answer index out of range")
+            if not item.get("explanation"):
+                fail(f"{cid} {bank_name} Q{i}: missing explanation")
+        ok(f"{cid}: {bank_name} keys are in range and have explanations")
+
+    for ex in data.get("solved_examples", []):
+        chk = ex.get("check") or {}
+        t = chk.get("type")
+        if t == "mirror":
+            v, m = mirror_v_m(chk["f"], chk["u"])
+            if not almost(v, chk["v"]) or not almost(m, chk["m"]):
+                fail(f"{cid} {ex['id']}: mirror recompute v={v:.4f} m={m:.4f}, stored v={chk['v']} m={chk['m']}")
+            else:
+                ok(f"{cid} {ex['id']}: mirror formula matches")
+        elif t == "lens":
+            v, m = lens_v_m(chk["f"], chk["u"])
+            if not almost(v, chk["v"]) or not almost(m, chk["m"], 1e-3):
+                fail(f"{cid} {ex['id']}: lens recompute v={v:.4f} m={m:.4f}, stored v={chk['v']} m={chk['m']}")
+            else:
+                ok(f"{cid} {ex['id']}: lens formula matches")
+        elif t == "snell":
+            r = snell_r(chk["n1"], chk["n2"], chk["i_deg"])
+            if not almost(r, chk["r_deg"], 0.02):
+                fail(f"{cid} {ex['id']}: Snell r={r:.4f}, stored {chk['r_deg']}")
+            else:
+                ok(f"{cid} {ex['id']}: Snell's law matches")
+        elif t == "power":
+            p = 1 / chk["f_m"]
+            if not almost(p, chk["P"]):
+                fail(f"{cid} {ex['id']}: power {p} != {chk['P']}")
+            else:
+                ok(f"{cid} {ex['id']}: power uses metres and matches")
+        elif t == "square_root":
+            r = int(round(math.sqrt(chk["n"])))
+            if r * r != chk["n"] or r != chk["root"]:
+                fail(f"{cid} {ex['id']}: sqrt({chk['n']}) is not {chk['root']}")
+            else:
+                ok(f"{cid} {ex['id']}: square root matches")
+        elif t == "cube_root":
+            r = int(round(chk["n"] ** (1 / 3)))
+            if r ** 3 != chk["n"] or r != chk["root"]:
+                fail(f"{cid} {ex['id']}: cube root({chk['n']}) is not {chk['root']}")
+            else:
+                ok(f"{cid} {ex['id']}: cube root matches")
+        elif t == "make_square":
+            prod = chk["n"] * chk["mult"]
+            r = int(round(math.sqrt(prod)))
+            if r * r != prod or r != chk["root"]:
+                fail(f"{cid} {ex['id']}: {chk['n']}×{chk['mult']} is not {chk['root']}²")
+            else:
+                ok(f"{cid} {ex['id']}: square multiplier matches")
+        elif t == "make_cube":
+            prod = chk["n"] * chk["mult"]
+            r = int(round(prod ** (1 / 3)))
+            if r ** 3 != prod or r != chk["root"]:
+                fail(f"{cid} {ex['id']}: {chk['n']}×{chk['mult']} is not {chk['root']}³")
+            else:
+                ok(f"{cid} {ex['id']}: cube multiplier matches")
+        elif t == "estimate_sqrt":
+            if round(math.sqrt(chk["n"])) != chk["nearest"]:
+                fail(f"{cid} {ex['id']}: nearest sqrt mismatch")
+            else:
+                ok(f"{cid} {ex['id']}: estimated root matches")
+
+    for n in data.get("numericals", []):
+        t = n["type"]
+        if t == "mirror":
+            v, m = mirror_v_m(n["f"], n["u"])
+            if not almost(v, n["v"]) or not almost(m, n["m"], 1e-3):
+                fail(f"{cid} {n['id']}: mirror numerical failed")
+            elif n.get("unit") not in (None, "cm", "m"):
+                fail(f"{cid} {n['id']}: unexpected unit {n.get('unit')}")
+            else:
+                ok(f"{cid} {n['id']}: mirror numerical and unit OK")
+        elif t == "lens":
+            v, m = lens_v_m(n["f"], n["u"])
+            if not almost(v, n["v"]) or not almost(m, n["m"], 1e-3):
+                fail(f"{cid} {n['id']}: lens numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: lens numerical OK")
+        elif t == "power":
+            if not almost(1 / n["f_m"], n["P"]):
+                fail(f"{cid} {n['id']}: power numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: power numerical OK")
+        elif t == "snell":
+            r = snell_r(n["n1"], n["n2"], n["i_deg"])
+            if not almost(r, n["r_deg"], 0.02):
+                fail(f"{cid} {n['id']}: Snell numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: Snell numerical OK")
+        elif t == "square_root":
+            if int(round(math.sqrt(n["n"]))) ** 2 != n["n"] or int(round(math.sqrt(n["n"]))) != n["root"]:
+                fail(f"{cid} {n['id']}: square root numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: square root numerical OK")
+        elif t == "cube_root":
+            r = int(round(n["n"] ** (1 / 3)))
+            if r ** 3 != n["n"] or r != n["root"]:
+                fail(f"{cid} {n['id']}: cube root numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: cube root numerical OK")
+        elif t == "make_square":
+            prod = n["n"] * n["mult"]
+            r = int(round(math.sqrt(prod)))
+            if r * r != prod or r != n["root"]:
+                fail(f"{cid} {n['id']}: make-square numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: make-square numerical OK")
+        elif t == "make_cube":
+            prod = n["n"] * n["mult"]
+            r = int(round(prod ** (1 / 3)))
+            if r ** 3 != prod or r != n["root"]:
+                fail(f"{cid} {n['id']}: make-cube numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: make-cube numerical OK")
+        elif t == "odd_sum":
+            s = sum(2 * k - 1 for k in range(1, n["n"] + 1))
+            if s != n["sum"] or s != n["n"] ** 2:
+                fail(f"{cid} {n['id']}: odd-sum numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: odd-sum numerical OK")
+        elif t == "cube":
+            if n["n"] ** 3 != n["value"]:
+                fail(f"{cid} {n['id']}: cube numerical failed")
+            else:
+                ok(f"{cid} {n['id']}: cube numerical OK")
+
+    # Independent MCQ spot checks
+    if cid == "C10-PHY-CH09":
+        keys = {item["q"]: item["options"][item["answer"]] for item in data["mcq"]}
+        expect = {
+            "The mirror formula is": "1/v + 1/u = 1/f",
+            "The lens formula is": "1/v − 1/u = 1/f",
+            "If the speed of light in a medium is 2 × 10^8 m/s, the refractive index is": "1.5",
+            "Two thin lenses of powers +2.0 D and +0.5 D in contact have net power": "+2.5 D",
+        }
+        for q, ans in expect.items():
+            if keys.get(q) != ans:
+                fail(f"{cid}: MCQ key mismatch for '{q}'")
+            else:
+                ok(f"{cid}: MCQ key verified for '{q}'")
+        # test numerical
+        tkeys = {item["q"]: item["options"][item["answer"]] for item in data["test"]}
+        if tkeys.get("An object is 20 cm in front of a concave mirror of focal length 15 cm. The image distance is") != "−60 cm":
+            fail(f"{cid}: chapter test mirror numerical key is wrong")
+        else:
+            ok(f"{cid}: chapter test mirror numerical key verified")
+        if tkeys.get("A convex lens of focal length 25 cm has power") != "+4 D":
+            fail(f"{cid}: chapter test power key is wrong")
+        else:
+            ok(f"{cid}: chapter test power key verified")
+    if cid == "C8-MATH-P1-CH01":
+        keys = {item["q"]: item["options"][item["answer"]] for item in data["mcq"]}
+        expect = {
+            "The square of 15 is": "225",
+            "The cube of 6 is": "216",
+            "The sum of the first 10 odd numbers is": "100",
+            "324 = 2² × 3⁴. √324 is": "18",
+            "∛729 equals": "9",
+            "The value of 11³ is": "1331",
+        }
+        for q, ans in expect.items():
+            if keys.get(q) != ans:
+                fail(f"{cid}: MCQ key mismatch for '{q}'")
+            else:
+                ok(f"{cid}: MCQ key verified for '{q}'")
+        tkeys = {item["q"]: item["options"][item["answer"]] for item in data["test"]}
+        if tkeys.get("√576 equals") != "24" or tkeys.get("∛2197 equals") != "13":
+            fail(f"{cid}: chapter test root keys are wrong")
+        else:
+            ok(f"{cid}: chapter test root keys verified")
+
+
+class LinkParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        for key in ("href", "src"):
+            if key in attrs:
+                self.links.append(attrs[key])
+
+
+def check_links(site: Path):
+    html_files = list(site.rglob("*.html"))
+    if not html_files:
+        fail("No HTML files found in site")
+        return
+    checked = 0
+    for html in html_files:
+        parser = LinkParser()
+        parser.feed(html.read_text(encoding="utf-8"))
+        for link in parser.links:
+            if not link or link.startswith(("#", "mailto:", "javascript:")):
+                continue
+            parsed = urlparse(link)
+            if parsed.scheme in ("http", "https"):
+                continue
+            target = (html.parent / unquote(parsed.path)).resolve()
+            if parsed.path.endswith("/") or target.is_dir():
+                target = target / "index.html" if target.is_dir() or parsed.path.endswith("/") else target
+            if not target.exists():
+                fail(f"Broken link in {html.relative_to(site)}: {link}")
+            else:
+                checked += 1
+    ok(f"Checked {checked} internal/local links across {len(html_files)} HTML files")
+
+    # PDF downloads from chapter pages
+    for pdf in site.rglob("*.pdf"):
+        if pdf.stat().st_size < 500:
+            fail(f"PDF too small: {pdf}")
+    pdfs = list(site.rglob("*.pdf"))
+    ok(f"Found {len(pdfs)} PDFs in the built site")
+
+
+def check_pdfs_exist():
+    expected = []
+    for class_dir, slug in (
+        (ROOT / "CLASS-10/PHYSICS", "light-reflection-refraction"),
+        (ROOT / "CLASS-8/MATHEMATICS", "a-square-and-a-cube"),
+    ):
+        for folder, name in (
+            ("STUDY-PDF", f"{slug}-study.pdf"),
+            ("LECTURE-NOTES", f"{slug}-lecture-notes.pdf"),
+            ("REVISION", f"{slug}-revision.pdf"),
+            ("FORMULAS", f"{slug}-formulas.pdf"),
+            ("SOLVED-EXAMPLES", f"{slug}-solved-examples.pdf"),
+            ("PRACTICE-SHEETS", f"{slug}-worksheet.pdf"),
+            ("MCQ", f"{slug}-mcq-bank.pdf"),
+            ("ANSWER-KEYS", f"{slug}-answer-key.pdf"),
+            ("CHAPTER-TESTS", f"{slug}-chapter-test.pdf"),
+            ("HOMEWORK", f"{slug}-homework.pdf"),
+            ("SUMMARIES", f"{slug}-summary.pdf"),
+        ):
+            expected.append(class_dir / folder / name)
+    missing = [p for p in expected if not p.exists()]
+    if missing:
+        for p in missing:
+            fail(f"Missing PDF {p.relative_to(ROOT)}")
+    else:
+        ok(f"All {len(expected)} pilot PDFs exist")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--skip-links", action="store_true")
+    ap.add_argument("--links-only", action="store_true")
+    ap.add_argument("--site", default=str(ROOT / "_site"))
+    args = ap.parse_args()
+
+    if not args.links_only:
+        verify_chapter(ROOT / "content/C10-PHY-CH09/chapter.json")
+        verify_chapter(ROOT / "content/C8-MATH-P1-CH01/chapter.json")
+        check_pdfs_exist()
+        # curriculum count
+        cur = json.loads((ROOT / "RESEARCH/curriculum.json").read_text())
+        n = 0
+        for subjects in cur["classes"].values():
+            for block in subjects.values():
+                n += len(block.get("chapters", []))
+        if n != 58:
+            fail(f"Curriculum chapter count is {n}, expected 58")
+        else:
+            ok("Curriculum lists 58 chapters")
+
+    if not args.skip_links:
+        check_links(Path(args.site))
+
+    report = ROOT / "QUALITY-REPORTS/qa-run.txt"
+    report.parent.mkdir(exist_ok=True)
+    report.write_text(
+        "CHECKS\n" + "\n".join(CHECKS) + "\n\nERRORS\n" + ("\n".join(ERRORS) if ERRORS else "none") + "\n",
+        encoding="utf-8",
+    )
+    print(f"{len(CHECKS)} checks, {len(ERRORS)} errors")
+    for e in ERRORS:
+        print("ERROR:", e)
+    sys.exit(1 if ERRORS else 0)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ray diagram bench — mirrors and lenses</title>
+  <style>
+    :root { font-family: "Segoe UI", system-ui, sans-serif; color: #1c2430; }
+    body { margin: 0; background: #f6f1e8; }
+    header, main { padding: 12px 16px; }
+    h1 { font-size: 1.2rem; margin: 0 0 8px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+    label { font-weight: 600; }
+    canvas { width: 100%; max-width: 920px; background: #fffdf8; border: 1px solid #d9d0c1; border-radius: 12px; touch-action: none; }
+    .readout { background: #fff; border: 1px solid #d9d0c1; border-radius: 12px; padding: 10px 12px; max-width: 920px; }
+    .note { color: #4d5968; font-size: 0.95rem; }
+    button, select { font: inherit; padding: 6px 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ray diagram bench</h1>
+    <p class="note">Drag the orange object. Distances use the NCERT New Cartesian sign convention: the object is on the left, so u is negative. Units on this bench are centimetres.</p>
+  </header>
+  <main>
+    <div class="row">
+      <label for="kind">Optical element</label>
+      <select id="kind">
+        <option value="concave-mirror">Concave mirror</option>
+        <option value="convex-mirror">Convex mirror</option>
+        <option value="convex-lens">Convex lens</option>
+        <option value="concave-lens">Concave lens</option>
+      </select>
+      <label for="f">|f| (cm)</label>
+      <input id="f" type="range" min="8" max="24" value="12">
+      <span id="fval">12</span>
+    </div>
+    <canvas id="c" width="920" height="420" aria-label="Ray diagram canvas"></canvas>
+    <div class="readout" id="out"></div>
+  </main>
+  <script>
+    const canvas = document.getElementById("c");
+    const ctx = canvas.getContext("2d");
+    const kindEl = document.getElementById("kind");
+    const fEl = document.getElementById("f");
+    const fval = document.getElementById("fval");
+    const out = document.getElementById("out");
+
+    const originX = 560;
+    const axisY = 210;
+    const scale = 8; // px per cm
+    let objectU = -30; // cm, negative
+    let objectH = 8;
+    let dragging = false;
+
+    function signedF() {
+      const mag = Number(fEl.value);
+      const k = kindEl.value;
+      if (k === "concave-mirror" || k === "concave-lens") return -mag;
+      return mag;
+    }
+
+    function isMirror() { return kindEl.value.includes("mirror"); }
+
+    function imageUV(u, f) {
+      if (isMirror()) {
+        // 1/v + 1/u = 1/f  => 1/v = 1/f - 1/u
+        const invV = 1 / f - 1 / u;
+        if (Math.abs(invV) < 1e-9) return { v: Infinity, m: Infinity };
+        const v = 1 / invV;
+        return { v, m: -v / u };
+      }
+      // 1/v - 1/u = 1/f => 1/v = 1/f + 1/u
+      const invV = 1 / f + 1 / u;
+      if (Math.abs(invV) < 1e-9) return { v: Infinity, m: Infinity };
+      const v = 1 / invV;
+      return { v, m: v / u };
+    }
+
+    function xOf(cm) { return originX + cm * scale; }
+    function yOf(h) { return axisY - h * scale; }
+
+    function drawArrow(x, yBase, yTip, color) {
+      ctx.strokeStyle = color;
+      ctx.fillStyle = color;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(x, yBase);
+      ctx.lineTo(x, yTip);
+      ctx.stroke();
+      const dir = yTip < yBase ? -1 : 1;
+      ctx.beginPath();
+      ctx.moveTo(x, yTip);
+      ctx.lineTo(x - 6, yTip - dir * 10);
+      ctx.lineTo(x + 6, yTip - dir * 10);
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    function draw() {
+      const f = signedF();
+      const u = objectU;
+      const { v, m } = imageUV(u, f);
+      fval.textContent = String(Math.abs(f));
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = "#fffdf8";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // axis
+      ctx.strokeStyle = "#9aa7b2";
+      ctx.setLineDash([4, 4]);
+      ctx.beginPath();
+      ctx.moveTo(20, axisY);
+      ctx.lineTo(900, axisY);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // element
+      ctx.strokeStyle = "#0f4c5c";
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      if (kindEl.value === "concave-mirror") {
+        ctx.arc(originX + 40, axisY, 50, Math.PI * 0.65, Math.PI * 1.35);
+      } else if (kindEl.value === "convex-mirror") {
+        ctx.arc(originX - 40, axisY, 50, -Math.PI * 0.35, Math.PI * 0.35);
+      } else if (kindEl.value === "convex-lens") {
+        ctx.moveTo(originX, axisY - 90);
+        ctx.quadraticCurveTo(originX + 18, axisY, originX, axisY + 90);
+        ctx.quadraticCurveTo(originX - 18, axisY, originX, axisY - 90);
+      } else {
+        ctx.moveTo(originX - 10, axisY - 90);
+        ctx.quadraticCurveTo(originX + 8, axisY, originX - 10, axisY + 90);
+        ctx.moveTo(originX + 10, axisY - 90);
+        ctx.quadraticCurveTo(originX - 8, axisY, originX + 10, axisY + 90);
+      }
+      ctx.stroke();
+
+      // F and C / 2F marks
+      ctx.fillStyle = "#0f4c5c";
+      ctx.font = "14px sans-serif";
+      const marks = isMirror()
+        ? [[f, "F"], [2 * f, "C"]]
+        : [[f, "F2"], [-f, "F1"], [2 * f, "2F2"], [-2 * f, "2F1"]];
+      marks.forEach(([cm, label]) => {
+        const x = xOf(cm);
+        ctx.beginPath();
+        ctx.arc(x, axisY, 3, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillText(label, x - 8, axisY + 18);
+      });
+      ctx.fillText(isMirror() ? "P" : "O", originX - 6, axisY + 34);
+
+      // object
+      const ox = xOf(u);
+      drawArrow(ox, axisY, yOf(objectH), "#c45c26");
+      ctx.fillStyle = "#c45c26";
+      ctx.fillText("Object", ox - 18, yOf(objectH) - 8);
+
+      // rays and image if finite
+      if (Number.isFinite(v) && Number.isFinite(m)) {
+        const ix = xOf(v);
+        const ih = m * objectH;
+        const real = isMirror() ? v < 0 : v > 0;
+        drawArrow(ix, axisY, yOf(ih), real ? "#1f7a4d" : "#1d6fd8");
+        ctx.fillStyle = real ? "#1f7a4d" : "#1d6fd8";
+        ctx.fillText(real ? "Real image" : "Virtual image", ix - 24, yOf(ih) + (ih >= 0 ? -8 : 16));
+
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = "#c45c26";
+        // parallel ray to element
+        ctx.beginPath();
+        ctx.moveTo(ox, yOf(objectH));
+        ctx.lineTo(originX, yOf(objectH));
+        ctx.stroke();
+        ctx.strokeStyle = "#1f7a4d";
+        ctx.beginPath();
+        ctx.moveTo(originX, yOf(objectH));
+        ctx.lineTo(ix, yOf(ih));
+        ctx.stroke();
+        if (!real) {
+          ctx.setLineDash([5, 4]);
+          ctx.beginPath();
+          ctx.moveTo(originX, yOf(objectH));
+          ctx.lineTo(ix, yOf(ih));
+          ctx.stroke();
+          ctx.setLineDash([]);
+        }
+        // second ray through centre / optical centre
+        ctx.strokeStyle = "#7a4d1d";
+        ctx.beginPath();
+        ctx.moveTo(ox, yOf(objectH));
+        ctx.lineTo(ix, yOf(ih));
+        ctx.stroke();
+      }
+
+      const nature = !Number.isFinite(v)
+        ? "The image is at infinity (object at the focus)."
+        : `${(isMirror() ? v < 0 : v > 0) ? "Real" : "Virtual"}, ${m < 0 ? "inverted" : "erect"}, ${Math.abs(m) > 1.02 ? "enlarged" : Math.abs(m) < 0.98 ? "diminished" : "same size"}`;
+
+      const formula = isMirror() ? "1/v + 1/u = 1/f &nbsp;&nbsp; m = −v/u" : "1/v − 1/u = 1/f &nbsp;&nbsp; m = v/u";
+      out.innerHTML = `
+        <p><strong>Formula:</strong> ${formula}</p>
+        <p>u = ${u.toFixed(1)} cm, f = ${f.toFixed(1)} cm,
+        v = ${Number.isFinite(v) ? v.toFixed(2) + " cm" : "∞"},
+        m = ${Number.isFinite(m) ? m.toFixed(2) : "∞"}</p>
+        <p>${nature}. Image height h′ = ${Number.isFinite(m) ? (m * objectH).toFixed(2) : "—"} cm for object height ${objectH} cm.</p>
+        <p class="note">This bench uses the thin-element ray model from the Class 10 chapter. It does not model lens thickness, aberrations or diffraction.</p>`;
+    }
+
+    function pointerU(evt) {
+      const rect = canvas.getBoundingClientRect();
+      const x = (evt.clientX - rect.left) * (canvas.width / rect.width);
+      let u = (x - originX) / scale;
+      u = Math.min(-4, Math.max(-48, u));
+      return u;
+    }
+
+    canvas.addEventListener("pointerdown", (e) => { dragging = true; objectU = pointerU(e); draw(); canvas.setPointerCapture(e.pointerId); });
+    canvas.addEventListener("pointermove", (e) => { if (dragging) { objectU = pointerU(e); draw(); } });
+    canvas.addEventListener("pointerup", () => { dragging = false; });
+    kindEl.addEventListener("change", draw);
+    fEl.addEventListener("input", draw);
+    draw();
+  </script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snell's law demo</title>
+  <style>
+    :root { font-family: "Segoe UI", system-ui, sans-serif; color: #1c2430; }
+    body { margin: 0; background: #f6f1e8; }
+    header, main { padding: 12px 16px; }
+    h1 { font-size: 1.2rem; margin: 0 0 8px; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
+    canvas { width: 100%; max-width: 920px; background: #fff; border: 1px solid #d9d0c1; border-radius: 12px; }
+    .readout { background: #fff; border: 1px solid #d9d0c1; border-radius: 12px; padding: 10px 12px; max-width: 920px; }
+    .note { color: #4d5968; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Refraction and Snell's law</h1>
+    <p class="note">A ray travels from medium 1 into medium 2. The demo uses n₁ sin i = n₂ sin r. If the ray cannot refract, it reflects by total internal reflection.</p>
+  </header>
+  <main>
+    <div class="row">
+      <label>n₁ <input id="n1" type="range" min="1" max="2.4" step="0.01" value="1"></label>
+      <span id="n1v">1.00</span>
+      <label>n₂ <input id="n2" type="range" min="1" max="2.4" step="0.01" value="1.5"></label>
+      <span id="n2v">1.50</span>
+      <label>i <input id="i" type="range" min="0" max="80" step="1" value="30"></label>
+      <span id="iv">30°</span>
+    </div>
+    <canvas id="c" width="920" height="420"></canvas>
+    <div class="readout" id="out"></div>
+  </main>
+  <script>
+    const c = document.getElementById("c");
+    const ctx = c.getContext("2d");
+    const n1 = document.getElementById("n1");
+    const n2 = document.getElementById("n2");
+    const iEl = document.getElementById("i");
+
+    function draw() {
+      const N1 = Number(n1.value), N2 = Number(n2.value), iDeg = Number(iEl.value);
+      document.getElementById("n1v").textContent = N1.toFixed(2);
+      document.getElementById("n2v").textContent = N2.toFixed(2);
+      document.getElementById("iv").textContent = iDeg + "°";
+      const i = iDeg * Math.PI / 180;
+      const sinR = (N1 / N2) * Math.sin(i);
+      const tir = sinR > 1;
+      const r = tir ? null : Math.asin(sinR);
+
+      ctx.clearRect(0, 0, c.width, c.height);
+      ctx.fillStyle = "#f7f4ee"; ctx.fillRect(0, 0, c.width, 210);
+      ctx.fillStyle = "#d7eef5"; ctx.fillRect(0, 210, c.width, 210);
+      ctx.strokeStyle = "#0f4c5c"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(0, 210); ctx.lineTo(920, 210); ctx.stroke();
+      ctx.setLineDash([5, 4]);
+      ctx.beginPath(); ctx.moveTo(460, 20); ctx.lineTo(460, 400); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.fillStyle = "#1c2430";
+      ctx.font = "14px sans-serif";
+      ctx.fillText("Medium 1, n₁ = " + N1.toFixed(2), 16, 28);
+      ctx.fillText("Medium 2, n₂ = " + N2.toFixed(2), 16, 400);
+      ctx.fillText("Normal", 468, 36);
+
+      const len = 170;
+      const x0 = 460 - len * Math.sin(i);
+      const y0 = 210 - len * Math.cos(i);
+      ctx.strokeStyle = "#c45c26"; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(460, 210); ctx.stroke();
+
+      if (!tir) {
+        const x1 = 460 + len * Math.sin(r);
+        const y1 = 210 + len * Math.cos(r);
+        ctx.strokeStyle = "#1f7a4d";
+        ctx.beginPath(); ctx.moveTo(460, 210); ctx.lineTo(x1, y1); ctx.stroke();
+      } else {
+        const x1 = 460 + len * Math.sin(i);
+        const y1 = 210 - len * Math.cos(i);
+        ctx.strokeStyle = "#b42318";
+        ctx.beginPath(); ctx.moveTo(460, 210); ctx.lineTo(x1, y1); ctx.stroke();
+      }
+
+      const rDeg = r == null ? null : r * 180 / Math.PI;
+      const lhs = N1 * Math.sin(i);
+      const rhs = tir ? null : N2 * Math.sin(r);
+      document.getElementById("out").innerHTML = tir
+        ? `<p><strong>Total internal reflection.</strong> n₁ sin i = ${lhs.toFixed(3)} is greater than n₂, so there is no real angle r.</p>
+           <p>Critical angle for this pair is ${N1 > N2 ? (Math.asin(N2 / N1) * 180 / Math.PI).toFixed(1) + "°" : "not defined because n₁ ≤ n₂"}.</p>`
+        : `<p>i = ${iDeg.toFixed(1)}°, r = ${rDeg.toFixed(2)}°</p>
+           <p>n₁ sin i = ${lhs.toFixed(4)}, n₂ sin r = ${rhs.toFixed(4)}</p>
+           <p>Relative refractive index n₂₁ = n₂/n₁ = ${(N2 / N1).toFixed(3)}. Check: sin i / sin r = ${rDeg === 0 ? "undefined at 0°" : (Math.sin(i) / Math.sin(r)).toFixed(3)}</p>
+           <p class="note">The ray bends towards the normal when n₂ > n₁, and away from the normal when n₂ < n₁.</p>`;
+    }
+    [n1, n2, iEl].forEach((el) => el.addEventListener("input", draw));
+    draw();
+  </script>
+</body>
+</html>

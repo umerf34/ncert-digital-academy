@@ -1,0 +1,1221 @@
+{
+  "id": "C10-PHY-CH09",
+  "class": 10,
+  "subject": "Physics",
+  "title": "Light – Reflection and Refraction",
+  "ncert_book": "Science — Textbook for Class X",
+  "ncert_chapter_no": 9,
+  "pilot": true,
+  "sign_convention": "New Cartesian sign convention used in NCERT: object on the left, distances measured from the pole or optical centre, distances against incident light negative.",
+  "objectives": [
+    "State the laws of reflection and apply them to plane and spherical mirrors.",
+    "Describe concave and convex mirrors and the images they form.",
+    "Use the mirror formula and magnification with the NCERT sign convention.",
+    "Explain refraction, refractive index and Snell's law.",
+    "Draw ray diagrams for convex and concave lenses.",
+    "Use the lens formula, magnification and power of a lens."
+  ],
+  "prerequisites": [
+    "Light travels in straight lines in a uniform medium.",
+    "A plane mirror forms a virtual, erect image of the same size.",
+    "Fractions, reciprocals and simple algebra."
+  ],
+  "learn_html": "<p>We see an object when light from it enters our eyes. In this chapter we treat light as travelling in straight lines, called rays. Two everyday changes in a ray's path are reflection and refraction.</p><h3>Reflection</h3><p>A smooth surface such as a mirror sends most of the incident light back. The laws of reflection hold for plane and curved mirrors:</p><ul><li>The angle of incidence equals the angle of reflection.</li><li>The incident ray, the reflected ray and the normal at the point of incidence lie in one plane.</li></ul><p>A plane mirror forms a virtual, erect image, the same size as the object, as far behind the mirror as the object is in front, and laterally inverted.</p><h3>Spherical mirrors</h3><p>A spherical mirror is a polished part of a sphere. If the reflecting surface is hollowed inwards it is a <strong>concave</strong> mirror. If it bulges outwards it is a <strong>convex</strong> mirror.</p><ul><li><strong>Pole (P)</strong>: centre of the reflecting surface.</li><li><strong>Centre of curvature (C)</strong>: centre of the sphere of which the mirror is a part. It is not on the mirror.</li><li><strong>Radius of curvature (R)</strong>: distance PC.</li><li><strong>Principal axis</strong>: the line through P and C.</li><li><strong>Principal focus (F)</strong>: for a concave mirror, rays parallel to the principal axis meet at F after reflection. For a convex mirror they appear to come from F.</li><li><strong>Focal length (f)</strong>: distance PF. For small apertures, R = 2f.</li><li><strong>Aperture</strong>: diameter of the reflecting surface.</li></ul><div class='formula'>R = 2f</div><h3>Images by a concave mirror</h3><table><thead><tr><th>Object position</th><th>Image position</th><th>Size</th><th>Nature</th></tr></thead><tbody><tr><td>At infinity</td><td>At F</td><td>Highly diminished</td><td>Real, inverted</td></tr><tr><td>Beyond C</td><td>Between F and C</td><td>Diminished</td><td>Real, inverted</td></tr><tr><td>At C</td><td>At C</td><td>Same size</td><td>Real, inverted</td></tr><tr><td>Between C and F</td><td>Beyond C</td><td>Enlarged</td><td>Real, inverted</td></tr><tr><td>At F</td><td>At infinity</td><td>—</td><td>No finite image</td></tr><tr><td>Between P and F</td><td>Behind the mirror</td><td>Enlarged</td><td>Virtual, erect</td></tr></tbody></table><p>Concave mirrors are used in torches, headlights, shaving mirrors, dentists' mirrors and solar furnaces.</p><h3>Images by a convex mirror</h3><p>A convex mirror always forms a virtual, erect and diminished image between P and F, behind the mirror. Drivers use convex rear-view mirrors because the image is erect and the field of view is wide.</p><h3>Ray rules for mirrors</h3><ol><li>A ray parallel to the principal axis passes through F after reflection from a concave mirror, or appears to diverge from F for a convex mirror.</li><li>A ray through F (or directed towards F) becomes parallel to the principal axis.</li><li>A ray through C (or directed towards C) retraces its path.</li><li>A ray to the pole reflects with equal angles to the principal axis.</li></ol><h3>NCERT sign convention for mirrors</h3><ul><li>The pole is the origin. The object is always on the left.</li><li>Distances measured in the direction of incident light are positive; opposite distances are negative.</li><li>Heights above the principal axis are positive; below it, negative.</li></ul><p>So u is always negative. For a concave mirror f and R are negative. For a convex mirror f and R are positive.</p><div class='formula'>1/v + 1/u = 1/f &nbsp;&nbsp; m = h′/h = −v/u</div><p>A negative magnification means a real, inverted image. A positive magnification means a virtual, erect image.</p><h3>Refraction</h3><p>When light goes from one transparent medium to another, it changes speed and usually changes direction. This is refraction. A pencil in water looks bent, and a coin in a bowl appears raised, because of refraction.</p><p>Light bends towards the normal when it enters a denser medium, and away from the normal when it enters a rarer medium. A ray along the normal goes straight through.</p><p>Through a rectangular glass slab, the emergent ray is parallel to the incident ray but shifted sideways. The shift is called lateral displacement.</p><div class='formula'>Absolute refractive index n = c / v</div><p>Here c is the speed of light in vacuum (about 3 × 10<sup>8</sup> m/s) and v is the speed in the medium. For two media, Snell's law is n<sub>1</sub> sin i = n<sub>2</sub> sin r. The relative refractive index of medium 2 with respect to medium 1 is n<sub>21</sub> = n<sub>2</sub>/n<sub>1</sub> = sin i / sin r when light travels from 1 to 2.</p><h3>Spherical lenses</h3><p>A convex (converging) lens is thicker in the middle. A concave (diverging) lens is thinner in the middle. Important terms: optical centre O, principal axis, principal foci F<sub>1</sub> and F<sub>2</sub>, focal length, and aperture.</p><h3>Images by a convex lens</h3><table><thead><tr><th>Object position</th><th>Image position</th><th>Size</th><th>Nature</th></tr></thead><tbody><tr><td>At infinity</td><td>At F<sub>2</sub></td><td>Highly diminished</td><td>Real, inverted</td></tr><tr><td>Beyond 2F<sub>1</sub></td><td>Between F<sub>2</sub> and 2F<sub>2</sub></td><td>Diminished</td><td>Real, inverted</td></tr><tr><td>At 2F<sub>1</sub></td><td>At 2F<sub>2</sub></td><td>Same size</td><td>Real, inverted</td></tr><tr><td>Between F<sub>1</sub> and 2F<sub>1</sub></td><td>Beyond 2F<sub>2</sub></td><td>Enlarged</td><td>Real, inverted</td></tr><tr><td>At F<sub>1</sub></td><td>At infinity</td><td>—</td><td>No finite image</td></tr><tr><td>Between O and F<sub>1</sub></td><td>Same side as object</td><td>Enlarged</td><td>Virtual, erect</td></tr></tbody></table><p>A concave lens always forms a virtual, erect and diminished image on the same side as the object.</p><h3>Sign convention and formulae for lenses</h3><p>Distances are measured from the optical centre. The focal length of a convex lens is positive; of a concave lens, negative. Object distance u is negative.</p><div class='formula'>1/v − 1/u = 1/f &nbsp;&nbsp; m = h′/h = v/u &nbsp;&nbsp; P = 1/f (f in metres)</div><p>The SI unit of power is the dioptre (D). 1 D is the power of a lens of focal length 1 m. Convex lenses have positive power; concave lenses have negative power. For thin lenses in contact, P = P<sub>1</sub> + P<sub>2</sub> + …</p><h3>Real-world uses</h3><ul><li>Convex lenses: cameras, magnifying glasses, projectors, the eye's lens.</li><li>Concave lenses: peepholes, some spectacles, spreading a beam.</li><li>The lens formula is used by opticians together with power in dioptres.</li></ul>",
+  "exam_points": [
+    "Always write the sign of u, f and R before substituting in a formula.",
+    "Mirror formula: 1/v + 1/u = 1/f. Lens formula: 1/v − 1/u = 1/f.",
+    "Mirror magnification m = −v/u. Lens magnification m = v/u.",
+    "R = 2f for a spherical mirror of small aperture.",
+    "Power P = 1/f with f in metres. Convert centimetres to metres first.",
+    "A convex mirror and a concave lens never form a real image of a real object in this syllabus.",
+    "CBSE 2026-27 does not require derivation of the mirror or lens formula."
+  ],
+  "definitions": [
+    {
+      "term": "Reflection",
+      "meaning": "The bouncing back of light from a surface."
+    },
+    {
+      "term": "Concave mirror",
+      "meaning": "A spherical mirror whose reflecting surface is curved inwards."
+    },
+    {
+      "term": "Convex mirror",
+      "meaning": "A spherical mirror whose reflecting surface is curved outwards."
+    },
+    {
+      "term": "Principal focus",
+      "meaning": "The point where rays parallel to the principal axis meet, or appear to meet, after reflection or refraction."
+    },
+    {
+      "term": "Focal length",
+      "meaning": "The distance between the pole (or optical centre) and the principal focus."
+    },
+    {
+      "term": "Refraction",
+      "meaning": "The change in direction of light when it passes from one transparent medium to another."
+    },
+    {
+      "term": "Refractive index",
+      "meaning": "The ratio of the speed of light in vacuum to the speed of light in a medium."
+    },
+    {
+      "term": "Convex lens",
+      "meaning": "A lens thicker at the centre that converges a parallel beam."
+    },
+    {
+      "term": "Concave lens",
+      "meaning": "A lens thinner at the centre that diverges a parallel beam."
+    },
+    {
+      "term": "Power of a lens",
+      "meaning": "The reciprocal of the focal length in metres; it measures converging or diverging ability."
+    },
+    {
+      "term": "Magnification",
+      "meaning": "The ratio of the height of the image to the height of the object."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Laws of reflection",
+      "expr": "∠i = ∠r"
+    },
+    {
+      "name": "Mirror relation",
+      "expr": "R = 2f"
+    },
+    {
+      "name": "Mirror formula",
+      "expr": "1/v + 1/u = 1/f"
+    },
+    {
+      "name": "Mirror magnification",
+      "expr": "m = h′/h = −v/u"
+    },
+    {
+      "name": "Absolute refractive index",
+      "expr": "n = c/v"
+    },
+    {
+      "name": "Snell's law",
+      "expr": "n1 sin i = n2 sin r"
+    },
+    {
+      "name": "Lens formula",
+      "expr": "1/v − 1/u = 1/f"
+    },
+    {
+      "name": "Lens magnification",
+      "expr": "m = h′/h = v/u"
+    },
+    {
+      "name": "Power",
+      "expr": "P = 1/f (f in m); unit: dioptre (D)"
+    },
+    {
+      "name": "Lenses in contact",
+      "expr": "P = P1 + P2 + …"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "L-SE-1",
+      "q": "A convex rear-view mirror has radius of curvature 2.4 m. A scooter is 3.6 m from the mirror. Find the position, nature and magnification of the image.",
+      "given": {
+        "R_m": 2.4,
+        "u_m": -3.6,
+        "mirror": "convex"
+      },
+      "steps": [
+        "R = +2.4 m, so f = R/2 = +1.2 m. u = −3.6 m.",
+        "1/v = 1/f − 1/u = 1/1.2 − 1/(−3.6) = 0.8333 + 0.2778 = 1.1111 m⁻¹.",
+        "v = +0.90 m. The image is 0.90 m behind the mirror.",
+        "m = −v/u = −(0.90)/(−3.6) = +0.25."
+      ],
+      "answer": "v = +0.90 m; virtual, erect; m = +0.25",
+      "check": {
+        "type": "mirror",
+        "f": 1.2,
+        "u": -3.6,
+        "v": 0.9,
+        "m": 0.25
+      }
+    },
+    {
+      "id": "L-SE-2",
+      "q": "An object 3.0 cm high is placed 30 cm in front of a concave mirror of focal length 20 cm. Find the image distance, nature and height.",
+      "given": {
+        "f_cm": -20,
+        "u_cm": -30,
+        "h_cm": 3.0
+      },
+      "steps": [
+        "f = −20 cm, u = −30 cm, h = +3.0 cm.",
+        "1/v = 1/f − 1/u = −1/20 − 1/(−30) = −1/20 + 1/30 = −1/60.",
+        "v = −60 cm. The screen must be 60 cm in front of the mirror.",
+        "m = −v/u = −(−60)/(−30) = −2. h′ = m h = −6.0 cm."
+      ],
+      "answer": "v = −60 cm; real, inverted; height 6.0 cm",
+      "check": {
+        "type": "mirror",
+        "f": -20,
+        "u": -30,
+        "v": -60,
+        "m": -2
+      }
+    },
+    {
+      "id": "L-SE-3",
+      "q": "Light travels from air into glass of refractive index 1.50. The angle of incidence is 30°. Find the angle of refraction. Take n_air = 1.00.",
+      "given": {
+        "n1": 1.0,
+        "n2": 1.5,
+        "i_deg": 30
+      },
+      "steps": [
+        "Snell's law: 1.00 × sin 30° = 1.50 × sin r.",
+        "sin r = 0.50 / 1.50 = 0.3333.",
+        "r = 19.47°, which is smaller than 30°, so the ray bends towards the normal."
+      ],
+      "answer": "r ≈ 19.5°",
+      "check": {
+        "type": "snell",
+        "n1": 1.0,
+        "n2": 1.5,
+        "i_deg": 30,
+        "r_deg": 19.4712
+      }
+    },
+    {
+      "id": "L-SE-4",
+      "q": "A 2.0 cm tall object is placed 24 cm in front of a convex lens of focal length 16 cm. Find the image position, nature and height.",
+      "given": {
+        "f_cm": 16,
+        "u_cm": -24,
+        "h_cm": 2.0
+      },
+      "steps": [
+        "f = +16 cm, u = −24 cm.",
+        "1/v = 1/f + 1/u = 1/16 + 1/(−24) = 1/16 − 1/24 = 1/48.",
+        "v = +48 cm. The image is real and on the other side of the lens.",
+        "m = v/u = 48/(−24) = −2. h′ = −4.0 cm."
+      ],
+      "answer": "v = +48 cm; real, inverted; height 4.0 cm",
+      "check": {
+        "type": "lens",
+        "f": 16,
+        "u": -24,
+        "v": 48,
+        "m": -2
+      }
+    },
+    {
+      "id": "L-SE-5",
+      "q": "A concave lens has focal length 20 cm. An object is placed 20 cm from the lens. Find the image distance and magnification.",
+      "given": {
+        "f_cm": -20,
+        "u_cm": -20
+      },
+      "steps": [
+        "f = −20 cm, u = −20 cm.",
+        "1/v = 1/f + 1/u = −1/20 − 1/20 = −1/10.",
+        "v = −10 cm. The image is virtual, on the same side as the object.",
+        "m = v/u = (−10)/(−20) = +0.50."
+      ],
+      "answer": "v = −10 cm; m = +0.50; virtual, erect, diminished",
+      "check": {
+        "type": "lens",
+        "f": -20,
+        "u": -20,
+        "v": -10,
+        "m": 0.5
+      }
+    },
+    {
+      "id": "L-SE-6",
+      "q": "Find the power of a concave lens of focal length 50 cm.",
+      "given": {
+        "f_cm": -50
+      },
+      "steps": [
+        "f = −50 cm = −0.50 m.",
+        "P = 1/f = 1/(−0.50) = −2.0 D."
+      ],
+      "answer": "P = −2.0 D",
+      "check": {
+        "type": "power",
+        "f_m": -0.5,
+        "P": -2.0
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "N1",
+      "type": "mirror",
+      "f": -15,
+      "u": -20,
+      "v": -60,
+      "m": -3,
+      "unit": "cm"
+    },
+    {
+      "id": "N2",
+      "type": "mirror",
+      "f": 12,
+      "u": -18,
+      "v": 7.2,
+      "m": 0.4,
+      "unit": "cm"
+    },
+    {
+      "id": "N3",
+      "type": "lens",
+      "f": 10,
+      "u": -15,
+      "v": 30,
+      "m": -2,
+      "unit": "cm"
+    },
+    {
+      "id": "N4",
+      "type": "lens",
+      "f": -12,
+      "u": -24,
+      "v": -8,
+      "m": 0.333333,
+      "unit": "cm"
+    },
+    {
+      "id": "N5",
+      "type": "power",
+      "f_m": 0.25,
+      "P": 4.0
+    },
+    {
+      "id": "N6",
+      "type": "snell",
+      "n1": 1.0,
+      "n2": 1.33,
+      "i_deg": 45,
+      "r_deg": 32.117
+    }
+  ],
+  "mcq": [
+    {
+      "q": "The angle of incidence is the angle between the incident ray and the",
+      "options": [
+        "mirror surface",
+        "normal",
+        "reflected ray",
+        "principal axis"
+      ],
+      "answer": 1,
+      "explanation": "Angles in reflection and refraction are measured from the normal."
+    },
+    {
+      "q": "The laws of reflection apply to",
+      "options": [
+        "only plane mirrors",
+        "only spherical mirrors",
+        "all reflecting surfaces",
+        "only polished metal"
+      ],
+      "answer": 2,
+      "explanation": "The two laws hold for plane and curved reflecting surfaces."
+    },
+    {
+      "q": "The centre of the reflecting surface of a spherical mirror is the",
+      "options": [
+        "focus",
+        "pole",
+        "centre of curvature",
+        "aperture"
+      ],
+      "answer": 1,
+      "explanation": "The pole P lies on the mirror. C is not on the mirror."
+    },
+    {
+      "q": "For a spherical mirror of small aperture, the relation between R and f is",
+      "options": [
+        "R = f",
+        "R = 2f",
+        "R = f/2",
+        "R = 3f"
+      ],
+      "answer": 1,
+      "explanation": "The focus lies midway between P and C, so R = 2f."
+    },
+    {
+      "q": "The focal length of a concave mirror is taken as",
+      "options": [
+        "positive",
+        "negative",
+        "zero",
+        "always 20 cm"
+      ],
+      "answer": 1,
+      "explanation": "The focus of a concave mirror lies to the left of the pole, so f is negative."
+    },
+    {
+      "q": "An object is placed between the pole and focus of a concave mirror. The image is",
+      "options": [
+        "real and inverted",
+        "real and erect",
+        "virtual and erect",
+        "virtual and inverted"
+      ],
+      "answer": 2,
+      "explanation": "This is the shaving-mirror case: virtual, erect and enlarged."
+    },
+    {
+      "q": "A convex mirror always forms an image that is",
+      "options": [
+        "real and inverted",
+        "virtual, erect and diminished",
+        "virtual and enlarged",
+        "real and same size"
+      ],
+      "answer": 1,
+      "explanation": "For a real object, a convex mirror gives a virtual, erect, diminished image."
+    },
+    {
+      "q": "Rear-view mirrors of vehicles are convex because they",
+      "options": [
+        "form enlarged images",
+        "form erect images and give a wide field of view",
+        "form real images",
+        "have negative focal length"
+      ],
+      "answer": 1,
+      "explanation": "The image is erect, and the outward curve shows a larger area of traffic."
+    },
+    {
+      "q": "In the NCERT sign convention, the object distance u is",
+      "options": [
+        "always positive",
+        "always negative",
+        "positive for convex mirrors",
+        "zero"
+      ],
+      "answer": 1,
+      "explanation": "The object is placed to the left, against the incident light, so u is negative."
+    },
+    {
+      "q": "The mirror formula is",
+      "options": [
+        "1/v − 1/u = 1/f",
+        "1/v + 1/u = 1/f",
+        "v + u = f",
+        "1/v + 1/u = 2/f"
+      ],
+      "answer": 1,
+      "explanation": "For spherical mirrors, 1/v + 1/u = 1/f."
+    },
+    {
+      "q": "Magnification of a spherical mirror is",
+      "options": [
+        "m = v/u",
+        "m = −v/u",
+        "m = −u/v",
+        "m = f/u"
+      ],
+      "answer": 1,
+      "explanation": "For mirrors, m = h′/h = −v/u."
+    },
+    {
+      "q": "A negative value of magnification for a mirror means the image is",
+      "options": [
+        "virtual and erect",
+        "real and inverted",
+        "always diminished",
+        "at infinity"
+      ],
+      "answer": 1,
+      "explanation": "Negative m means h′ is negative, so the image is inverted and real."
+    },
+    {
+      "q": "The SI unit of focal length is",
+      "options": [
+        "dioptre",
+        "metre",
+        "candela",
+        "lux"
+      ],
+      "answer": 1,
+      "explanation": "Focal length is a length, so its SI unit is the metre."
+    },
+    {
+      "q": "Refraction occurs because light",
+      "options": [
+        "changes speed when it enters a new medium",
+        "always slows in air",
+        "is absorbed",
+        "travels only in vacuum"
+      ],
+      "answer": 0,
+      "explanation": "A change in speed at a boundary usually changes the direction of the ray."
+    },
+    {
+      "q": "The absolute refractive index of a medium is",
+      "options": [
+        "v/c",
+        "c/v",
+        "c × v",
+        "c − v"
+      ],
+      "answer": 1,
+      "explanation": "n = c/v, where c is the speed in vacuum and v is the speed in the medium."
+    },
+    {
+      "q": "When light goes from air into glass, it bends",
+      "options": [
+        "away from the normal",
+        "towards the normal",
+        "along the normal always",
+        "back into air"
+      ],
+      "answer": 1,
+      "explanation": "Glass is optically denser, so the ray bends towards the normal."
+    },
+    {
+      "q": "Snell's law for light going from medium 1 to medium 2 is",
+      "options": [
+        "n1 / sin i = n2 / sin r",
+        "n1 sin i = n2 sin r",
+        "n1 + sin i = n2 + sin r",
+        "sin i = sin r"
+      ],
+      "answer": 1,
+      "explanation": "n1 sin i = n2 sin r."
+    },
+    {
+      "q": "A ray of light incident along the normal to a glass slab",
+      "options": [
+        "bends towards the normal",
+        "goes undeviated",
+        "reflects fully",
+        "stops"
+      ],
+      "answer": 1,
+      "explanation": "The angle of incidence is 0°, so the ray does not change direction."
+    },
+    {
+      "q": "The lateral shift of a ray through a rectangular glass slab is zero when",
+      "options": [
+        "the slab is thick",
+        "the ray is incident along the normal",
+        "the glass is dense",
+        "the ray is white"
+      ],
+      "answer": 1,
+      "explanation": "Along the normal there is no change in direction, so there is no sideways shift."
+    },
+    {
+      "q": "A convex lens is also called a",
+      "options": [
+        "diverging lens",
+        "converging lens",
+        "plane lens",
+        "cylindrical mirror"
+      ],
+      "answer": 1,
+      "explanation": "A convex lens converges a parallel beam to its focus."
+    },
+    {
+      "q": "The focal length of a concave lens is",
+      "options": [
+        "positive",
+        "negative",
+        "infinite",
+        "equal to R"
+      ],
+      "answer": 1,
+      "explanation": "A concave lens diverges light, and its focal length is negative."
+    },
+    {
+      "q": "The lens formula is",
+      "options": [
+        "1/v + 1/u = 1/f",
+        "1/v − 1/u = 1/f",
+        "v − u = f",
+        "1/v − 1/u = 2/f"
+      ],
+      "answer": 1,
+      "explanation": "For spherical lenses, 1/v − 1/u = 1/f."
+    },
+    {
+      "q": "Magnification produced by a lens is",
+      "options": [
+        "m = −v/u",
+        "m = v/u",
+        "m = u/v",
+        "m = −u/v"
+      ],
+      "answer": 1,
+      "explanation": "For lenses, m = h′/h = v/u."
+    },
+    {
+      "q": "A convex lens used as a magnifying glass has the object",
+      "options": [
+        "beyond 2F",
+        "at 2F",
+        "between the optical centre and F",
+        "at infinity"
+      ],
+      "answer": 2,
+      "explanation": "Between O and F a convex lens forms a virtual, erect, enlarged image."
+    },
+    {
+      "q": "The power of a lens is",
+      "options": [
+        "P = f",
+        "P = 1/f with f in metres",
+        "P = 1/f with f in centimetres",
+        "P = 2f"
+      ],
+      "answer": 1,
+      "explanation": "P = 1/f only when f is in metres. The unit is the dioptre."
+    },
+    {
+      "q": "1 dioptre is the power of a lens of focal length",
+      "options": [
+        "1 cm",
+        "1 mm",
+        "1 m",
+        "100 cm only if concave"
+      ],
+      "answer": 2,
+      "explanation": "1 D = 1 m⁻¹."
+    },
+    {
+      "q": "The power of a concave lens is",
+      "options": [
+        "positive",
+        "negative",
+        "zero",
+        "always −1 D"
+      ],
+      "answer": 1,
+      "explanation": "A concave lens has negative focal length, so its power is negative."
+    },
+    {
+      "q": "Two thin lenses of powers +2.0 D and +0.5 D in contact have net power",
+      "options": [
+        "+1.5 D",
+        "+2.5 D",
+        "+2.0 D",
+        "+0.5 D"
+      ],
+      "answer": 1,
+      "explanation": "Powers add: 2.0 + 0.5 = 2.5 D."
+    },
+    {
+      "q": "A dentist uses a concave mirror to see teeth because the mirror can form",
+      "options": [
+        "a diminished real image",
+        "an enlarged virtual image",
+        "no image",
+        "an inverted image only"
+      ],
+      "answer": 1,
+      "explanation": "When the tooth is between P and F, the image is virtual, erect and enlarged."
+    },
+    {
+      "q": "If the speed of light in a medium is 2 × 10^8 m/s, the refractive index is",
+      "options": [
+        "1.5",
+        "0.67",
+        "2.0",
+        "1.33"
+      ],
+      "answer": 0,
+      "explanation": "n = c/v = (3 × 10^8) / (2 × 10^8) = 1.5."
+    },
+    {
+      "q": "An object is at C of a concave mirror. The image is",
+      "options": [
+        "at F, diminished",
+        "at C, same size, real and inverted",
+        "behind the mirror",
+        "at infinity"
+      ],
+      "answer": 1,
+      "explanation": "When the object is at C, the image is also at C, real, inverted and the same size."
+    },
+    {
+      "q": "The SI unit of power of a lens is",
+      "options": [
+        "metre",
+        "dioptre",
+        "watt",
+        "candela"
+      ],
+      "answer": 1,
+      "explanation": "Lens power is measured in dioptres."
+    }
+  ],
+  "test": [
+    {
+      "q": "A ray parallel to the principal axis of a concave mirror, after reflection, passes through",
+      "options": [
+        "the pole",
+        "the principal focus",
+        "the centre of curvature",
+        "infinity"
+      ],
+      "answer": 1,
+      "explanation": "That is the definition of the principal focus of a concave mirror."
+    },
+    {
+      "q": "The radius of curvature of a convex mirror is 30 cm. Its focal length is",
+      "options": [
+        "+15 cm",
+        "−15 cm",
+        "+30 cm",
+        "−30 cm"
+      ],
+      "answer": 0,
+      "explanation": "f = R/2 = +15 cm for a convex mirror."
+    },
+    {
+      "q": "Which mirror can form a virtual, erect and enlarged image?",
+      "options": [
+        "convex mirror",
+        "plane mirror only",
+        "concave mirror",
+        "none"
+      ],
+      "answer": 2,
+      "explanation": "A concave mirror does this when the object is between P and F."
+    },
+    {
+      "q": "An object is 20 cm in front of a concave mirror of focal length 15 cm. The image distance is",
+      "options": [
+        "−60 cm",
+        "+60 cm",
+        "−12 cm",
+        "+12 cm"
+      ],
+      "answer": 0,
+      "explanation": "1/v = 1/f − 1/u = −1/15 + 1/20 = −1/60, so v = −60 cm."
+    },
+    {
+      "q": "Light enters water from air. Compared with air, the speed of light in water is",
+      "options": [
+        "greater",
+        "smaller",
+        "the same",
+        "zero"
+      ],
+      "answer": 1,
+      "explanation": "Water has n > 1, so v = c/n is smaller."
+    },
+    {
+      "q": "A convex lens of focal length 25 cm has power",
+      "options": [
+        "+4 D",
+        "+0.25 D",
+        "−4 D",
+        "+25 D"
+      ],
+      "answer": 0,
+      "explanation": "f = 0.25 m, P = 1/0.25 = +4 D."
+    },
+    {
+      "q": "For a lens, a negative magnification means the image is",
+      "options": [
+        "virtual",
+        "real and inverted",
+        "erect",
+        "always diminished"
+      ],
+      "answer": 1,
+      "explanation": "m = v/u is negative when v is positive and u is negative, which is a real inverted image."
+    },
+    {
+      "q": "The splitting of white light is not part of this chapter. In this chapter, a glass slab mainly shows",
+      "options": [
+        "dispersion only",
+        "lateral displacement of the ray",
+        "polarisation",
+        "interference"
+      ],
+      "answer": 1,
+      "explanation": "A rectangular slab shifts the ray sideways; the emergent ray is parallel to the incident ray."
+    },
+    {
+      "q": "If u = −30 cm and v = −60 cm for a mirror, magnification is",
+      "options": [
+        "+2",
+        "−2",
+        "+0.5",
+        "−0.5"
+      ],
+      "answer": 1,
+      "explanation": "m = −v/u = −(−60)/(−30) = −2."
+    },
+    {
+      "q": "A concave lens always forms, for a real object, an image that is",
+      "options": [
+        "real and inverted",
+        "virtual, erect and diminished",
+        "virtual and enlarged",
+        "real and enlarged"
+      ],
+      "answer": 1,
+      "explanation": "A concave lens diverges rays, so the image is virtual, erect and smaller."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "The angle of incidence is the angle between the incident ray and the",
+          "options": [
+            "mirror surface",
+            "normal",
+            "reflected ray",
+            "principal axis"
+          ],
+          "answer": 1,
+          "explanation": "Angles in reflection and refraction are measured from the normal."
+        },
+        {
+          "q": "The laws of reflection apply to",
+          "options": [
+            "only plane mirrors",
+            "only spherical mirrors",
+            "all reflecting surfaces",
+            "only polished metal"
+          ],
+          "answer": 2,
+          "explanation": "The two laws hold for plane and curved reflecting surfaces."
+        },
+        {
+          "q": "The centre of the reflecting surface of a spherical mirror is the",
+          "options": [
+            "focus",
+            "pole",
+            "centre of curvature",
+            "aperture"
+          ],
+          "answer": 1,
+          "explanation": "The pole P lies on the mirror. C is not on the mirror."
+        },
+        {
+          "q": "For a spherical mirror of small aperture, the relation between R and f is",
+          "options": [
+            "R = f",
+            "R = 2f",
+            "R = f/2",
+            "R = 3f"
+          ],
+          "answer": 1,
+          "explanation": "The focus lies midway between P and C, so R = 2f."
+        },
+        {
+          "q": "The focal length of a concave mirror is taken as",
+          "options": [
+            "positive",
+            "negative",
+            "zero",
+            "always 20 cm"
+          ],
+          "answer": 1,
+          "explanation": "The focus of a concave mirror lies to the left of the pole, so f is negative."
+        },
+        {
+          "q": "An object is placed between the pole and focus of a concave mirror. The image is",
+          "options": [
+            "real and inverted",
+            "real and erect",
+            "virtual and erect",
+            "virtual and inverted"
+          ],
+          "answer": 2,
+          "explanation": "This is the shaving-mirror case: virtual, erect and enlarged."
+        }
+      ],
+      "fill": [
+        "The angle of incidence is equal to the angle of ______.",
+        "The centre of the reflecting surface of a spherical mirror is called the ______.",
+        "For a spherical mirror of small aperture, R = ______ f.",
+        "The SI unit of power of a lens is the ______.",
+        "Light bends ______ the normal when it enters glass from air."
+      ],
+      "tf": [
+        "A convex mirror can form a real image of a real object.",
+        "The object distance u is negative in the NCERT convention.",
+        "A plane mirror forms a real image.",
+        "The focal length of a concave lens is negative.",
+        "1 dioptre is the power of a lens of focal length 1 cm."
+      ],
+      "match": [
+        [
+          "Concave mirror",
+          "f is negative"
+        ],
+        [
+          "Convex lens",
+          "f is positive"
+        ],
+        [
+          "n = c/v",
+          "Absolute refractive index"
+        ],
+        [
+          "P = 1/f",
+          "Power of a lens"
+        ]
+      ],
+      "vsa": [
+        "Define the principal focus of a concave mirror.",
+        "Name the mirror used as a rear-view mirror.",
+        "Write the mirror formula.",
+        "What is refraction of light?"
+      ],
+      "short": [
+        "State the two laws of reflection.",
+        "List two uses of a concave mirror.",
+        "Why does a pencil partly in water look bent?",
+        "Define 1 dioptre."
+      ],
+      "long": [
+        "Describe the New Cartesian sign convention for spherical mirrors.",
+        "Draw a labelled ray diagram for an object beyond C of a concave mirror. State the nature of the image."
+      ],
+      "numerical": [
+        "The radius of curvature of a spherical mirror is 20 cm. Find its focal length.",
+        "Find the power of a convex lens of focal length 50 cm."
+      ],
+      "application": [
+        "Why can a small convex mirror show a tall building?",
+        "A solar cooker uses a concave reflector. Why?"
+      ],
+      "hots": [
+        "An object is moved from infinity towards a convex mirror. How does the image change?"
+      ],
+      "case": [
+        "A driver looks at a convex wing mirror and sees a car behind. The image is erect and small. (a) Why is the image erect? (b) Why is a convex mirror preferred to a plane mirror? (c) Is the focal length positive or negative?"
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "A convex mirror always forms an image that is",
+          "options": [
+            "real and inverted",
+            "virtual, erect and diminished",
+            "virtual and enlarged",
+            "real and same size"
+          ],
+          "answer": 1,
+          "explanation": "For a real object, a convex mirror gives a virtual, erect, diminished image."
+        },
+        {
+          "q": "Rear-view mirrors of vehicles are convex because they",
+          "options": [
+            "form enlarged images",
+            "form erect images and give a wide field of view",
+            "form real images",
+            "have negative focal length"
+          ],
+          "answer": 1,
+          "explanation": "The image is erect, and the outward curve shows a larger area of traffic."
+        },
+        {
+          "q": "In the NCERT sign convention, the object distance u is",
+          "options": [
+            "always positive",
+            "always negative",
+            "positive for convex mirrors",
+            "zero"
+          ],
+          "answer": 1,
+          "explanation": "The object is placed to the left, against the incident light, so u is negative."
+        },
+        {
+          "q": "The mirror formula is",
+          "options": [
+            "1/v − 1/u = 1/f",
+            "1/v + 1/u = 1/f",
+            "v + u = f",
+            "1/v + 1/u = 2/f"
+          ],
+          "answer": 1,
+          "explanation": "For spherical mirrors, 1/v + 1/u = 1/f."
+        },
+        {
+          "q": "Magnification of a spherical mirror is",
+          "options": [
+            "m = v/u",
+            "m = −v/u",
+            "m = −u/v",
+            "m = f/u"
+          ],
+          "answer": 1,
+          "explanation": "For mirrors, m = h′/h = −v/u."
+        },
+        {
+          "q": "A negative value of magnification for a mirror means the image is",
+          "options": [
+            "virtual and erect",
+            "real and inverted",
+            "always diminished",
+            "at infinity"
+          ],
+          "answer": 1,
+          "explanation": "Negative m means h′ is negative, so the image is inverted and real."
+        }
+      ],
+      "fill": [
+        "Magnification of a mirror is m = ______.",
+        "The lens formula is 1/v − 1/u = ______.",
+        "Absolute refractive index n = ______."
+      ],
+      "tf": [
+        "For a lens, m = v/u.",
+        "A ray along the normal to a glass slab is laterally displaced.",
+        "Powers of thin lenses in contact are added algebraically."
+      ],
+      "match": [
+        [
+          "Object at F of concave mirror",
+          "Image at infinity"
+        ],
+        [
+          "Object between O and F of convex lens",
+          "Virtual enlarged image"
+        ],
+        [
+          "Concave lens",
+          "Always virtual diminished image"
+        ]
+      ],
+      "vsa": [
+        "Write the relation between m, v and u for a lens.",
+        "Give the sign of f for a convex mirror."
+      ],
+      "short": [
+        "Distinguish a real image from a virtual image.",
+        "State Snell's law.",
+        "Why is the emergent ray from a glass slab parallel to the incident ray?"
+      ],
+      "long": [
+        "Explain image formation by a convex lens for an object between F and 2F. Include a ray diagram description.",
+        "Describe refraction through a rectangular glass slab."
+      ],
+      "numerical": [
+        "An object 3 cm high is 30 cm in front of a concave mirror of focal length 20 cm. Find v, m and h′.",
+        "A convex lens has f = 16 cm. An object is 24 cm from the lens. Find v and m.",
+        "Light goes from air to glass, n = 1.50, i = 30°. Find r."
+      ],
+      "application": [
+        "An optician writes +2.0 D. What kind of lens is this, and what is its focal length?"
+      ],
+      "hots": [
+        "A concave mirror forms a three-times magnified real image of an object 10 cm in front of it. Where is the image?"
+      ],
+      "case": [
+        "Meera places a candle 24 cm from a convex lens of focal length 16 cm and catches a sharp image on a screen. (a) Find v. (b) Is the image erect or inverted? (c) If the candle is 2 cm tall, how tall is the image?"
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "The SI unit of focal length is",
+          "options": [
+            "dioptre",
+            "metre",
+            "candela",
+            "lux"
+          ],
+          "answer": 1,
+          "explanation": "Focal length is a length, so its SI unit is the metre."
+        },
+        {
+          "q": "Refraction occurs because light",
+          "options": [
+            "changes speed when it enters a new medium",
+            "always slows in air",
+            "is absorbed",
+            "travels only in vacuum"
+          ],
+          "answer": 0,
+          "explanation": "A change in speed at a boundary usually changes the direction of the ray."
+        },
+        {
+          "q": "The absolute refractive index of a medium is",
+          "options": [
+            "v/c",
+            "c/v",
+            "c × v",
+            "c − v"
+          ],
+          "answer": 1,
+          "explanation": "n = c/v, where c is the speed in vacuum and v is the speed in the medium."
+        },
+        {
+          "q": "When light goes from air into glass, it bends",
+          "options": [
+            "away from the normal",
+            "towards the normal",
+            "along the normal always",
+            "back into air"
+          ],
+          "answer": 1,
+          "explanation": "Glass is optically denser, so the ray bends towards the normal."
+        },
+        {
+          "q": "Snell's law for light going from medium 1 to medium 2 is",
+          "options": [
+            "n1 / sin i = n2 / sin r",
+            "n1 sin i = n2 sin r",
+            "n1 + sin i = n2 + sin r",
+            "sin i = sin r"
+          ],
+          "answer": 1,
+          "explanation": "n1 sin i = n2 sin r."
+        },
+        {
+          "q": "A ray of light incident along the normal to a glass slab",
+          "options": [
+            "bends towards the normal",
+            "goes undeviated",
+            "reflects fully",
+            "stops"
+          ],
+          "answer": 1,
+          "explanation": "The angle of incidence is 0°, so the ray does not change direction."
+        }
+      ],
+      "fill": [
+        "If n = 1.5, the speed of light in the medium is ______ m/s, taking c = 3 × 10^8 m/s.",
+        "For a mirror, m = −2 means the image is ______ times the object and inverted."
+      ],
+      "tf": [
+        "If m is positive for a mirror, the image is virtual.",
+        "A concave lens can form a real image of a real object."
+      ],
+      "match": [
+        [
+          "+4 D",
+          "f = +25 cm"
+        ],
+        [
+          "−2 D",
+          "f = −50 cm"
+        ],
+        [
+          "n = 1.33",
+          "approximate refractive index of water"
+        ]
+      ],
+      "vsa": [
+        "A lens has power −2.5 D. Find f in metres."
+      ],
+      "short": [
+        "Show that a convex mirror always gives |m| < 1 for a real object at a finite distance.",
+        "Find the net power of lenses +1.5 D and −0.5 D in contact."
+      ],
+      "long": [
+        "An object is placed 20 cm from a concave lens of focal length 12 cm. Find the image position, nature and magnification. Show every sign."
+      ],
+      "numerical": [
+        "A convex mirror has R = 2.4 m. A scooter is 3.6 m away. Find v and m.",
+        "A concave lens has f = 20 cm and the object is 20 cm away. Find v and m.",
+        "Find r when light goes from air to water, n = 1.33, i = 45°."
+      ],
+      "application": [
+        "A camera uses a convex lens to form a real image on a sensor. Where must the object lie relative to F?"
+      ],
+      "hots": [
+        "Two thin lenses of focal lengths 20 cm and −50 cm are placed in contact. Find the power and focal length of the combination."
+      ],
+      "case": [
+        "In a lab, parallel rays from a distant window form a sharp image 15 cm from a convex lens. (a) What is f? (b) What is P? (c) Where is the image of an object placed 30 cm from the lens? (d) Find m."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Draw ray diagrams for a concave mirror when the object is (i) beyond C (ii) between P and F.",
+      "An object is 18 cm in front of a convex mirror of focal length 12 cm. Find v and m.",
+      "A convex lens of power +5 D is used as a magnifying glass. Find its focal length in centimetres.",
+      "Light goes from air into a liquid with n = 1.25. If i = 40°, find r.",
+      "Write four exam points on sign convention."
+    ],
+    "extra": [
+      "A needle is placed 50 cm from a convex lens and a real image of the same size forms on the other side. Find the object distance, f and P. (Hint: |m| = 1 and the image is real.)",
+      "Explain why the letters under a glass slab appear raised."
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "See with rays",
+      "body": "Light from a lamp hits a book and some of it reaches your eye. Draw that path as a straight arrow. This ray model is enough for mirrors and lenses in Class 10."
+    },
+    {
+      "title": "Meet a spherical mirror",
+      "body": "Look at the hollow side of a steel spoon: that is like a concave mirror. The bulging side is like a convex mirror. Name P, C, F and the principal axis on a sketch."
+    },
+    {
+      "title": "Move the object",
+      "body": "Use the ray-diagram simulator. Place the object beyond C of a concave mirror. The image is real, inverted and small. Move the object between F and P. The image becomes virtual, erect and large — the shaving-mirror case."
+    },
+    {
+      "title": "Put signs on numbers",
+      "body": "Before any calculation, write u as negative. Write f as negative for a concave mirror and positive for a convex mirror. Then use 1/v + 1/u = 1/f."
+    },
+    {
+      "title": "Watch a ray bend",
+      "body": "Open the Snell demo. Increase the angle in air. The ray in glass bends closer to the normal because glass is optically denser."
+    },
+    {
+      "title": "Lenses and power",
+      "body": "A convex lens can form a real image on a screen. A concave lens cannot. Convert f to metres and compute P = 1/f. A short focal length means a more powerful lens."
+    }
+  ],
+  "activity": {
+    "title": "Spoon and pencil",
+    "steps": [
+      "Hold a shiny steel spoon and look at your face in the hollow side. Move it away slowly. Note when the image turns upside down.",
+      "Repeat with the bulging side. The image stays erect and smaller.",
+      "Stand a pencil in a glass of water and look from the side. The pencil appears bent at the water surface."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "Why is u negative in the NCERT convention?",
+      "a": "The object is placed to the left of the mirror or lens, against the direction of incident light."
+    },
+    {
+      "q": "Which mirror always gives an erect image of a real object?",
+      "a": "A convex mirror."
+    },
+    {
+      "q": "What is 1 dioptre?",
+      "a": "The power of a lens whose focal length is 1 metre."
+    }
+  ],
+  "summary": [
+    "Laws of reflection apply to all mirrors.",
+    "Concave mirrors can form real or virtual images; convex mirrors form virtual, erect, diminished images.",
+    "Use the New Cartesian sign convention with the mirror and lens formulae.",
+    "Refraction occurs because light changes speed. n = c/v and n1 sin i = n2 sin r.",
+    "Convex lenses can form real or virtual images; concave lenses form virtual, erect, diminished images.",
+    "Power of a lens is P = 1/f with f in metres, measured in dioptres."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Light[Light as rays] --> Refl[Reflection]\n  Light --> Refr[Refraction]\n  Refl --> PM[Plane mirror]\n  Refl --> SM[Spherical mirrors]\n  SM --> Cav[Concave]\n  SM --> Cvx[Convex]\n  Cav --> MF[Mirror formula and m = -v/u]\n  Cvx --> MF\n  Refr --> RI[Refractive index n = c/v]\n  Refr --> Snell[Snell's law]\n  Refr --> Lens[Spherical lenses]\n  Lens --> CxL[Convex lens]\n  Lens --> CcL[Concave lens]\n  CxL --> LF[Lens formula and m = v/u]\n  CcL --> LF\n  LF --> Power[Power P = 1/f]",
+  "revision_points": [
+    "∠i = ∠r; rays and normal are coplanar.",
+    "Concave: f < 0. Convex mirror: f > 0. Object: u < 0.",
+    "1/v + 1/u = 1/f; m = −v/u for mirrors.",
+    "Convex lens: f > 0. Concave lens: f < 0.",
+    "1/v − 1/u = 1/f; m = v/u for lenses.",
+    "n = c/v; denser medium → smaller speed → ray bends towards the normal.",
+    "P = 1/f (f in m). Convex: +P. Concave: −P."
+  ]
+}

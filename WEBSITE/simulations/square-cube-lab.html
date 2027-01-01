@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Square and cube lab</title>
+  <style>
+    :root { font-family: "Segoe UI", system-ui, sans-serif; color: #1c2430; }
+    body { margin: 0; background: #f6f1e8; }
+    header, main, section { padding: 12px 16px; }
+    h1, h2 { margin: 0 0 8px; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    canvas { background: #fff; border: 1px solid #d9d0c1; border-radius: 12px; max-width: 100%; }
+    .card { background: #fff; border: 1px solid #d9d0c1; border-radius: 12px; padding: 12px; margin: 10px 0; }
+    input[type=number] { width: 8rem; font: inherit; padding: 6px; }
+    .ok { color: #1f7a4d; font-weight: 700; }
+    .bad { color: #b42318; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Square and cube lab</h1>
+    <p>Visualise n² and n³, test a number, find a root by prime factors, and explore patterns from the Class 8 chapter.</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>1. Square and cube visualiser</h2>
+      <div class="row">
+        <label>n <input id="n" type="range" min="1" max="12" value="5"></label>
+        <span id="nlabel"></span>
+      </div>
+      <canvas id="sq" width="360" height="360"></canvas>
+      <canvas id="cu" width="420" height="280"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>2. Perfect square and cube check</h2>
+      <div class="row">
+        <label>Number <input id="num" type="number" min="1" max="1000000" value="1764"></label>
+        <button id="check" type="button">Check</button>
+      </div>
+      <div id="checkOut"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. Prime factorisation method for roots</h2>
+      <div id="factorOut"></div>
+    </section>
+
+    <section class="card">
+      <h2>4. Patterns explorer</h2>
+      <p>Units digit of n², sum of the first n odd numbers, and the next square from n² + (2n+1).</p>
+      <div id="patOut"></div>
+    </section>
+  </main>
+  <script>
+    function primes(n) {
+      const f = {};
+      let x = n;
+      for (let p = 2; p * p <= x; p++) {
+        while (x % p === 0) { f[p] = (f[p] || 0) + 1; x /= p; }
+      }
+      if (x > 1) f[x] = (f[x] || 0) + 1;
+      return f;
+    }
+    function formatFactors(f) {
+      return Object.entries(f).map(([p, e]) => e === 1 ? p : `${p}^${e}`).join(" × ") || "1";
+    }
+    function isSquare(n) {
+      const r = Math.round(Math.sqrt(n));
+      return r * r === n;
+    }
+    function isCube(n) {
+      const r = Math.round(Math.cbrt(n));
+      return r * r * r === n;
+    }
+
+    const nEl = document.getElementById("n");
+    const sq = document.getElementById("sq");
+    const cu = document.getElementById("cu");
+
+    function drawVisual() {
+      const n = Number(nEl.value);
+      document.getElementById("nlabel").textContent = `n = ${n}, n² = ${n*n}, n³ = ${n*n*n}`;
+      const sctx = sq.getContext("2d");
+      sctx.clearRect(0, 0, sq.width, sq.height);
+      const pad = 20, size = (sq.width - pad * 2) / n;
+      sctx.fillStyle = "#0f4c5c";
+      for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+        sctx.beginPath();
+        sctx.arc(pad + j * size + size / 2, pad + i * size + size / 2, Math.max(2, size * 0.28), 0, Math.PI * 2);
+        sctx.fill();
+      }
+      const cctx = cu.getContext("2d");
+      cctx.clearRect(0, 0, cu.width, cu.height);
+      const dx = 18, dy = 12, s = Math.min(22, 180 / n);
+      cctx.strokeStyle = "#0f4c5c";
+      for (let z = n - 1; z >= 0; z--) {
+        for (let y = 0; y < n; y++) {
+          for (let x = 0; x < n; x++) {
+            const px = 40 + x * s + z * dx;
+            const py = 200 - y * s - z * dy;
+            cctx.fillStyle = `rgba(15,76,92,${0.25 + 0.5 * (y / n)})`;
+            cctx.fillRect(px, py - s, s - 2, s - 2);
+            cctx.strokeRect(px, py - s, s - 2, s - 2);
+          }
+        }
+      }
+      cctx.fillStyle = "#1c2430";
+      cctx.fillText(`${n} layers of ${n}×${n} = ${n*n*n} unit cubes`, 16, 24);
+      updatePatterns(n);
+    }
+
+    function updatePatterns(n) {
+      const sqn = n * n;
+      const next = (n + 1) * (n + 1);
+      const odd = 2 * n + 1;
+      let sum = 0;
+      for (let k = 1; k <= n; k++) sum += 2 * k - 1;
+      document.getElementById("patOut").innerHTML = `
+        <p>${n}² = ${sqn}. Units digit of the square: ${sqn % 10}.</p>
+        <p>Sum of the first ${n} odd numbers = ${sum}, which equals ${n}².</p>
+        <p>${n}² + ${odd} = ${sqn + odd} = ${n + 1}² = ${next}.</p>
+        <p>There are ${2 * n} natural numbers between ${n}² and ${n + 1}².</p>`;
+    }
+
+    function runCheck() {
+      const n = Number(document.getElementById("num").value);
+      if (!Number.isInteger(n) || n < 1) {
+        document.getElementById("checkOut").textContent = "Enter a positive whole number.";
+        return;
+      }
+      const f = primes(n);
+      const even = Object.values(f).every((e) => e % 2 === 0);
+      const trip = Object.values(f).every((e) => e % 3 === 0);
+      const units = n % 10;
+      const unitsBlock = [2, 3, 7, 8].includes(units);
+      document.getElementById("checkOut").innerHTML = `
+        <p>Prime factorisation: ${n} = ${formatFactors(f)}</p>
+        <p class="${isSquare(n) ? "ok" : "bad"}">${n} is ${isSquare(n) ? "" : "not "}a perfect square${isSquare(n) ? "; √" + n + " = " + Math.round(Math.sqrt(n)) : ""}.</p>
+        <p class="${isCube(n) ? "ok" : "bad"}">${n} is ${isCube(n) ? "" : "not "}a perfect cube${isCube(n) ? "; ∛" + n + " = " + Math.round(Math.cbrt(n)) : ""}.</p>
+        <p>Even exponents: ${even ? "yes" : "no"}. Exponents multiples of 3: ${trip ? "yes" : "no"}.</p>
+        ${unitsBlock ? `<p>Units digit ${units} already rules out a perfect square.</p>` : ""}`;
+      let html = `<p>${n} = ${formatFactors(f)}</p>`;
+      if (even) {
+        const rootF = Object.fromEntries(Object.entries(f).map(([p, e]) => [p, e / 2]));
+        html += `<p>Pair the factors: √${n} = ${formatFactors(rootF)} = ${Math.round(Math.sqrt(n))}.</p>`;
+      } else {
+        html += `<p>The factors cannot be split into two identical groups, so there is no integer square root.</p>`;
+      }
+      if (trip) {
+        const rootF = Object.fromEntries(Object.entries(f).map(([p, e]) => [p, e / 3]));
+        html += `<p>Group in triplets: ∛${n} = ${formatFactors(rootF)} = ${Math.round(Math.cbrt(n))}.</p>`;
+      } else {
+        html += `<p>The factors cannot be split into three identical groups, so there is no integer cube root.</p>`;
+      }
+      document.getElementById("factorOut").innerHTML = html;
+    }
+
+    nEl.addEventListener("input", drawVisual);
+    document.getElementById("check").addEventListener("click", runCheck);
+    drawVisual();
+    runCheck();
+  </script>
+</body>
+</html>
