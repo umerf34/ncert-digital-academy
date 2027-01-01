@@ -1,0 +1,1035 @@
+{
+  "id": "C10-MATH-CH04",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Quadratic Equations",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 4,
+  "objectives": [
+    "Write a quadratic in standard form.",
+    "Solve by factorisation and the quadratic formula.",
+    "Use the discriminant."
+  ],
+  "prerequisites": [
+    "Polynomials and factorisation.",
+    "Square roots."
+  ],
+  "definitions": [
+    {
+      "term": "Discriminant",
+      "meaning": "The quantity D = b² − 4ac."
+    },
+    {
+      "term": "Root",
+      "meaning": "A value of x that satisfies the equation."
+    }
+  ],
+  "applications": [
+    "A quadratic equation can model a rectangular area or a simple motion condition."
+  ],
+  "activity": {
+    "title": "Three discriminants",
+    "steps": [
+      "Open the quadratic solver.",
+      "Try D > 0, D = 0 and D < 0.",
+      "Match the parabola to the roots."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What does D < 0 mean?",
+      "a": "No real roots."
+    }
+  ],
+  "learn_html": "<p>A quadratic equation is \\(ax^{2}+bx+c=0\\) with \\(a\\ne 0\\). The discriminant decides the nature of the roots.</p>\n<div class='formula'>\\[D=b^{2}-4ac\\]</div>\n<div class='formula'>\\[x=\\frac{-b\\pm\\sqrt{D}}{2a}\\]</div>\n<p>If \\(D&gt;0\\), two distinct real roots. If \\(D=0\\), two equal real roots. If \\(D&lt;0\\), no real roots. The parabola tool shows these three cases.</p>",
+  "formulas": [
+    {
+      "name": "Discriminant",
+      "expr": "D = b² − 4ac",
+      "latex": "D=b^{2}-4ac"
+    },
+    {
+      "name": "Quadratic formula",
+      "expr": "x = [−b ± √D]/2a",
+      "latex": "x=\\frac{-b\\pm\\sqrt{D}}{2a}"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "Q-SE-1",
+      "q": "Solve x² − 5x + 6 = 0 and state the nature of the roots.",
+      "steps": [
+        "D = (−5)² − 4×1×6 = 25 − 24 = 1 > 0.",
+        "Two distinct real roots.",
+        "x = [5 ± 1] / 2.",
+        "x = 3 or x = 2."
+      ],
+      "aligned": [
+        "D=b^{2}-4ac=1",
+        "x=\\frac{5\\pm 1}{2}",
+        "x=3,\\quad x=2"
+      ],
+      "answer": "2 and 3, distinct real roots",
+      "check": {
+        "type": "quadratic_roots",
+        "a": 1,
+        "b": -5,
+        "c": 6,
+        "roots": [
+          2,
+          3
+        ],
+        "D": 1
+      }
+    },
+    {
+      "id": "Q-SE-2",
+      "q": "Find the discriminant of x² − 4x + 4 = 0 and the roots.",
+      "steps": [
+        "D = 16 − 16 = 0.",
+        "Equal roots.",
+        "x = 4/2 = 2."
+      ],
+      "aligned": [
+        "D=0",
+        "x=-\\frac{b}{2a}=2"
+      ],
+      "answer": "D = 0, root 2 repeated",
+      "check": {
+        "type": "quadratic_roots",
+        "a": 1,
+        "b": -4,
+        "c": 4,
+        "roots": [
+          2,
+          2
+        ],
+        "D": 0
+      }
+    },
+    {
+      "id": "Q-SE-3",
+      "q": "Show that x² + 1 = 0 has no real root.",
+      "steps": [
+        "D = 0 − 4 = −4 < 0.",
+        "There is no real square root of a negative number.",
+        "So there is no real root."
+      ],
+      "aligned": [
+        "D=-4<0"
+      ],
+      "answer": "No real roots",
+      "check": {
+        "type": "quadratic_roots",
+        "a": 1,
+        "b": 0,
+        "c": 1,
+        "roots": [],
+        "D": -4
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "Q1",
+      "type": "quadratic_roots",
+      "a": 1,
+      "b": -7,
+      "c": 10,
+      "roots": [
+        2,
+        5
+      ],
+      "D": 9
+    }
+  ],
+  "mcq": [
+    {
+      "q": "The standard form of a quadratic equation is",
+      "options": [
+        "ax² + bx + c = 0, a ≠ 0",
+        "ax + b = 0",
+        "ax³ = 0",
+        "a/x = 0"
+      ],
+      "answer": 0,
+      "explanation": "Degree 2 equation."
+    },
+    {
+      "q": "The discriminant is",
+      "options": [
+        "b² − 4ac",
+        "b² + 4ac",
+        "2a",
+        "−b/2a"
+      ],
+      "answer": 0,
+      "explanation": "D = b² − 4ac."
+    },
+    {
+      "q": "If D > 0, the roots are",
+      "options": [
+        "two distinct real roots",
+        "two equal real roots",
+        "no real roots",
+        "always zero"
+      ],
+      "answer": 0,
+      "explanation": "Positive discriminant."
+    },
+    {
+      "q": "If D = 0, the roots are",
+      "options": [
+        "equal real roots",
+        "distinct real roots",
+        "no real roots",
+        "imaginary only in this course"
+      ],
+      "answer": 0,
+      "explanation": "Repeated root."
+    },
+    {
+      "q": "If D < 0, the equation has",
+      "options": [
+        "no real roots",
+        "two real roots",
+        "one real root",
+        "infinitely many roots"
+      ],
+      "answer": 0,
+      "explanation": "Negative discriminant."
+    },
+    {
+      "q": "The quadratic formula is",
+      "options": [
+        "x = [−b ± √D] / 2a",
+        "x = −b/2a only",
+        "x = c/a",
+        "x = b² − 4ac"
+      ],
+      "answer": 0,
+      "explanation": "Standard formula."
+    },
+    {
+      "q": "Roots of x² − 5x + 6 = 0 are",
+      "options": [
+        "2 and 3",
+        "1 and 6",
+        "−2 and −3",
+        "5 and 6"
+      ],
+      "answer": 0,
+      "explanation": "D = 1, roots 2 and 3."
+    },
+    {
+      "q": "Discriminant of x² − 5x + 6 = 0 is",
+      "options": [
+        "1",
+        "25",
+        "0",
+        "−1"
+      ],
+      "answer": 0,
+      "explanation": "25 − 24 = 1."
+    },
+    {
+      "q": "x² − 4x + 4 = 0 has discriminant",
+      "options": [
+        "0",
+        "4",
+        "16",
+        "−4"
+      ],
+      "answer": 0,
+      "explanation": "16 − 16 = 0."
+    },
+    {
+      "q": "The equal roots of x² − 4x + 4 = 0 are",
+      "options": [
+        "2 and 2",
+        "4 and 1",
+        "−2 and −2",
+        "0 and 4"
+      ],
+      "answer": 0,
+      "explanation": "(x − 2)² = 0."
+    },
+    {
+      "q": "x² + 1 = 0 has",
+      "options": [
+        "no real roots",
+        "roots 1 and −1",
+        "root 0",
+        "root 1"
+      ],
+      "answer": 0,
+      "explanation": "D = −4."
+    },
+    {
+      "q": "Sum of roots of ax² + bx + c = 0 is",
+      "options": [
+        "−b/a",
+        "b/a",
+        "c/a",
+        "−c/a"
+      ],
+      "answer": 0,
+      "explanation": "Same relation as polynomials."
+    },
+    {
+      "q": "Product of roots is",
+      "options": [
+        "c/a",
+        "−c/a",
+        "b/a",
+        "−b/a"
+      ],
+      "answer": 0,
+      "explanation": "αβ = c/a."
+    },
+    {
+      "q": "(x − 1)(x − 4) = 0 has roots",
+      "options": [
+        "1 and 4",
+        "−1 and −4",
+        "1 and −4",
+        "0 and 4"
+      ],
+      "answer": 0,
+      "explanation": "Each factor zero."
+    },
+    {
+      "q": "If a root is 3, then x − 3 is a",
+      "options": [
+        "factor",
+        "discriminant",
+        "degree",
+        "constant only"
+      ],
+      "answer": 0,
+      "explanation": "Factor theorem."
+    },
+    {
+      "q": "2x² − 8x + 6 = 0 has roots",
+      "options": [
+        "1 and 3",
+        "2 and 3",
+        "−1 and −3",
+        "0 and 3"
+      ],
+      "answer": 0,
+      "explanation": "Divide by 2: x² − 4x + 3 = 0."
+    },
+    {
+      "q": "Nature of roots depends on",
+      "options": [
+        "the discriminant",
+        "only the constant term",
+        "the graph colour",
+        "the degree of a linear equation"
+      ],
+      "answer": 0,
+      "explanation": "Sign of D."
+    },
+    {
+      "q": "x² = 9 has roots",
+      "options": [
+        "3 and −3",
+        "9 and −9",
+        "3 only",
+        "0 and 9"
+      ],
+      "answer": 0,
+      "explanation": "x = ±3."
+    },
+    {
+      "q": "The parabola y = x² − 5x + 6 meets the x-axis at",
+      "options": [
+        "x = 2 and x = 3",
+        "x = 5 only",
+        "nowhere",
+        "x = 6 only"
+      ],
+      "answer": 0,
+      "explanation": "Those are the roots."
+    },
+    {
+      "q": "If D > 0, the parabola cuts the x-axis at",
+      "options": [
+        "two points",
+        "one point",
+        "no point",
+        "three points"
+      ],
+      "answer": 0,
+      "explanation": "Two distinct real roots."
+    },
+    {
+      "q": "If D = 0, the parabola",
+      "options": [
+        "touches the x-axis at one point",
+        "cuts at two points",
+        "never meets the x-axis",
+        "is a line"
+      ],
+      "answer": 0,
+      "explanation": "Equal roots."
+    },
+    {
+      "q": "Factorisation of x² − 5x + 6 is",
+      "options": [
+        "(x − 2)(x − 3)",
+        "(x + 2)(x + 3)",
+        "(x − 1)(x − 6)",
+        "(x + 1)(x − 6)"
+      ],
+      "answer": 0,
+      "explanation": "Numbers 2 and 3."
+    },
+    {
+      "q": "For x² − 2x − 3 = 0, D equals",
+      "options": [
+        "16",
+        "4",
+        "−8",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "4 + 12 = 16."
+    },
+    {
+      "q": "Roots of x² − 2x − 3 = 0 are",
+      "options": [
+        "3 and −1",
+        "1 and 3",
+        "−3 and 1",
+        "2 and 3"
+      ],
+      "answer": 0,
+      "explanation": "(x − 3)(x + 1) = 0."
+    },
+    {
+      "q": "A quadratic equation has at most",
+      "options": [
+        "two roots",
+        "one root",
+        "three roots",
+        "no root ever"
+      ],
+      "answer": 0,
+      "explanation": "Degree 2."
+    },
+    {
+      "q": "If one root of x² − 6x + k = 0 is 2, then k is",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "4 − 12 + k = 0."
+    },
+    {
+      "q": "The roots of x² − 7x + 10 = 0 are",
+      "options": [
+        "2 and 5",
+        "1 and 10",
+        "−2 and −5",
+        "7 and 10"
+      ],
+      "answer": 0,
+      "explanation": "(x − 2)(x − 5) = 0."
+    },
+    {
+      "q": "Completing the square is a method to",
+      "options": [
+        "solve a quadratic",
+        "find HCF",
+        "draw a circle only",
+        "find an AP sum"
+      ],
+      "answer": 0,
+      "explanation": "It leads to the quadratic formula."
+    },
+    {
+      "q": "If a = 1, b = −5, c = 6, then −b/2a is",
+      "options": [
+        "2.5",
+        "5",
+        "−5",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Vertex x-coordinate."
+    },
+    {
+      "q": "x(x − 3) = 0 has roots",
+      "options": [
+        "0 and 3",
+        "3 only",
+        "0 only",
+        "−3 and 0"
+      ],
+      "answer": 0,
+      "explanation": "Product zero."
+    },
+    {
+      "q": "A negative discriminant means the graph",
+      "options": [
+        "does not cut the x-axis",
+        "cuts twice",
+        "touches once",
+        "is a straight line"
+      ],
+      "answer": 0,
+      "explanation": "No real roots."
+    },
+    {
+      "q": "For equal roots, the repeated root is",
+      "options": [
+        "−b/2a",
+        "b/2a",
+        "c/a",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "When D = 0, x = −b/2a."
+    }
+  ],
+  "test": [
+    {
+      "q": "D for x² − 5x + 6 = 0 is",
+      "options": [
+        "1",
+        "0",
+        "25",
+        "−1"
+      ],
+      "answer": 0,
+      "explanation": "25 − 24 = 1."
+    },
+    {
+      "q": "Roots of x² − 5x + 6 = 0 are",
+      "options": [
+        "2 and 3",
+        "1 and 6",
+        "−2 and 3",
+        "5 and 6"
+      ],
+      "answer": 0,
+      "explanation": "Factors."
+    },
+    {
+      "q": "If D = 0, roots are",
+      "options": [
+        "equal",
+        "distinct",
+        "not real",
+        "three"
+      ],
+      "answer": 0,
+      "explanation": "Repeated root."
+    },
+    {
+      "q": "If D < 0, real roots are",
+      "options": [
+        "none",
+        "two",
+        "one",
+        "infinite"
+      ],
+      "answer": 0,
+      "explanation": "No real roots."
+    },
+    {
+      "q": "x² − 4x + 4 = 0 has roots",
+      "options": [
+        "2 and 2",
+        "4 and 1",
+        "0 and 4",
+        "−2 and 2"
+      ],
+      "answer": 0,
+      "explanation": "(x − 2)²."
+    },
+    {
+      "q": "Quadratic formula uses",
+      "options": [
+        "−b ± √D over 2a",
+        "b + c",
+        "a + b + c",
+        "D only"
+      ],
+      "answer": 0,
+      "explanation": "Standard formula."
+    },
+    {
+      "q": "x² = 9 has roots",
+      "options": [
+        "±3",
+        "9",
+        "3 only",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Plus and minus."
+    },
+    {
+      "q": "Product of roots of x² − 5x + 6 = 0 is",
+      "options": [
+        "6",
+        "5",
+        "−5",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "c/a."
+    },
+    {
+      "q": "x² + 1 = 0 has real roots?",
+      "options": [
+        "No",
+        "Yes, ±1",
+        "Yes, 0",
+        "Yes, 1"
+      ],
+      "answer": 0,
+      "explanation": "D < 0."
+    },
+    {
+      "q": "Roots of x² − 7x + 10 = 0 are",
+      "options": [
+        "2 and 5",
+        "1 and 10",
+        "7 and 10",
+        "−2 and 5"
+      ],
+      "answer": 0,
+      "explanation": "Factors."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "The standard form of a quadratic equation is",
+          "options": [
+            "ax² + bx + c = 0, a ≠ 0",
+            "ax + b = 0",
+            "ax³ = 0",
+            "a/x = 0"
+          ],
+          "answer": 0,
+          "explanation": "Degree 2 equation."
+        },
+        {
+          "q": "The discriminant is",
+          "options": [
+            "b² − 4ac",
+            "b² + 4ac",
+            "2a",
+            "−b/2a"
+          ],
+          "answer": 0,
+          "explanation": "D = b² − 4ac."
+        },
+        {
+          "q": "If D > 0, the roots are",
+          "options": [
+            "two distinct real roots",
+            "two equal real roots",
+            "no real roots",
+            "always zero"
+          ],
+          "answer": 0,
+          "explanation": "Positive discriminant."
+        },
+        {
+          "q": "If D = 0, the roots are",
+          "options": [
+            "equal real roots",
+            "distinct real roots",
+            "no real roots",
+            "imaginary only in this course"
+          ],
+          "answer": 0,
+          "explanation": "Repeated root."
+        },
+        {
+          "q": "If D < 0, the equation has",
+          "options": [
+            "no real roots",
+            "two real roots",
+            "one real root",
+            "infinitely many roots"
+          ],
+          "answer": 0,
+          "explanation": "Negative discriminant."
+        },
+        {
+          "q": "The quadratic formula is",
+          "options": [
+            "x = [−b ± √D] / 2a",
+            "x = −b/2a only",
+            "x = c/a",
+            "x = b² − 4ac"
+          ],
+          "answer": 0,
+          "explanation": "Standard formula."
+        }
+      ],
+      "fill": [
+        "The discriminant of x² − 5x + 6 = 0 is ___.",
+        "Its roots are 2 and ___.",
+        "If D < 0 there are ___ real roots."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Solve x² − 5x + 6 = 0 and state the nature of the roots."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the discriminant of x² − 4x + 4 = 0 and the roots."
+      ],
+      "application": [
+        "A quadratic equation can model a rectangular area or a simple motion condition."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "Roots of x² − 5x + 6 = 0 are",
+          "options": [
+            "2 and 3",
+            "1 and 6",
+            "−2 and −3",
+            "5 and 6"
+          ],
+          "answer": 0,
+          "explanation": "D = 1, roots 2 and 3."
+        },
+        {
+          "q": "Discriminant of x² − 5x + 6 = 0 is",
+          "options": [
+            "1",
+            "25",
+            "0",
+            "−1"
+          ],
+          "answer": 0,
+          "explanation": "25 − 24 = 1."
+        },
+        {
+          "q": "x² − 4x + 4 = 0 has discriminant",
+          "options": [
+            "0",
+            "4",
+            "16",
+            "−4"
+          ],
+          "answer": 0,
+          "explanation": "16 − 16 = 0."
+        },
+        {
+          "q": "The equal roots of x² − 4x + 4 = 0 are",
+          "options": [
+            "2 and 2",
+            "4 and 1",
+            "−2 and −2",
+            "0 and 4"
+          ],
+          "answer": 0,
+          "explanation": "(x − 2)² = 0."
+        },
+        {
+          "q": "x² + 1 = 0 has",
+          "options": [
+            "no real roots",
+            "roots 1 and −1",
+            "root 0",
+            "root 1"
+          ],
+          "answer": 0,
+          "explanation": "D = −4."
+        },
+        {
+          "q": "Sum of roots of ax² + bx + c = 0 is",
+          "options": [
+            "−b/a",
+            "b/a",
+            "c/a",
+            "−c/a"
+          ],
+          "answer": 0,
+          "explanation": "Same relation as polynomials."
+        }
+      ],
+      "fill": [
+        "The discriminant of x² − 5x + 6 = 0 is ___.",
+        "Its roots are 2 and ___.",
+        "If D < 0 there are ___ real roots."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Solve x² − 5x + 6 = 0 and state the nature of the roots."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the discriminant of x² − 4x + 4 = 0 and the roots."
+      ],
+      "application": [
+        "A quadratic equation can model a rectangular area or a simple motion condition."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "Product of roots is",
+          "options": [
+            "c/a",
+            "−c/a",
+            "b/a",
+            "−b/a"
+          ],
+          "answer": 0,
+          "explanation": "αβ = c/a."
+        },
+        {
+          "q": "(x − 1)(x − 4) = 0 has roots",
+          "options": [
+            "1 and 4",
+            "−1 and −4",
+            "1 and −4",
+            "0 and 4"
+          ],
+          "answer": 0,
+          "explanation": "Each factor zero."
+        },
+        {
+          "q": "If a root is 3, then x − 3 is a",
+          "options": [
+            "factor",
+            "discriminant",
+            "degree",
+            "constant only"
+          ],
+          "answer": 0,
+          "explanation": "Factor theorem."
+        },
+        {
+          "q": "2x² − 8x + 6 = 0 has roots",
+          "options": [
+            "1 and 3",
+            "2 and 3",
+            "−1 and −3",
+            "0 and 3"
+          ],
+          "answer": 0,
+          "explanation": "Divide by 2: x² − 4x + 3 = 0."
+        },
+        {
+          "q": "Nature of roots depends on",
+          "options": [
+            "the discriminant",
+            "only the constant term",
+            "the graph colour",
+            "the degree of a linear equation"
+          ],
+          "answer": 0,
+          "explanation": "Sign of D."
+        },
+        {
+          "q": "x² = 9 has roots",
+          "options": [
+            "3 and −3",
+            "9 and −9",
+            "3 only",
+            "0 and 9"
+          ],
+          "answer": 0,
+          "explanation": "x = ±3."
+        }
+      ],
+      "fill": [
+        "The discriminant of x² − 5x + 6 = 0 is ___.",
+        "Its roots are 2 and ___.",
+        "If D < 0 there are ___ real roots."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Solve x² − 5x + 6 = 0 and state the nature of the roots."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the discriminant of x² − 4x + 4 = 0 and the roots."
+      ],
+      "application": [
+        "A quadratic equation can model a rectangular area or a simple motion condition."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Solve x² − 7x + 10 = 0.",
+      "Find D for x² + 1 = 0.",
+      "Solve x² − 4x + 4 = 0."
+    ],
+    "extra": [
+      "Solve 2x² − 8x + 6 = 0."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "1",
+      "3",
+      "no"
+    ],
+    "intermediate": [
+      "1",
+      "3",
+      "no"
+    ],
+    "advanced": [
+      "1",
+      "3",
+      "no"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Write standard form",
+      "body": "Move every term to one side."
+    },
+    {
+      "title": "Compute D",
+      "body": "The sign of D tells the nature of the roots."
+    },
+    {
+      "title": "Use the formula",
+      "body": "Substitute a, b and D into the quadratic formula."
+    }
+  ],
+  "revision_points": [
+    "The discriminant is b squared minus 4ac.",
+    "The quadratic formula uses the discriminant.",
+    "The sign of the discriminant decides the nature of the roots."
+  ],
+  "summary": [
+    "The discriminant decides the nature of the roots.",
+    "The quadratic formula solves any quadratic with real roots."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Eq[ax²+bx+c=0] --> D[Discriminant]\n  D --> Pos[D>0 two roots]\n  D --> Zero[D=0 equal roots]\n  D --> Neg[D<0 no real roots]",
+  "exam_points": [
+    "The discriminant is b squared minus 4ac.",
+    "The quadratic formula uses the discriminant.",
+    "The sign of the discriminant decides the nature of the roots."
+  ]
+}

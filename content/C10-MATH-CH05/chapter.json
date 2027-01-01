@@ -1,0 +1,1023 @@
+{
+  "id": "C10-MATH-CH05",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Arithmetic Progressions",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 5,
+  "objectives": [
+    "Identify an AP and its common difference.",
+    "Find the nth term.",
+    "Find the sum of n terms."
+  ],
+  "prerequisites": [
+    "Number patterns.",
+    "Simple algebra."
+  ],
+  "definitions": [
+    {
+      "term": "Arithmetic progression",
+      "meaning": "A list in which each term after the first is obtained by adding a fixed number."
+    },
+    {
+      "term": "Common difference",
+      "meaning": "The fixed number added to get the next term."
+    }
+  ],
+  "applications": [
+    "Savings that grow by a fixed amount each month form an AP.",
+    "Rows of seats that increase by a constant number form an AP."
+  ],
+  "activity": {
+    "title": "Change a and d",
+    "steps": [
+      "Open the AP explorer.",
+      "Set a = 3 and d = 4.",
+      "Read a10 and S10."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What is a10 of 3, 7, 11, …?",
+      "a": "39"
+    }
+  ],
+  "learn_html": "<p>An arithmetic progression has a constant difference \\(d\\) between consecutive terms.</p>\n<div class='formula'>\\[a_n = a + (n-1)d\\]</div>\n<div class='formula'>\\[S_n = \\frac{n}{2}\\bigl[2a+(n-1)d\\bigr] = \\frac{n}{2}(a+l)\\]</div>\n<p>Also \\(a_n = S_n - S_{n-1}\\) for \\(n &gt; 1\\). The AP explorer changes \\(a\\) and \\(d\\) and lists the terms and the sum.</p>",
+  "formulas": [
+    {
+      "name": "nth term",
+      "expr": "an = a + (n−1)d",
+      "latex": "a_n=a+(n-1)d"
+    },
+    {
+      "name": "Sum",
+      "expr": "Sn = n/2 [2a+(n−1)d]",
+      "latex": "S_n=\\frac{n}{2}[2a+(n-1)d]"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "A-SE-1",
+      "q": "Find the 10th term and the sum of the first 10 terms of 3, 7, 11, …",
+      "steps": [
+        "a = 3, d = 4.",
+        "a10 = 3 + 9×4 = 39.",
+        "S10 = 10/2 [2×3 + 9×4] = 5 × 42 = 210."
+      ],
+      "aligned": [
+        "a_{10}=3+(10-1)\\times 4=39",
+        "S_{10}=\\frac{10}{2}[2\\times 3+9\\times 4]=210"
+      ],
+      "answer": "a10 = 39, S10 = 210",
+      "check": {
+        "type": "ap",
+        "a": 3,
+        "d": 4,
+        "n": 10,
+        "term": 39,
+        "sum": 210
+      }
+    },
+    {
+      "id": "A-SE-2",
+      "q": "Find the sum of the first 10 natural numbers.",
+      "steps": [
+        "This is an AP with a = 1 and d = 1.",
+        "S = n(n+1)/2 = 10×11/2 = 55."
+      ],
+      "aligned": [
+        "S_n=\\frac{n(n+1)}{2}",
+        "S_{10}=55"
+      ],
+      "answer": "55",
+      "check": {
+        "type": "ap",
+        "a": 1,
+        "d": 1,
+        "n": 10,
+        "term": 10,
+        "sum": 55
+      }
+    },
+    {
+      "id": "A-SE-3",
+      "q": "Find the 5th term of 11, 7, 3, …",
+      "steps": [
+        "a = 11, d = −4.",
+        "a5 = 11 + 4×(−4) = −5."
+      ],
+      "aligned": [
+        "a_5=11+4(-4)=-5"
+      ],
+      "answer": "−5",
+      "check": {
+        "type": "ap",
+        "a": 11,
+        "d": -4,
+        "n": 5,
+        "term": -5,
+        "sum": 15
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "A1",
+      "type": "ap",
+      "a": 2,
+      "d": 3,
+      "n": 8,
+      "term": 23,
+      "sum": 100
+    }
+  ],
+  "mcq": [
+    {
+      "q": "In an AP, the common difference is",
+      "options": [
+        "a2 − a1",
+        "a2 + a1",
+        "a2 × a1",
+        "a1 / a2"
+      ],
+      "answer": 0,
+      "explanation": "d = a2 − a1."
+    },
+    {
+      "q": "The nth term is",
+      "options": [
+        "a + (n − 1)d",
+        "a + nd",
+        "a − d",
+        "n + d"
+      ],
+      "answer": 0,
+      "explanation": "Standard formula."
+    },
+    {
+      "q": "The sum of n terms is",
+      "options": [
+        "n/2 [2a + (n − 1)d]",
+        "n(a + d)",
+        "a + (n − 1)d",
+        "n/2 (a − d)"
+      ],
+      "answer": 0,
+      "explanation": "Sn formula."
+    },
+    {
+      "q": "For 3, 7, 11, … the common difference is",
+      "options": [
+        "4",
+        "3",
+        "7",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "7 − 3 = 4."
+    },
+    {
+      "q": "The 10th term of 3, 7, 11, … is",
+      "options": [
+        "39",
+        "40",
+        "36",
+        "43"
+      ],
+      "answer": 0,
+      "explanation": "3 + 9×4 = 39."
+    },
+    {
+      "q": "The sum of the first 10 terms of that AP is",
+      "options": [
+        "210",
+        "39",
+        "200",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "S = 10/2 × (6 + 36) = 210."
+    },
+    {
+      "q": "2, 4, 6, 8 is",
+      "options": [
+        "an AP with d = 2",
+        "not an AP",
+        "an AP with d = 4",
+        "a geometric sequence only"
+      ],
+      "answer": 0,
+      "explanation": "Constant difference 2."
+    },
+    {
+      "q": "1, 2, 4, 8 is",
+      "options": [
+        "not an AP",
+        "an AP with d = 1",
+        "an AP with d = 2",
+        "an AP with d = 4"
+      ],
+      "answer": 0,
+      "explanation": "Differences are not constant."
+    },
+    {
+      "q": "If a = 5 and d = 3, a4 is",
+      "options": [
+        "14",
+        "12",
+        "15",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "5 + 3×3 = 14."
+    },
+    {
+      "q": "Sn = n/2 (a + l) uses l as",
+      "options": [
+        "the last term",
+        "the first term",
+        "the common difference",
+        "n"
+      ],
+      "answer": 0,
+      "explanation": "l is the nth term."
+    },
+    {
+      "q": "an = Sn − S(n−1) for",
+      "options": [
+        "n > 1",
+        "n = 0",
+        "n = 1 only",
+        "every negative n"
+      ],
+      "answer": 0,
+      "explanation": "The nth term is the increase in the sum."
+    },
+    {
+      "q": "The common difference can be",
+      "options": [
+        "positive, negative or zero",
+        "only positive",
+        "only negative",
+        "never zero"
+      ],
+      "answer": 0,
+      "explanation": "Any constant difference."
+    },
+    {
+      "q": "5, 5, 5, 5 is an AP with d =",
+      "options": [
+        "0",
+        "5",
+        "1",
+        "−5"
+      ],
+      "answer": 0,
+      "explanation": "Difference zero."
+    },
+    {
+      "q": "The first term of 11, 7, 3, … is",
+      "options": [
+        "11",
+        "7",
+        "4",
+        "−4"
+      ],
+      "answer": 0,
+      "explanation": "Given."
+    },
+    {
+      "q": "For 11, 7, 3, … d is",
+      "options": [
+        "−4",
+        "4",
+        "11",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "7 − 11 = −4."
+    },
+    {
+      "q": "a5 of 11, 7, 3, … is",
+      "options": [
+        "−5",
+        "5",
+        "−4",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "11 + 4×(−4) = −5."
+    },
+    {
+      "q": "Sum of first 5 terms of 2, 4, 6, … is",
+      "options": [
+        "30",
+        "10",
+        "20",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "5/2 × (4 + 8) = 30."
+    },
+    {
+      "q": "If S5 = 30 and S4 = 20, then a5 is",
+      "options": [
+        "10",
+        "50",
+        "20",
+        "30"
+      ],
+      "answer": 0,
+      "explanation": "a5 = S5 − S4."
+    },
+    {
+      "q": "Which is the next term of 7, 11, 15?",
+      "options": [
+        "19",
+        "18",
+        "16",
+        "22"
+      ],
+      "answer": 0,
+      "explanation": "d = 4."
+    },
+    {
+      "q": "An AP is determined by",
+      "options": [
+        "a and d",
+        "only n",
+        "only the last term",
+        "a circle"
+      ],
+      "answer": 0,
+      "explanation": "First term and common difference."
+    },
+    {
+      "q": "The 1st term of any AP is",
+      "options": [
+        "a",
+        "d",
+        "n",
+        "S"
+      ],
+      "answer": 0,
+      "explanation": "a1 = a."
+    },
+    {
+      "q": "If d = 0, every term equals",
+      "options": [
+        "a",
+        "0",
+        "n",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Constant sequence."
+    },
+    {
+      "q": "Sum of first n natural numbers is",
+      "options": [
+        "n(n+1)/2",
+        "n²",
+        "2n",
+        "n+1"
+      ],
+      "answer": 0,
+      "explanation": "AP with a = 1, d = 1."
+    },
+    {
+      "q": "Sum of first 10 natural numbers is",
+      "options": [
+        "55",
+        "50",
+        "45",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "10×11/2 = 55."
+    },
+    {
+      "q": "a10 of 1, 2, 3, … is",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "Natural numbers."
+    },
+    {
+      "q": "If a = 2, d = 2, S3 =",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "2+4+6 = 12."
+    },
+    {
+      "q": "The common difference of 9, 5, 1 is",
+      "options": [
+        "−4",
+        "4",
+        "9",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "5 − 9 = −4."
+    },
+    {
+      "q": "Which list is an AP?",
+      "options": [
+        "3, 6, 9, 12",
+        "1, 2, 4, 8",
+        "1, 4, 9, 16",
+        "2, 3, 5, 7"
+      ],
+      "answer": 0,
+      "explanation": "Difference 3."
+    },
+    {
+      "q": "a_n = a + (n − 1)d. For n = 1, a_n equals",
+      "options": [
+        "a",
+        "d",
+        "0",
+        "a+d"
+      ],
+      "answer": 0,
+      "explanation": "First term."
+    },
+    {
+      "q": "If the 3rd term is 11 and d = 4, the first term is",
+      "options": [
+        "3",
+        "7",
+        "11",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "a + 2d = 11, a = 3."
+    },
+    {
+      "q": "S_n formula can also be written",
+      "options": [
+        "n/2 [2a + (n−1)d]",
+        "n(a+d)",
+        "a/d",
+        "nd"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "For an AP, the difference between consecutive terms is",
+      "options": [
+        "constant",
+        "always increasing",
+        "always zero",
+        "random"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    }
+  ],
+  "test": [
+    {
+      "q": "d for 3, 7, 11 is",
+      "options": [
+        "4",
+        "3",
+        "7",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "7 − 3 = 4."
+    },
+    {
+      "q": "10th term of 3, 7, 11, … is",
+      "options": [
+        "39",
+        "40",
+        "36",
+        "30"
+      ],
+      "answer": 0,
+      "explanation": "3+9×4=39."
+    },
+    {
+      "q": "Sum of first 10 terms is",
+      "options": [
+        "210",
+        "39",
+        "100",
+        "55"
+      ],
+      "answer": 0,
+      "explanation": "S10 = 210."
+    },
+    {
+      "q": "nth term is",
+      "options": [
+        "a+(n−1)d",
+        "a+nd",
+        "nd",
+        "a−d"
+      ],
+      "answer": 0,
+      "explanation": "Formula."
+    },
+    {
+      "q": "Sum of first 10 natural numbers is",
+      "options": [
+        "55",
+        "50",
+        "45",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "n(n+1)/2."
+    },
+    {
+      "q": "1, 2, 4, 8 is an AP?",
+      "options": [
+        "No",
+        "Yes",
+        "Only first two",
+        "Only last two"
+      ],
+      "answer": 0,
+      "explanation": "Differences change."
+    },
+    {
+      "q": "If a=5, d=3, a4=",
+      "options": [
+        "14",
+        "12",
+        "8",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "5+9=14."
+    },
+    {
+      "q": "d of 9, 5, 1 is",
+      "options": [
+        "−4",
+        "4",
+        "5",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Decreasing AP."
+    },
+    {
+      "q": "S3 of 2, 4, 6 is",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "2+4+6."
+    },
+    {
+      "q": "an = Sn − S(n−1) needs",
+      "options": [
+        "n > 1",
+        "n = 0",
+        "d = 0",
+        "a = 0"
+      ],
+      "answer": 0,
+      "explanation": "Previous sum exists."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "In an AP, the common difference is",
+          "options": [
+            "a2 − a1",
+            "a2 + a1",
+            "a2 × a1",
+            "a1 / a2"
+          ],
+          "answer": 0,
+          "explanation": "d = a2 − a1."
+        },
+        {
+          "q": "The nth term is",
+          "options": [
+            "a + (n − 1)d",
+            "a + nd",
+            "a − d",
+            "n + d"
+          ],
+          "answer": 0,
+          "explanation": "Standard formula."
+        },
+        {
+          "q": "The sum of n terms is",
+          "options": [
+            "n/2 [2a + (n − 1)d]",
+            "n(a + d)",
+            "a + (n − 1)d",
+            "n/2 (a − d)"
+          ],
+          "answer": 0,
+          "explanation": "Sn formula."
+        },
+        {
+          "q": "For 3, 7, 11, … the common difference is",
+          "options": [
+            "4",
+            "3",
+            "7",
+            "11"
+          ],
+          "answer": 0,
+          "explanation": "7 − 3 = 4."
+        },
+        {
+          "q": "The 10th term of 3, 7, 11, … is",
+          "options": [
+            "39",
+            "40",
+            "36",
+            "43"
+          ],
+          "answer": 0,
+          "explanation": "3 + 9×4 = 39."
+        },
+        {
+          "q": "The sum of the first 10 terms of that AP is",
+          "options": [
+            "210",
+            "39",
+            "200",
+            "100"
+          ],
+          "answer": 0,
+          "explanation": "S = 10/2 × (6 + 36) = 210."
+        }
+      ],
+      "fill": [
+        "The common difference of 3, 7, 11 is ___.",
+        "The 10th term is ___.",
+        "The sum of the first 10 terms is ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the 10th term and the sum of the first 10 terms of 3, 7, 11, …"
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the sum of the first 10 natural numbers."
+      ],
+      "application": [
+        "Savings that grow by a fixed amount each month form an AP."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "2, 4, 6, 8 is",
+          "options": [
+            "an AP with d = 2",
+            "not an AP",
+            "an AP with d = 4",
+            "a geometric sequence only"
+          ],
+          "answer": 0,
+          "explanation": "Constant difference 2."
+        },
+        {
+          "q": "1, 2, 4, 8 is",
+          "options": [
+            "not an AP",
+            "an AP with d = 1",
+            "an AP with d = 2",
+            "an AP with d = 4"
+          ],
+          "answer": 0,
+          "explanation": "Differences are not constant."
+        },
+        {
+          "q": "If a = 5 and d = 3, a4 is",
+          "options": [
+            "14",
+            "12",
+            "15",
+            "8"
+          ],
+          "answer": 0,
+          "explanation": "5 + 3×3 = 14."
+        },
+        {
+          "q": "Sn = n/2 (a + l) uses l as",
+          "options": [
+            "the last term",
+            "the first term",
+            "the common difference",
+            "n"
+          ],
+          "answer": 0,
+          "explanation": "l is the nth term."
+        },
+        {
+          "q": "an = Sn − S(n−1) for",
+          "options": [
+            "n > 1",
+            "n = 0",
+            "n = 1 only",
+            "every negative n"
+          ],
+          "answer": 0,
+          "explanation": "The nth term is the increase in the sum."
+        },
+        {
+          "q": "The common difference can be",
+          "options": [
+            "positive, negative or zero",
+            "only positive",
+            "only negative",
+            "never zero"
+          ],
+          "answer": 0,
+          "explanation": "Any constant difference."
+        }
+      ],
+      "fill": [
+        "The common difference of 3, 7, 11 is ___.",
+        "The 10th term is ___.",
+        "The sum of the first 10 terms is ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the 10th term and the sum of the first 10 terms of 3, 7, 11, …"
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the sum of the first 10 natural numbers."
+      ],
+      "application": [
+        "Savings that grow by a fixed amount each month form an AP."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "5, 5, 5, 5 is an AP with d =",
+          "options": [
+            "0",
+            "5",
+            "1",
+            "−5"
+          ],
+          "answer": 0,
+          "explanation": "Difference zero."
+        },
+        {
+          "q": "The first term of 11, 7, 3, … is",
+          "options": [
+            "11",
+            "7",
+            "4",
+            "−4"
+          ],
+          "answer": 0,
+          "explanation": "Given."
+        },
+        {
+          "q": "For 11, 7, 3, … d is",
+          "options": [
+            "−4",
+            "4",
+            "11",
+            "7"
+          ],
+          "answer": 0,
+          "explanation": "7 − 11 = −4."
+        },
+        {
+          "q": "a5 of 11, 7, 3, … is",
+          "options": [
+            "−5",
+            "5",
+            "−4",
+            "3"
+          ],
+          "answer": 0,
+          "explanation": "11 + 4×(−4) = −5."
+        },
+        {
+          "q": "Sum of first 5 terms of 2, 4, 6, … is",
+          "options": [
+            "30",
+            "10",
+            "20",
+            "12"
+          ],
+          "answer": 0,
+          "explanation": "5/2 × (4 + 8) = 30."
+        },
+        {
+          "q": "If S5 = 30 and S4 = 20, then a5 is",
+          "options": [
+            "10",
+            "50",
+            "20",
+            "30"
+          ],
+          "answer": 0,
+          "explanation": "a5 = S5 − S4."
+        }
+      ],
+      "fill": [
+        "The common difference of 3, 7, 11 is ___.",
+        "The 10th term is ___.",
+        "The sum of the first 10 terms is ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the 10th term and the sum of the first 10 terms of 3, 7, 11, …"
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the sum of the first 10 natural numbers."
+      ],
+      "application": [
+        "Savings that grow by a fixed amount each month form an AP."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Find a10 and S10 of 3, 7, 11, …",
+      "Find the sum of the first 10 natural numbers.",
+      "Find a5 of 11, 7, 3, …"
+    ],
+    "extra": [
+      "If S5 = 30 and S4 = 20, find a5."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "4",
+      "39",
+      "210"
+    ],
+    "intermediate": [
+      "4",
+      "39",
+      "210"
+    ],
+    "advanced": [
+      "4",
+      "39",
+      "210"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Find d",
+      "body": "Subtract the first term from the second."
+    },
+    {
+      "title": "Find a term",
+      "body": "Use an = a + (n − 1)d."
+    },
+    {
+      "title": "Find a sum",
+      "body": "Use Sn = n/2 [2a + (n − 1)d]."
+    }
+  ],
+  "revision_points": [
+    "The nth term adds the common difference n minus 1 times.",
+    "The sum uses the first term, the common difference and n.",
+    "A term after the first is the difference of two partial sums."
+  ],
+  "summary": [
+    "An AP has a constant common difference.",
+    "The nth term and the sum have standard formulae."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  AP[AP] --> d[Common difference]\n  AP --> Term[nth term]\n  AP --> Sum[Sum of n terms]",
+  "exam_points": [
+    "The nth term adds the common difference n minus 1 times.",
+    "The sum uses the first term, the common difference and n.",
+    "A term after the first is the difference of two partial sums."
+  ]
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coordinate plotter</title>
+<style>body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px}canvas{width:100%;max-width:720px;background:#fff;border:1px solid #d9d0c1;border-radius:12px;touch-action:none}input{width:4rem}</style></head>
+<body>
+<h1>Distance, midpoint and section formula</h1>
+<p>Drag A and B. Set the ratio m : n for the internal section point.</p>
+<label>m <input id="m" type="number" value="1" min="1"></label>
+<label>n <input id="n" type="number" value="2" min="1"></label>
+<canvas id="cv" width="720" height="420"></canvas>
+<p id="out"></p>
+<script>
+let A={x:-3,y:-1}, B={x:3,y:3}, drag=null;
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+const X=x=>360+x*30, Y=y=>210-y*30;
+function toMath(ev){const r=cv.getBoundingClientRect(); const px=(ev.clientX-r.left)*(cv.width/r.width), py=(ev.clientY-r.top)*(cv.height/r.height); return {x:(px-360)/30, y:(210-py)/30};}
+function draw(){
+  const m=Number(document.getElementById("m").value)||1, n=Number(document.getElementById("n").value)||1;
+  ctx.clearRect(0,0,720,420);
+  ctx.strokeStyle="#dde"; for(let i=-12;i<=12;i++){ctx.beginPath(); ctx.moveTo(X(i),0); ctx.lineTo(X(i),420); ctx.stroke(); ctx.beginPath(); ctx.moveTo(0,Y(i)); ctx.lineTo(720,Y(i)); ctx.stroke();}
+  ctx.strokeStyle="#0f4c5c"; ctx.beginPath(); ctx.moveTo(X(A.x),Y(A.y)); ctx.lineTo(X(B.x),Y(B.y)); ctx.stroke();
+  const mx=(A.x+B.x)/2, my=(A.y+B.y)/2;
+  const sx=(m*B.x+n*A.x)/(m+n), sy=(m*B.y+n*A.y)/(m+n);
+  const d=Math.hypot(B.x-A.x,B.y-A.y);
+  ctx.font="18px sans-serif";
+  ctx.fillStyle="#c45c26"; [[A,"A"],[B,"B"]].forEach(([P,n])=>{ctx.beginPath(); ctx.arc(X(P.x),Y(P.y),8,0,7); ctx.fill(); ctx.fillStyle="#1c2430"; ctx.fillText(n,X(P.x)+10,Y(P.y)-10); ctx.fillStyle="#c45c26";});
+  ctx.fillStyle="#1f7a4d"; ctx.beginPath(); ctx.arc(X(mx),Y(my),5,0,7); ctx.fill();
+  ctx.fillStyle="#1d6fd8"; ctx.beginPath(); ctx.arc(X(sx),Y(sy),5,0,7); ctx.fill();
+  document.getElementById("out").textContent=`A(${A.x.toFixed(2)}, ${A.y.toFixed(2)}), B(${B.x.toFixed(2)}, ${B.y.toFixed(2)}). Distance ${d.toFixed(3)}. Midpoint (${mx.toFixed(2)}, ${my.toFixed(2)}). Section ${m}:${n} point (${sx.toFixed(2)}, ${sy.toFixed(2)}).`;
+}
+cv.addEventListener("pointerdown", ev=>{const p=toMath(ev); drag=Math.hypot(p.x-A.x,p.y-A.y)<Math.hypot(p.x-B.x,p.y-B.y)?"A":"B"; cv.setPointerCapture(ev.pointerId);});
+cv.addEventListener("pointermove", ev=>{if(!drag) return; const p=toMath(ev); if(drag==="A") A=p; else B=p; draw();});
+cv.addEventListener("pointerup", ()=>drag=null);
+document.getElementById("m").oninput=draw; document.getElementById("n").oninput=draw; draw();
+</script></body></html>

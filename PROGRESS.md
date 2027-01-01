@@ -6,6 +6,8 @@ Pilot batch: C10-PHY-CH09 and C8-MATH-P1-CH01 are marked approved after numerica
 
 Batch 2 (Class 10 Physics remaining chapters): C10-PHY-CH10, C10-PHY-CH11 and C10-PHY-CH12 are marked approved after numerical, MCQ-key and link QA.
 
+Batch 3 (Class 10 Mathematics chapters 1–7): C10-MATH-CH01 through C10-MATH-CH07 are marked approved after numerical, MCQ-key and link QA.
+
 Pages deploy retriggered: 2027-01-01 09:52 UTC, after Settings > Pages > Source was set to GitHub Actions.
 
 # Chapter Checklist — 2026-27
@@ -106,13 +108,13 @@ Physics includes core and interdisciplinary chapters. Interdisciplinary chapters
 
 | ID | Book | NCERT Ch. | Chapter | Scope | A | B | C | D | E | F | G | H | I | J | K | L | M |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| C10-MATH-CH01 | Mathematics | 1 | Real Numbers | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH02 | Mathematics | 2 | Polynomials | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH03 | Mathematics | 3 | Pair of Linear Equations in Two Variables | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH04 | Mathematics | 4 | Quadratic Equations | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH05 | Mathematics | 5 | Arithmetic Progressions | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH06 | Mathematics | 6 | Triangles | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH07 | Mathematics | 7 | Coordinate Geometry | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| C10-MATH-CH01 | Mathematics | 1 | Real Numbers | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH02 | Mathematics | 2 | Polynomials | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH03 | Mathematics | 3 | Pair of Linear Equations in Two Variables | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH04 | Mathematics | 4 | Quadratic Equations | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH05 | Mathematics | 5 | Arithmetic Progressions | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH06 | Mathematics | 6 | Triangles | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH07 | Mathematics | 7 | Coordinate Geometry | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | C10-MATH-CH08 | Mathematics | 8 | Introduction to Trigonometry | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | C10-MATH-CH09 | Mathematics | 9 | Some Applications of Trigonometry | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | C10-MATH-CH10 | Mathematics | 10 | Circles | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |

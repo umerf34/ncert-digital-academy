@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HCF and LCM explorer</title>
+<style>body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}input{width:6rem;font:inherit} .card{background:#fff;border:1px solid #d9d0c1;border-radius:12px;padding:12px;margin-top:12px;max-width:720px}</style></head>
+<body>
+<h1>Euclid, HCF and LCM</h1>
+<p>Enter two positive integers. The page runs Euclid's algorithm and prime factorisation.</p>
+<label>a <input id="a" type="number" value="96" min="1"></label>
+<label>b <input id="b" type="number" value="404" min="1"></label>
+<button id="go" type="button">Compute</button>
+<div class="card" id="out"></div>
+<script>
+function gcd(a,b){const steps=[]; while(b){const q=Math.floor(a/b), r=a%b; steps.push(`${a} = ${b} × ${q} + ${r}`); a=b; b=r;} return {hcf:a, steps};}
+function factors(n){const f={}; for(let p=2;p*p<=n;p++){while(n%p===0){f[p]=(f[p]||0)+1; n/=p;}} if(n>1) f[n]=(f[n]||0)+1; return f;}
+function sup(n){return String(n).replace(/[0-9]/g, d=>"⁰¹²³⁴⁵⁶⁷⁸⁹"[d]);}
+function fmt(f){return Object.entries(f).map(([p,e])=>e===1?p:`${p}${sup(e)}`).join(" × ")||"1";}
+function lcm(a,b){return a/gcd(a,b).hcf*b;}
+function run(){
+  const a=Number(aEl.value), b=Number(bEl.value);
+  if(!Number.isInteger(a)||!Number.isInteger(b)||a<1||b<1){out.textContent="Enter positive integers."; return;}
+  const g=gcd(a,b), L=lcm(a,b);
+  out.innerHTML=`<p><strong>Euclid steps</strong></p><ol>${g.steps.map(s=>`<li>${s}</li>`).join("")}</ol>
+  <p>HCF = ${g.hcf}</p><p>${a} = ${fmt(factors(a))}</p><p>${b} = ${fmt(factors(b))}</p>
+  <p>LCM = ${L}</p><p>Check: HCF × LCM = ${g.hcf*L}, and a × b = ${a*b}.</p>`;
+}
+const aEl=document.getElementById("a"), bEl=document.getElementById("b"), out=document.getElementById("out");
+document.getElementById("go").onclick=run; run();
+</script></body></html>

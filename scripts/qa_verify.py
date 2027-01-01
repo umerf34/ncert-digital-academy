@@ -123,6 +123,91 @@ def check_physics_num(cid, n):
             fail(f"{cid} {nid}: I=P/V check failed")
         else:
             ok(f"{cid} {nid}: I=P/V OK")
+    elif t == "text_ok":
+        if not n.get("value"):
+            fail(f"{cid} {nid}: text check empty")
+        else:
+            ok(f"{cid} {nid}: text result recorded")
+    elif t == "euclid_hcf":
+        if math.gcd(n["a"], n["b"]) != n["hcf"]:
+            fail(f"{cid} {nid}: HCF mismatch")
+        else:
+            ok(f"{cid} {nid}: Euclid HCF OK")
+    elif t == "hcf_lcm_product":
+        h, l = math.gcd(n["a"], n["b"]), math.lcm(n["a"], n["b"])
+        if h != n["hcf"] or l != n["lcm"] or h * l != n["a"] * n["b"]:
+            fail(f"{cid} {nid}: HCF/LCM mismatch")
+        else:
+            ok(f"{cid} {nid}: HCF LCM product OK")
+    elif t == "quad_zeros":
+        if not almost(-n["b"] / n["a"], n["sum"]) or not almost(n["c"] / n["a"], n["product"]):
+            fail(f"{cid} {nid}: zero sum/product mismatch")
+        else:
+            ok(f"{cid} {nid}: zero relations OK")
+    elif t == "linear_zero":
+        if not almost(-n["b"] / n["a"], n["zero"]):
+            fail(f"{cid} {nid}: linear zero mismatch")
+        else:
+            ok(f"{cid} {nid}: linear zero OK")
+    elif t == "linear_pair":
+        (a1, b1, c1), (a2, b2, c2) = n["eqs"]
+        det = a1 * b2 - a2 * b1
+        x = (c1 * b2 - c2 * b1) / det
+        y = (a1 * c2 - a2 * c1) / det
+        if not almost(x, n["x"]) or not almost(y, n["y"]):
+            fail(f"{cid} {nid}: linear pair mismatch")
+        else:
+            ok(f"{cid} {nid}: linear pair OK")
+    elif t == "quadratic_roots":
+        D = n["b"] ** 2 - 4 * n["a"] * n["c"]
+        if D != n["D"]:
+            fail(f"{cid} {nid}: discriminant {D} != {n['D']}")
+        else:
+            roots = []
+            if D > 0:
+                roots = sorted([(-n["b"] + math.sqrt(D)) / (2 * n["a"]), (-n["b"] - math.sqrt(D)) / (2 * n["a"])])
+            elif D == 0:
+                roots = [-n["b"] / (2 * n["a"])] * 2
+            if [round(r, 6) for r in roots] != [round(r, 6) for r in sorted(n["roots"])] and not (D < 0 and n["roots"] == []):
+                fail(f"{cid} {nid}: roots mismatch {roots} vs {n['roots']}")
+            else:
+                ok(f"{cid} {nid}: quadratic roots OK")
+    elif t == "ap":
+        term = n["a"] + (n["n"] - 1) * n["d"]
+        total = n["n"] / 2 * (2 * n["a"] + (n["n"] - 1) * n["d"])
+        if not almost(term, n["term"]) or not almost(total, n["sum"]):
+            fail(f"{cid} {nid}: AP mismatch")
+        else:
+            ok(f"{cid} {nid}: AP term and sum OK")
+    elif t == "bpt":
+        if not almost(n["ad"] / n["db"], n["ae"] / n["ec"]):
+            fail(f"{cid} {nid}: BPT ratio mismatch")
+        else:
+            ok(f"{cid} {nid}: BPT OK")
+    elif t == "area_ratio":
+        if n["m"] ** 2 != n["am"] or n["n"] ** 2 != n["an"]:
+            fail(f"{cid} {nid}: area ratio mismatch")
+        else:
+            ok(f"{cid} {nid}: area ratio OK")
+    elif t == "distance":
+        d = math.hypot(n["q"][0] - n["p"][0], n["q"][1] - n["p"][1])
+        if not almost(d, n["d"]):
+            fail(f"{cid} {nid}: distance mismatch")
+        else:
+            ok(f"{cid} {nid}: distance OK")
+    elif t == "midpoint":
+        m = [(n["p"][0] + n["q"][0]) / 2, (n["p"][1] + n["q"][1]) / 2]
+        if not almost(m[0], n["m"][0]) or not almost(m[1], n["m"][1]):
+            fail(f"{cid} {nid}: midpoint mismatch")
+        else:
+            ok(f"{cid} {nid}: midpoint OK")
+    elif t == "section":
+        x = (n["m"] * n["q"][0] + n["n"] * n["p"][0]) / (n["m"] + n["n"])
+        y = (n["m"] * n["q"][1] + n["n"] * n["p"][1]) / (n["m"] + n["n"])
+        if not almost(x, n["r"][0]) or not almost(y, n["r"][1]):
+            fail(f"{cid} {nid}: section mismatch")
+        else:
+            ok(f"{cid} {nid}: section formula OK")
     elif t == "direction":
         if n.get("value") not in {"north", "south", "east", "west"}:
             fail(f"{cid} {nid}: direction value missing")

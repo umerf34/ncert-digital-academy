@@ -257,6 +257,11 @@ def pdf_clean(text: str) -> str:
     text = text.replace("\\rho", "ρ").replace("\\,", " ").replace("\\quad", " ")
     text = text.replace("^{2}", "²").replace("^{3}", "³").replace("^{6}", "⁶")
     text = text.replace("\\times", "×").replace("\\cdots", "…")
+    text = text.replace("\\leq", "≤").replace("\\geq", "≥").replace("\\ne", "≠")
+    text = text.replace("\\alpha", "α").replace("\\beta", "β").replace("\\gamma", "γ")
+    text = text.replace("\\sqrt{2}", "√2").replace("\\sqrt{3}", "√3").replace("\\sqrt{5}", "√5")
+    text = text.replace("a_n", "aₙ").replace("S_n", "Sₙ").replace("S_{n-1}", "Sₙ₋₁")
+    text = text.replace("_1", "₁").replace("_2", "₂")
     return text
 
 
@@ -266,6 +271,10 @@ def mathtext_safe(latex: str) -> str:
     text = text.replace(r"\quad", r"\ ")
     text = text.replace(r"\,", r"\ ")
     text = text.replace(r"\cdots", r"\ldots")
+    text = text.replace(r"\le", r"\leq").replace(r"\ge", r"\geq")
+    text = text.replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+    for token in (r"\bigl", r"\bigr", r"\left", r"\right", r"\Bigl", r"\Bigr"):
+        text = text.replace(token, "")
     return text
 
 
@@ -274,7 +283,13 @@ def render_latex(latex: str, path: Path):
     fig = plt.figure(figsize=(6.8, 0.62))
     fig.patch.set_facecolor("white")
     fig.text(0.02, 0.45, f"${mathtext_safe(latex)}$", fontsize=15, color="#0f4c5c")
-    fig.savefig(path, dpi=160, bbox_inches="tight", facecolor="white")
+    try:
+        fig.savefig(path, dpi=160, bbox_inches="tight", facecolor="white")
+    except Exception:
+        plt.close(fig)
+        fig = plt.figure(figsize=(6.8, 0.62))
+        fig.text(0.02, 0.45, latex, fontsize=12, color="#0f4c5c")
+        fig.savefig(path, dpi=160, bbox_inches="tight", facecolor="white")
     plt.close(fig)
     return path
 
@@ -352,7 +367,7 @@ def build_study(data, out: Path, diagrams):
     for para in [p.strip() for p in text.split("\n") if p.strip()]:
         if para in data.get("exam_points", []):
             continue
-        stripped = para.strip()
+        stripped = para.strip().replace("&lt;", "<").replace("&gt;", ">")
         if stripped.startswith("\\[") and stripped.endswith("\\]"):
             eq_i += 1
             story.append(math_flowable(stripped[2:-2], math_dir, f"study-eq-{eq_i}"))
@@ -464,6 +479,11 @@ def build_solved(data, out: Path):
         story.append(P(ex["q"]))
         story.append(P("Solution", "H2"))
         story.append(numbered(ex["steps"]))
+        if ex.get("aligned"):
+            story.append(P("Aligned steps", "H2"))
+            math_dir = ROOT / "content" / data["id"] / "math"
+            for j, line in enumerate(ex["aligned"], start=1):
+                story.append(math_flowable(line, math_dir, f"sol-{i}-{j}"))
         story.append(P(f"<b>Answer:</b> {ex['answer']}"))
     doc.build(story, onFirstPage=lambda c, d: header_footer(c, d, data["title"]), onLaterPages=lambda c, d: header_footer(c, d, data["title"]))
 
@@ -711,6 +731,92 @@ def diagram_magnet(tmpdir: Path):
     return paths
 
 
+def diagram_batch3(cid: str, tmpdir: Path):
+    paths = {}
+    fig, ax = plt.subplots(figsize=(6.4, 3.4))
+    if cid == "C10-MATH-CH01":
+        ax.axis("off")
+        ax.set_xlim(0, 10)
+        ax.set_ylim(0, 6)
+        nodes = [(5, 5.4, "140"), (3.2, 3.8, "2"), (6.8, 3.8, "70"), (5.4, 2.2, "2"), (8.2, 2.2, "35"), (7.2, 0.6, "5"), (9.2, 0.6, "7")]
+        for x, y, t in nodes:
+            ax.text(x, y, t, ha="center", va="center", fontsize=12, color="#0f4c5c",
+                    bbox=dict(boxstyle="round", fc="#e7f3f5", ec="#0f4c5c"))
+        for a, b in [((5, 5.1), (3.2, 4.1)), ((5, 5.1), (6.8, 4.1)), ((6.8, 3.5), (5.4, 2.5)), ((6.8, 3.5), (8.2, 2.5)), ((8.2, 1.9), (7.2, 0.9)), ((8.2, 1.9), (9.2, 0.9))]:
+            ax.plot([a[0], b[0]], [a[1], b[1]], color="#c45c26")
+        ax.set_title("Prime factor tree: 140 = 2 × 2 × 5 × 7")
+    elif cid in ("C10-MATH-CH02", "C10-MATH-CH04"):
+        xs = [i / 20 for i in range(-10, 141)]
+        ys = [(x - 2) * (x - 3) for x in xs]
+        ax.axhline(0, color="#99a")
+        ax.axvline(0, color="#99a")
+        ax.plot(xs, ys, color="#0f4c5c")
+        ax.scatter([2, 3], [0, 0], color="#c45c26", zorder=3)
+        ax.set_title("y = x² − 5x + 6, zeroes at 2 and 3")
+        ax.set_xlim(-0.5, 6)
+        ax.grid(True, alpha=0.3)
+    elif cid == "C10-MATH-CH03":
+        xs = [i / 10 for i in range(-20, 81)]
+        ax.plot(xs, [5 - x for x in xs], label="x + y = 5", color="#0f4c5c")
+        ax.plot(xs, [x - 1 for x in xs], label="x − y = 1", color="#c45c26")
+        ax.scatter([3], [2], color="#1f7a4d", zorder=3)
+        ax.legend()
+        ax.set_title("Unique solution (3, 2)")
+        ax.grid(True, alpha=0.3)
+        ax.set_xlim(-1, 7)
+        ax.set_ylim(-2, 6)
+    elif cid == "C10-MATH-CH05":
+        terms = [3 + 4 * i for i in range(6)]
+        ax.bar(range(1, 7), terms, color="#7ec8d4", edgecolor="#0f4c5c")
+        ax.set_title("AP 3, 7, 11, 15, 19, 23")
+        ax.set_xlabel("Term number")
+        ax.set_ylabel("Term")
+    elif cid == "C10-MATH-CH06":
+        ax.axis("off")
+        ax.plot([1, 5, 9, 1], [1, 5, 1, 1], color="#0f4c5c", lw=2)
+        ax.plot([2.6, 7.4], [2.6, 2.6], color="#c45c26", lw=2)
+        ax.text(4.8, 5.15, "A")
+        ax.text(0.7, 0.7, "B")
+        ax.text(9.1, 0.7, "C")
+        ax.text(2.2, 2.7, "D")
+        ax.text(7.5, 2.7, "E")
+        ax.set_xlim(0, 10)
+        ax.set_ylim(0, 6)
+        ax.set_title("DE parallel to BC")
+    else:
+        ax.axhline(0, color="#99a")
+        ax.axvline(0, color="#99a")
+        ax.plot([0, 3], [0, 4], color="#0f4c5c")
+        ax.scatter([0, 3], [0, 4], color="#c45c26")
+        ax.text(0.1, 0.2, "(0, 0)")
+        ax.text(3.1, 4.1, "(3, 4)")
+        ax.set_title("Distance from (0, 0) to (3, 4) is 5")
+        ax.set_xlim(-1, 5)
+        ax.set_ylim(-1, 5)
+        ax.set_aspect("equal")
+        ax.grid(True, alpha=0.3)
+    paths["diag"] = save_fig(fig, tmpdir / "diag.png")
+    paths["_order"] = [("diag", 13 * cm)]
+    return paths
+
+
+def diagram_math(tmpdir: Path):
+    paths = {}
+    fig, ax = plt.subplots(figsize=(6.2, 2.6))
+    ax.axis("off")
+    ax.set_xlim(0, 10)
+    ax.set_ylim(0, 4)
+    ax.plot([1, 5, 9], [1, 3.2, 1], color="#0f4c5c", lw=2)
+    ax.plot([2.6, 7.4], [2.1, 2.1], color="#c45c26", lw=2)
+    ax.text(4.7, 3.4, "A")
+    ax.text(0.6, 0.7, "B")
+    ax.text(9.1, 0.7, "C")
+    ax.set_title("A chapter diagram for the study notes")
+    paths["diag"] = save_fig(fig, tmpdir / "diag.png")
+    paths["_order"] = [("diag", 12 * cm)]
+    return paths
+
+
 def generate_one(meta):
     data = json.loads(meta["json"].read_text())
     tmp = ROOT / "content" / meta["id"] / "diagrams"
@@ -721,7 +827,10 @@ def generate_one(meta):
         "C10-PHY-CH11": (diagram_electricity, None),
         "C10-PHY-CH12": (diagram_magnet, None),
     }
-    maker, order = makers[meta["id"]]
+    if meta["id"].startswith("C10-MATH-"):
+        maker, order = (lambda tmp, cid=meta["id"]: diagram_batch3(cid, tmp)), None
+    else:
+        maker, order = makers.get(meta["id"], (diagram_math, None))
     diagrams = maker(tmp)
     if order:
         diagrams["_order"] = order

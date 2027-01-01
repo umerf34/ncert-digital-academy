@@ -14,7 +14,7 @@ The electric motor, generator and electromagnetic induction are in the NCERT cha
 
 ### AC and DC
 
-Direct current flows in one direction. Alternating current reverses direction periodically. In India the domestic supply is AC of frequency 50 Hz, so the time period is T = 1/f = 0.020 s. The potential difference between live and neutral is 220 V.
+Direct current flows in one direction. Alternating current reverses direction periodically. In India the domestic supply is AC of frequency 50 Hz, so the time period is \(T = \frac{1}{f}\) = 0.020 s. The potential difference between live and neutral is 220 V.
 
 $$
 \[T = \frac{1}{f}\]

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polynomial grapher</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}
+.controls{display:flex;flex-wrap:wrap;gap:12px 18px;margin:8px 0 12px}
+label{display:flex;align-items:center;gap:8px;font-weight:600}
+input[type=range]{width:140px}
+output{min-width:2.4rem;font-variant-numeric:tabular-nums}
+canvas{display:block;width:100%;max-width:720px;height:auto;background:#fff;border:1px solid #d9d0c1;border-radius:12px}
+</style></head>
+<body>
+<h1>Polynomial graph</h1>
+<p>Move the coefficients. Zeroes are marked where the graph meets the x-axis.</p>
+<div class="controls">
+<label>a <input id="a" type="range" min="-3" max="3" step="0.5" value="1"><output id="av">1</output></label>
+<label>b <input id="b" type="range" min="-8" max="8" step="0.5" value="-5"><output id="bv">-5</output></label>
+<label>c <input id="c" type="range" min="-8" max="8" step="0.5" value="6"><output id="cvv">6</output></label>
+</div>
+<canvas id="cv" width="720" height="420"></canvas>
+<p id="out"></p>
+<script>
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+function val(id){return Number(document.getElementById(id).value);}
+function term(coef, power, first){
+  if(Math.abs(coef)<1e-9) return "";
+  const sign = coef<0 ? " − " : (first ? "" : " + ");
+  const mag = Math.abs(coef);
+  const shown = (power && mag===1) ? "" : String(mag);
+  return sign + shown + power;
+}
+function draw(){
+  const a=val("a"), b=val("b"), c=val("c");
+  document.getElementById("av").value=a;
+  document.getElementById("bv").value=b;
+  document.getElementById("cvv").value=c;
+  ctx.clearRect(0,0,720,420);
+  const X=x=>360+x*28, Y=y=>210-y*12;
+  ctx.strokeStyle="#99a"; ctx.beginPath(); ctx.moveTo(0,210); ctx.lineTo(720,210); ctx.moveTo(360,0); ctx.lineTo(360,420); ctx.stroke();
+  ctx.strokeStyle="#0f4c5c"; ctx.lineWidth=2; ctx.beginPath();
+  let started=false;
+  for(let x=-12;x<=12;x+=0.05){
+    const y=a*x*x+b*x+c; const px=X(x), py=Y(y);
+    if(py<0||py>420){started=false; continue;}
+    if(!started){ctx.moveTo(px,py); started=true;} else ctx.lineTo(px,py);
+  }
+  ctx.stroke();
+  let zeros="none real";
+  if(Math.abs(a)<1e-9){
+    if(Math.abs(b)>1e-9){const z=-c/b; zeros=z.toFixed(2); ctx.fillStyle="#c45c26"; ctx.beginPath(); ctx.arc(X(z),Y(0),5,0,7); ctx.fill();}
+  } else {
+    const D=b*b-4*a*c;
+    if(D>=0){
+      const r1=(-b+Math.sqrt(D))/(2*a), r2=(-b-Math.sqrt(D))/(2*a);
+      zeros=`${r1.toFixed(2)}, ${r2.toFixed(2)}`;
+      ctx.fillStyle="#c45c26";
+      [r1,r2].forEach(z=>{ctx.beginPath(); ctx.arc(X(z),Y(0),5,0,7); ctx.fill();});
+    }
+    const eq = "y = " + (term(a,"x²",true)+term(b,"x",false)+term(c,"",false) || "0");
+    document.getElementById("out").textContent=`${eq}. Discriminant ${D.toFixed(2)}. Zeroes: ${zeros}. Sum of zeroes ${(-b/a).toFixed(2)}, product ${(c/a).toFixed(2)}.`;
+    return;
+  }
+  document.getElementById("out").textContent=`Linear case. Zero: ${zeros}.`;
+}
+["a","b","c"].forEach(id=>document.getElementById(id).oninput=draw); draw();
+</script></body></html>

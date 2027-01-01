@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pair of linear equations</title>
+<style>body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px}canvas{width:100%;max-width:720px;background:#fff;border:1px solid #d9d0c1;border-radius:12px}input{width:3.2rem}</style></head>
+<body>
+<h1>Pair of linear equations</h1>
+<p>Equations: a1 x + b1 y = c1 and a2 x + b2 y = c2. The graph shows intersecting, coincident or parallel lines.</p>
+<div id="inputs"></div>
+<canvas id="cv" width="720" height="420"></canvas>
+<p id="out"></p>
+<script>
+const ids=["a1","b1","c1","a2","b2","c2"];
+const defaults={a1:1,b1:1,c1:5,a2:1,b2:-1,c2:1};
+document.getElementById("inputs").innerHTML=ids.map(id=>`<label>${id} <input id="${id}" type="number" value="${defaults[id]}"></label>`).join(" ");
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+function v(id){return Number(document.getElementById(id).value);}
+function drawLine(a,b,c,color){
+  ctx.strokeStyle=color; ctx.beginPath();
+  const X=x=>360+x*28, Y=y=>210-y*28;
+  if(Math.abs(b)>1e-9){ctx.moveTo(X(-12), Y((c-a*(-12))/b)); ctx.lineTo(X(12), Y((c-a*12)/b));}
+  else if(Math.abs(a)>1e-9){const x=c/a; ctx.moveTo(X(x),0); ctx.lineTo(X(x),420);}
+  ctx.stroke();
+}
+function draw(){
+  const a1=v("a1"),b1=v("b1"),c1=v("c1"),a2=v("a2"),b2=v("b2"),c2=v("c2");
+  ctx.clearRect(0,0,720,420);
+  ctx.strokeStyle="#ccd"; ctx.beginPath(); ctx.moveTo(0,210); ctx.lineTo(720,210); ctx.moveTo(360,0); ctx.lineTo(360,420); ctx.stroke();
+  drawLine(a1,b1,c1,"#0f4c5c"); drawLine(a2,b2,c2,"#c45c26");
+  const det=a1*b2-a2*b1;
+  let msg;
+  if(Math.abs(det)>1e-9){const x=(c1*b2-c2*b1)/det, y=(a1*c2-a2*c1)/det; msg=`Unique solution: x = ${x.toFixed(2)}, y = ${y.toFixed(2)}.`; ctx.fillStyle="#1f7a4d"; ctx.beginPath(); ctx.arc(360+x*28,210-y*28,6,0,7); ctx.fill();}
+  else if(Math.abs(a1*c2-a2*c1)<1e-9 && Math.abs(b1*c2-b2*c1)<1e-9) msg="Coincident lines: infinitely many solutions.";
+  else msg="Parallel distinct lines: no solution.";
+  document.getElementById("out").textContent=msg;
+}
+ids.forEach(id=>document.getElementById(id).oninput=draw); draw();
+</script></body></html>

@@ -170,6 +170,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   gap: 8px;
   overflow-x: auto;
   padding: 8px 0 16px;
+  scrollbar-width: thin;
 }
 .tab[aria-selected="true"] {
   background: var(--brand);

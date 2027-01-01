@@ -1,0 +1,1067 @@
+{
+  "id": "C10-MATH-CH01",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Real Numbers",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 1,
+  "objectives": [
+    "Apply Euclid's division lemma and algorithm.",
+    "Use the fundamental theorem of arithmetic.",
+    "Find HCF and LCM.",
+    "Prove that √2, √3 and √5 are irrational."
+  ],
+  "prerequisites": [
+    "Factors and prime numbers.",
+    "Fractions in lowest terms."
+  ],
+  "definitions": [
+    {
+      "term": "HCF",
+      "meaning": "Highest common factor of two or more integers."
+    },
+    {
+      "term": "LCM",
+      "meaning": "Least common multiple of two or more integers."
+    },
+    {
+      "term": "Irrational number",
+      "meaning": "A number that cannot be written as p/q with integers p and q and q ≠ 0."
+    }
+  ],
+  "applications": [
+    "HCF finds the largest equal tile that fits two lengths.",
+    "LCM finds when two repeating events coincide."
+  ],
+  "activity": {
+    "title": "Factor tree",
+    "steps": [
+      "Draw a factor tree for 140.",
+      "Read the prime factors.",
+      "Use the interactive factor explorer to check HCF and LCM."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What is HCF(12, 18)?",
+      "a": "6"
+    },
+    {
+      "q": "Is √2 rational?",
+      "a": "No."
+    }
+  ],
+  "learn_html": "<p>Euclid's division lemma says that for positive integers \\(a\\) and \\(b\\) there are unique whole numbers \\(q\\) and \\(r\\) such that</p>\n<div class='formula'>\\[a = bq + r,\\quad 0 \\le r &lt; b\\]</div>\n<p>Repeating this division gives Euclid's algorithm for the HCF. The fundamental theorem of arithmetic says every integer greater than 1 is prime or a product of primes, uniquely apart from order.</p>\n<div class='formula'>\\[\\mathrm{HCF}(a,b)\\times\\mathrm{LCM}(a,b) = a \\times b\\]</div>\n<p>A rational number has a terminating decimal exactly when the denominator in lowest terms has only the prime factors 2 and 5. The numbers \\(\\sqrt{2}\\), \\(\\sqrt{3}\\) and \\(\\sqrt{5}\\) are irrational; the proofs use contradiction.</p>",
+  "formulas": [
+    {
+      "name": "Euclid's lemma",
+      "expr": "a = bq + r",
+      "latex": "a = bq + r,\\quad 0 \\le r < b"
+    },
+    {
+      "name": "HCF and LCM",
+      "expr": "HCF × LCM = a × b",
+      "latex": "\\mathrm{HCF}(a,b)\\times\\mathrm{LCM}(a,b)=a\\times b"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "R-SE-1",
+      "q": "Use Euclid's algorithm to find HCF(96, 404).",
+      "steps": [
+        "404 = 96 × 4 + 20.",
+        "96 = 20 × 4 + 16.",
+        "20 = 16 × 1 + 4.",
+        "16 = 4 × 4 + 0.",
+        "The last non-zero remainder is 4."
+      ],
+      "aligned": [
+        "404 = 96 \\times 4 + 20",
+        "96 = 20 \\times 4 + 16",
+        "20 = 16 \\times 1 + 4",
+        "16 = 4 \\times 4 + 0"
+      ],
+      "answer": "HCF = 4",
+      "check": {
+        "type": "euclid_hcf",
+        "a": 96,
+        "b": 404,
+        "hcf": 4
+      }
+    },
+    {
+      "id": "R-SE-2",
+      "q": "Find HCF and LCM of 12 and 18, and verify HCF × LCM = 12 × 18.",
+      "steps": [
+        "12 = 2² × 3.",
+        "18 = 2 × 3².",
+        "HCF = 2 × 3 = 6.",
+        "LCM = 2² × 3² = 36.",
+        "6 × 36 = 216 and 12 × 18 = 216."
+      ],
+      "aligned": [
+        "12 = 2^{2} \\times 3",
+        "18 = 2 \\times 3^{2}",
+        "\\mathrm{HCF}=6,\\quad \\mathrm{LCM}=36",
+        "6 \\times 36 = 12 \\times 18"
+      ],
+      "answer": "HCF 6, LCM 36",
+      "check": {
+        "type": "hcf_lcm_product",
+        "a": 12,
+        "b": 18,
+        "hcf": 6,
+        "lcm": 36
+      }
+    },
+    {
+      "id": "R-SE-3",
+      "q": "Find the LCM of 15 and 20.",
+      "steps": [
+        "15 = 3 × 5.",
+        "20 = 2² × 5.",
+        "LCM = 2² × 3 × 5 = 60."
+      ],
+      "aligned": [
+        "15 = 3 \\times 5",
+        "20 = 2^{2} \\times 5",
+        "\\mathrm{LCM} = 2^{2} \\times 3 \\times 5 = 60"
+      ],
+      "answer": "60",
+      "check": {
+        "type": "hcf_lcm_product",
+        "a": 15,
+        "b": 20,
+        "hcf": 5,
+        "lcm": 60
+      }
+    },
+    {
+      "id": "R-SE-4",
+      "q": "Show the first step of the proof that √2 is irrational.",
+      "steps": [
+        "Assume √2 = p/q where p and q are co-prime integers and q ≠ 0.",
+        "Then 2q² = p², so 2 divides p² and hence 2 divides p.",
+        "Write p = 2m. Then q² = 2m², so 2 divides q.",
+        "This contradicts that p and q are co-prime."
+      ],
+      "aligned": [
+        "\\sqrt{2} = \\frac{p}{q}",
+        "p^{2} = 2q^{2}"
+      ],
+      "answer": "√2 is irrational",
+      "check": {
+        "type": "text_ok",
+        "value": "irrational"
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "R1",
+      "type": "euclid_hcf",
+      "a": 135,
+      "b": 225,
+      "hcf": 45
+    },
+    {
+      "id": "R2",
+      "type": "hcf_lcm_product",
+      "a": 8,
+      "b": 12,
+      "hcf": 4,
+      "lcm": 24
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Euclid's division lemma says that for positive integers a and b there exist q and r such that",
+      "options": [
+        "a = bq + r, 0 ≤ r < b",
+        "a = bq + r, r > b",
+        "a = b + q + r",
+        "a = bq"
+      ],
+      "answer": 0,
+      "explanation": "The remainder is at least 0 and less than the divisor."
+    },
+    {
+      "q": "HCF(12, 18) is",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "12 = 2²×3 and 18 = 2×3², so HCF = 2×3 = 6."
+    },
+    {
+      "q": "LCM(12, 18) is",
+      "options": [
+        "6",
+        "18",
+        "36",
+        "72"
+      ],
+      "answer": 2,
+      "explanation": "LCM takes the highest powers: 2²×3² = 36."
+    },
+    {
+      "q": "For positive integers a and b, HCF(a, b) × LCM(a, b) equals",
+      "options": [
+        "a + b",
+        "a × b",
+        "a − b",
+        "a / b"
+      ],
+      "answer": 1,
+      "explanation": "This identity holds for two positive integers."
+    },
+    {
+      "q": "√2 is",
+      "options": [
+        "rational",
+        "irrational",
+        "an integer",
+        "zero"
+      ],
+      "answer": 1,
+      "explanation": "It cannot be written as p/q in lowest terms."
+    },
+    {
+      "q": "The fundamental theorem of arithmetic says a composite number",
+      "options": [
+        "has only one factor",
+        "can be written as a product of primes uniquely, apart from order",
+        "is always even",
+        "has no prime factors"
+      ],
+      "answer": 1,
+      "explanation": "Prime factorisation is unique apart from order."
+    },
+    {
+      "q": "If HCF(306, 657) = 9, the LCM is",
+      "options": [
+        "22338",
+        "9",
+        "306",
+        "657"
+      ],
+      "answer": 0,
+      "explanation": "LCM = (306×657)/9 = 22338."
+    },
+    {
+      "q": "A terminating decimal has a denominator, in lowest terms, of the form",
+      "options": [
+        "2^n × 5^m",
+        "3^n",
+        "7^n",
+        "any odd number"
+      ],
+      "answer": 0,
+      "explanation": "Only factors 2 and 5 give a terminating decimal."
+    },
+    {
+      "q": "0.375 as a fraction in lowest terms is",
+      "options": [
+        "375/1000",
+        "3/8",
+        "37/100",
+        "1/3"
+      ],
+      "answer": 1,
+      "explanation": "375/1000 = 3/8."
+    },
+    {
+      "q": "The prime factorisation of 140 is",
+      "options": [
+        "2×70",
+        "2²×5×7",
+        "2×5×14",
+        "4×5×7"
+      ],
+      "answer": 1,
+      "explanation": "140 = 4×35 = 2²×5×7."
+    },
+    {
+      "q": "HCF of two co-prime numbers is",
+      "options": [
+        "0",
+        "1",
+        "their product",
+        "their sum"
+      ],
+      "answer": 1,
+      "explanation": "Co-prime numbers have no common factor other than 1."
+    },
+    {
+      "q": "Which is irrational?",
+      "options": [
+        "√4",
+        "√9",
+        "√5",
+        "0.25"
+      ],
+      "answer": 2,
+      "explanation": "5 is not a perfect square."
+    },
+    {
+      "q": "Euclid's algorithm is used to find",
+      "options": [
+        "LCM only",
+        "HCF",
+        "square roots only",
+        "area"
+      ],
+      "answer": 1,
+      "explanation": "Repeated division gives the HCF."
+    },
+    {
+      "q": "If a = 3q + 1, the possible remainders when a is divided by 3 are constrained because r must be",
+      "options": [
+        "greater than 3",
+        "0, 1 or 2",
+        "equal to 3",
+        "negative"
+      ],
+      "answer": 1,
+      "explanation": "0 ≤ r < 3."
+    },
+    {
+      "q": "LCM(4, 6) is",
+      "options": [
+        "2",
+        "12",
+        "24",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "4 = 2², 6 = 2×3, LCM = 2²×3 = 12."
+    },
+    {
+      "q": "The decimal expansion of 13/3125 is",
+      "options": [
+        "terminating",
+        "non-terminating recurring",
+        "an integer",
+        "undefined"
+      ],
+      "answer": 0,
+      "explanation": "3125 = 5^5, so the decimal terminates."
+    },
+    {
+      "q": "Which number is composite?",
+      "options": [
+        "2",
+        "3",
+        "9",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "9 = 3×3."
+    },
+    {
+      "q": "HCF(8, 12) × LCM(8, 12) =",
+      "options": [
+        "20",
+        "48",
+        "96",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "HCF 4, LCM 24, product 96 = 8×12."
+    },
+    {
+      "q": "Proof by contradiction starts by",
+      "options": [
+        "assuming the required result is false",
+        "drawing a graph",
+        "measuring a length",
+        "ignoring the statement"
+      ],
+      "answer": 0,
+      "explanation": "Then a contradiction is derived."
+    },
+    {
+      "q": "The smallest prime number is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "2 is the smallest prime."
+    },
+    {
+      "q": "If p is prime and p divides a², then p divides",
+      "options": [
+        "a",
+        "a+1",
+        "2a only",
+        "nothing"
+      ],
+      "answer": 0,
+      "explanation": "This fact is used in the irrationality proofs."
+    },
+    {
+      "q": "HCF(96, 404) by Euclid's algorithm is",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "404 = 96×4 + 20, 96 = 20×4 + 16, 20 = 16×1 + 4, 16 = 4×4 + 0, so HCF = 4."
+    },
+    {
+      "q": "Two numbers are 12 and 18. Their LCM is",
+      "options": [
+        "6",
+        "36",
+        "216",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "LCM(12, 18) = 36."
+    },
+    {
+      "q": "A rational number has a decimal expansion that is",
+      "options": [
+        "always terminating",
+        "terminating or non-terminating recurring",
+        "always non-terminating non-recurring",
+        "never recurring"
+      ],
+      "answer": 1,
+      "explanation": "That is the decimal criterion for a rational number."
+    },
+    {
+      "q": "√3 is",
+      "options": [
+        "rational",
+        "irrational",
+        "an integer",
+        "negative"
+      ],
+      "answer": 1,
+      "explanation": "The same contradiction proof as √2 works for √3."
+    },
+    {
+      "q": "The HCF of 26 and 91 is",
+      "options": [
+        "13",
+        "26",
+        "91",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "26 = 2×13, 91 = 7×13."
+    },
+    {
+      "q": "If LCM(a, b) = 60 and HCF(a, b) = 5, and a = 15, then b is",
+      "options": [
+        "20",
+        "12",
+        "30",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "b = (HCF×LCM)/a = 300/15 = 20."
+    },
+    {
+      "q": "Which fraction has a terminating decimal?",
+      "options": [
+        "1/3",
+        "1/7",
+        "1/8",
+        "1/6"
+      ],
+      "answer": 2,
+      "explanation": "8 = 2³."
+    },
+    {
+      "q": "Every integer greater than 1 is",
+      "options": [
+        "prime or composite",
+        "always prime",
+        "always even",
+        "irrational"
+      ],
+      "answer": 0,
+      "explanation": "That is the basic classification used with the FTA."
+    },
+    {
+      "q": "The remainder on dividing 17 by 5 is",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "17 = 5×3 + 2."
+    },
+    {
+      "q": "LCM of two co-prime numbers a and b is",
+      "options": [
+        "1",
+        "a+b",
+        "a×b",
+        "a−b"
+      ],
+      "answer": 2,
+      "explanation": "Their HCF is 1, so LCM = a×b."
+    },
+    {
+      "q": "√5 is irrational. This is proved by",
+      "options": [
+        "measurement",
+        "contradiction",
+        "a graph only",
+        "a calculator"
+      ],
+      "answer": 1,
+      "explanation": "Assume √5 = p/q in lowest terms and reach a contradiction."
+    }
+  ],
+  "test": [
+    {
+      "q": "HCF(12, 18) is",
+      "options": [
+        "6",
+        "12",
+        "18",
+        "36"
+      ],
+      "answer": 0,
+      "explanation": "Common prime factors give 6."
+    },
+    {
+      "q": "LCM(12, 18) is",
+      "options": [
+        "6",
+        "36",
+        "24",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "2²×3² = 36."
+    },
+    {
+      "q": "HCF × LCM for 12 and 18 equals",
+      "options": [
+        "30",
+        "216",
+        "6",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "12×18 = 216."
+    },
+    {
+      "q": "√2 is",
+      "options": [
+        "rational",
+        "irrational",
+        "integer",
+        "zero"
+      ],
+      "answer": 1,
+      "explanation": "Standard irrationality result."
+    },
+    {
+      "q": "Remainder when 17 is divided by 5 is",
+      "options": [
+        "2",
+        "5",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "17 = 5×3 + 2."
+    },
+    {
+      "q": "1/8 has a decimal that is",
+      "options": [
+        "terminating",
+        "non-terminating",
+        "recurring only",
+        "undefined"
+      ],
+      "answer": 0,
+      "explanation": "8 = 2³."
+    },
+    {
+      "q": "HCF of co-prime numbers is",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "their product"
+      ],
+      "answer": 0,
+      "explanation": "Definition of co-prime."
+    },
+    {
+      "q": "Euclid's lemma writes a as",
+      "options": [
+        "bq + r with 0 ≤ r < b",
+        "b + q",
+        "b^q",
+        "r − b"
+      ],
+      "answer": 0,
+      "explanation": "Division algorithm."
+    },
+    {
+      "q": "Prime factorisation of 140 is",
+      "options": [
+        "2²×5×7",
+        "2×5×7",
+        "4×35 only as primes",
+        "2³×5"
+      ],
+      "answer": 0,
+      "explanation": "140 = 4×35."
+    },
+    {
+      "q": "LCM of co-prime a and b is",
+      "options": [
+        "a×b",
+        "1",
+        "a+b",
+        "a"
+      ],
+      "answer": 0,
+      "explanation": "HCF is 1."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "Euclid's division lemma says that for positive integers a and b there exist q and r such that",
+          "options": [
+            "a = bq + r, 0 ≤ r < b",
+            "a = bq + r, r > b",
+            "a = b + q + r",
+            "a = bq"
+          ],
+          "answer": 0,
+          "explanation": "The remainder is at least 0 and less than the divisor."
+        },
+        {
+          "q": "HCF(12, 18) is",
+          "options": [
+            "2",
+            "3",
+            "6",
+            "36"
+          ],
+          "answer": 2,
+          "explanation": "12 = 2²×3 and 18 = 2×3², so HCF = 2×3 = 6."
+        },
+        {
+          "q": "LCM(12, 18) is",
+          "options": [
+            "6",
+            "18",
+            "36",
+            "72"
+          ],
+          "answer": 2,
+          "explanation": "LCM takes the highest powers: 2²×3² = 36."
+        },
+        {
+          "q": "For positive integers a and b, HCF(a, b) × LCM(a, b) equals",
+          "options": [
+            "a + b",
+            "a × b",
+            "a − b",
+            "a / b"
+          ],
+          "answer": 1,
+          "explanation": "This identity holds for two positive integers."
+        },
+        {
+          "q": "√2 is",
+          "options": [
+            "rational",
+            "irrational",
+            "an integer",
+            "zero"
+          ],
+          "answer": 1,
+          "explanation": "It cannot be written as p/q in lowest terms."
+        },
+        {
+          "q": "The fundamental theorem of arithmetic says a composite number",
+          "options": [
+            "has only one factor",
+            "can be written as a product of primes uniquely, apart from order",
+            "is always even",
+            "has no prime factors"
+          ],
+          "answer": 1,
+          "explanation": "Prime factorisation is unique apart from order."
+        }
+      ],
+      "fill": [
+        "Euclid's lemma writes a = bq + r with 0 ≤ r < ___.",
+        "HCF(12, 18) = ___.",
+        "LCM(12, 18) = ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Use Euclid's algorithm to find HCF(96, 404)."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find HCF and LCM of 12 and 18, and verify HCF × LCM = 12 × 18."
+      ],
+      "application": [
+        "HCF finds the largest equal tile that fits two lengths."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "If HCF(306, 657) = 9, the LCM is",
+          "options": [
+            "22338",
+            "9",
+            "306",
+            "657"
+          ],
+          "answer": 0,
+          "explanation": "LCM = (306×657)/9 = 22338."
+        },
+        {
+          "q": "A terminating decimal has a denominator, in lowest terms, of the form",
+          "options": [
+            "2^n × 5^m",
+            "3^n",
+            "7^n",
+            "any odd number"
+          ],
+          "answer": 0,
+          "explanation": "Only factors 2 and 5 give a terminating decimal."
+        },
+        {
+          "q": "0.375 as a fraction in lowest terms is",
+          "options": [
+            "375/1000",
+            "3/8",
+            "37/100",
+            "1/3"
+          ],
+          "answer": 1,
+          "explanation": "375/1000 = 3/8."
+        },
+        {
+          "q": "The prime factorisation of 140 is",
+          "options": [
+            "2×70",
+            "2²×5×7",
+            "2×5×14",
+            "4×5×7"
+          ],
+          "answer": 1,
+          "explanation": "140 = 4×35 = 2²×5×7."
+        },
+        {
+          "q": "HCF of two co-prime numbers is",
+          "options": [
+            "0",
+            "1",
+            "their product",
+            "their sum"
+          ],
+          "answer": 1,
+          "explanation": "Co-prime numbers have no common factor other than 1."
+        },
+        {
+          "q": "Which is irrational?",
+          "options": [
+            "√4",
+            "√9",
+            "√5",
+            "0.25"
+          ],
+          "answer": 2,
+          "explanation": "5 is not a perfect square."
+        }
+      ],
+      "fill": [
+        "Euclid's lemma writes a = bq + r with 0 ≤ r < ___.",
+        "HCF(12, 18) = ___.",
+        "LCM(12, 18) = ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Use Euclid's algorithm to find HCF(96, 404)."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find HCF and LCM of 12 and 18, and verify HCF × LCM = 12 × 18."
+      ],
+      "application": [
+        "HCF finds the largest equal tile that fits two lengths."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "Euclid's algorithm is used to find",
+          "options": [
+            "LCM only",
+            "HCF",
+            "square roots only",
+            "area"
+          ],
+          "answer": 1,
+          "explanation": "Repeated division gives the HCF."
+        },
+        {
+          "q": "If a = 3q + 1, the possible remainders when a is divided by 3 are constrained because r must be",
+          "options": [
+            "greater than 3",
+            "0, 1 or 2",
+            "equal to 3",
+            "negative"
+          ],
+          "answer": 1,
+          "explanation": "0 ≤ r < 3."
+        },
+        {
+          "q": "LCM(4, 6) is",
+          "options": [
+            "2",
+            "12",
+            "24",
+            "10"
+          ],
+          "answer": 1,
+          "explanation": "4 = 2², 6 = 2×3, LCM = 2²×3 = 12."
+        },
+        {
+          "q": "The decimal expansion of 13/3125 is",
+          "options": [
+            "terminating",
+            "non-terminating recurring",
+            "an integer",
+            "undefined"
+          ],
+          "answer": 0,
+          "explanation": "3125 = 5^5, so the decimal terminates."
+        },
+        {
+          "q": "Which number is composite?",
+          "options": [
+            "2",
+            "3",
+            "9",
+            "11"
+          ],
+          "answer": 2,
+          "explanation": "9 = 3×3."
+        },
+        {
+          "q": "HCF(8, 12) × LCM(8, 12) =",
+          "options": [
+            "20",
+            "48",
+            "96",
+            "24"
+          ],
+          "answer": 2,
+          "explanation": "HCF 4, LCM 24, product 96 = 8×12."
+        }
+      ],
+      "fill": [
+        "Euclid's lemma writes a = bq + r with 0 ≤ r < ___.",
+        "HCF(12, 18) = ___.",
+        "LCM(12, 18) = ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Use Euclid's algorithm to find HCF(96, 404)."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find HCF and LCM of 12 and 18, and verify HCF × LCM = 12 × 18."
+      ],
+      "application": [
+        "HCF finds the largest equal tile that fits two lengths."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Find HCF(135, 225) by Euclid's algorithm.",
+      "Find LCM(15, 20).",
+      "Explain why 1/8 has a terminating decimal."
+    ],
+    "extra": [
+      "Prove that √3 is irrational.",
+      "If HCF is 5, LCM is 60 and one number is 15, find the other."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "b",
+      "6",
+      "36"
+    ],
+    "intermediate": [
+      "b",
+      "6",
+      "36"
+    ],
+    "advanced": [
+      "b",
+      "6",
+      "36"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Divide with a remainder",
+      "body": "Write a = bq + r and keep r smaller than b."
+    },
+    {
+      "title": "Repeat the division",
+      "body": "Euclid's algorithm stops when the remainder is 0. The last non-zero remainder is the HCF."
+    },
+    {
+      "title": "Use prime factors",
+      "body": "HCF takes the lowest powers. LCM takes the highest powers."
+    }
+  ],
+  "revision_points": [
+    "Euclid's lemma writes a as bq + r with the remainder smaller than b.",
+    "HCF times LCM equals the product of the two numbers.",
+    "The square roots of 2, 3 and 5 are irrational."
+  ],
+  "summary": [
+    "Euclid's lemma supports the HCF algorithm.",
+    "Prime factorisation gives HCF and LCM.",
+    "Some square roots are irrational."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Lemma[Euclid lemma] --> Alg[HCF algorithm]\n  FTA[Prime factorisation] --> HCF[HCF]\n  FTA --> LCM[LCM]\n  HCF --> Id[HCF × LCM = a × b]\n  LCM --> Id\n  Irr[Irrational roots] --> Proof[Contradiction]",
+  "exam_points": [
+    "Euclid's lemma writes a as bq + r with the remainder smaller than b.",
+    "HCF times LCM equals the product of the two numbers.",
+    "The square roots of 2, 3 and 5 are irrational."
+  ]
+}

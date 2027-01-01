@@ -46,4 +46,46 @@ PUBLISHED = {
             ("Magnetic fields, motor and induction", "simulations/magnetic-fields.html"),
         ],
     },
+    "C10-MATH-CH01": {
+        "json": ROOT / "content/C10-MATH-CH01/chapter.json",
+        "slug": "real-numbers",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("HCF and LCM explorer", "simulations/real-numbers-lab.html")],
+    },
+    "C10-MATH-CH02": {
+        "json": ROOT / "content/C10-MATH-CH02/chapter.json",
+        "slug": "polynomials",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Polynomial grapher", "simulations/polynomial-graph.html")],
+    },
+    "C10-MATH-CH03": {
+        "json": ROOT / "content/C10-MATH-CH03/chapter.json",
+        "slug": "pair-of-linear-equations",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Pair of lines grapher", "simulations/linear-pair-graph.html")],
+    },
+    "C10-MATH-CH04": {
+        "json": ROOT / "content/C10-MATH-CH04/chapter.json",
+        "slug": "quadratic-equations",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Quadratic solver", "simulations/quadratic-solver.html")],
+    },
+    "C10-MATH-CH05": {
+        "json": ROOT / "content/C10-MATH-CH05/chapter.json",
+        "slug": "arithmetic-progressions",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("AP explorer", "simulations/ap-explorer.html")],
+    },
+    "C10-MATH-CH06": {
+        "json": ROOT / "content/C10-MATH-CH06/chapter.json",
+        "slug": "triangles",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("BPT triangle", "simulations/triangle-bpt.html")],
+    },
+    "C10-MATH-CH07": {
+        "json": ROOT / "content/C10-MATH-CH07/chapter.json",
+        "slug": "coordinate-geometry",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Coordinate plotter", "simulations/coordinate-plotter.html")],
+    },
 }

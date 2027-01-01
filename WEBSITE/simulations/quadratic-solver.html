@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadratic solver</title>
+<style>body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px}canvas{width:100%;max-width:720px;background:#fff;border:1px solid #d9d0c1;border-radius:12px}input{width:4rem}</style></head>
+<body>
+<h1>Quadratic solver and parabola</h1>
+<p>For ax² + bx + c = 0 the page computes D = b² − 4ac and draws the parabola.</p>
+<label>a <input id="a" type="number" value="1"></label>
+<label>b <input id="b" type="number" value="-5"></label>
+<label>c <input id="c" type="number" value="6"></label>
+<canvas id="cv" width="720" height="400"></canvas>
+<p id="out"></p>
+<script>
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+function v(id){return Number(document.getElementById(id).value);}
+function draw(){
+  const a=v("a"), b=v("b"), c=v("c");
+  if(a===0){document.getElementById("out").textContent="a must not be 0."; return;}
+  const D=b*b-4*a*c;
+  ctx.clearRect(0,0,720,400);
+  const X=x=>360+x*30, Y=y=>220-y*16;
+  ctx.strokeStyle="#ccd"; ctx.beginPath(); ctx.moveTo(0,220); ctx.lineTo(720,220); ctx.moveTo(360,0); ctx.lineTo(360,400); ctx.stroke();
+  ctx.strokeStyle="#0f4c5c"; ctx.beginPath();
+  for(let x=-12;x<=12;x+=0.05){const y=a*x*x+b*x+c; if(x===-12) ctx.moveTo(X(x),Y(y)); else ctx.lineTo(X(x),Y(y));}
+  ctx.stroke();
+  let nature, roots="none";
+  if(D>0){nature="two distinct real roots"; const r1=(-b+Math.sqrt(D))/(2*a), r2=(-b-Math.sqrt(D))/(2*a); roots=`${r1.toFixed(3)}, ${r2.toFixed(3)}`; ctx.fillStyle="#c45c26"; [r1,r2].forEach(z=>{ctx.beginPath(); ctx.arc(X(z),Y(0),5,0,7); ctx.fill();});}
+  else if(D===0){nature="two equal real roots"; const r=-b/(2*a); roots=`${r.toFixed(3)} repeated`; ctx.fillStyle="#c45c26"; ctx.beginPath(); ctx.arc(X(r),Y(0),5,0,7); ctx.fill();}
+  else nature="no real roots";
+  document.getElementById("out").textContent=`D = ${D}. ${nature}. Roots: ${roots}.`;
+}
+["a","b","c"].forEach(id=>document.getElementById(id).oninput=draw); draw();
+</script></body></html>

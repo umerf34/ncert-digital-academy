@@ -1,0 +1,1055 @@
+{
+  "id": "C10-MATH-CH03",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Pair of Linear Equations in Two Variables",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 3,
+  "objectives": [
+    "Solve a pair graphically.",
+    "Use coefficient ratios to count solutions.",
+    "Solve by substitution and elimination."
+  ],
+  "prerequisites": [
+    "Linear equations in one variable.",
+    "Plotting a straight line."
+  ],
+  "definitions": [
+    {
+      "term": "Consistent pair",
+      "meaning": "A pair that has at least one solution."
+    },
+    {
+      "term": "Inconsistent pair",
+      "meaning": "A pair with no solution."
+    }
+  ],
+  "applications": [
+    "Two conditions on two unknowns, such as cost and quantity, form a pair of equations."
+  ],
+  "activity": {
+    "title": "Three graphs",
+    "steps": [
+      "Open the pair-of-lines grapher.",
+      "Show a unique solution, then coincident lines, then parallel lines."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "When is a pair inconsistent?",
+      "a": "When the lines are parallel and distinct."
+    }
+  ],
+  "learn_html": "<p>A pair of linear equations \\(a_1x+b_1y+c_1=0\\) and \\(a_2x+b_2y+c_2=0\\) can be compared by ratios.</p>\n<div class='formula'>\\[\\frac{a_1}{a_2}\\ne\\frac{b_1}{b_2}\\quad\\text{unique solution}\\]</div>\n<div class='formula'>\\[\\frac{a_1}{a_2}=\\frac{b_1}{b_2}=\\frac{c_1}{c_2}\\quad\\text{infinitely many solutions}\\]</div>\n<div class='formula'>\\[\\frac{a_1}{a_2}=\\frac{b_1}{b_2}\\ne\\frac{c_1}{c_2}\\quad\\text{no solution}\\]</div>\n<p>Algebraic methods are substitution, elimination and cross-multiplication. The graphing tool shows intersecting, coincident and parallel cases.</p>",
+  "formulas": [
+    {
+      "name": "Unique solution",
+      "expr": "a1/a2 ≠ b1/b2",
+      "latex": "\\frac{a_1}{a_2}\\ne\\frac{b_1}{b_2}"
+    },
+    {
+      "name": "Infinitely many",
+      "expr": "a1/a2 = b1/b2 = c1/c2",
+      "latex": "\\frac{a_1}{a_2}=\\frac{b_1}{b_2}=\\frac{c_1}{c_2}"
+    },
+    {
+      "name": "No solution",
+      "expr": "a1/a2 = b1/b2 ≠ c1/c2",
+      "latex": "\\frac{a_1}{a_2}=\\frac{b_1}{b_2}\\ne\\frac{c_1}{c_2}"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "L-SE-1",
+      "q": "Solve x + y = 5 and x − y = 1 by elimination.",
+      "steps": [
+        "Add the equations: 2x = 6, so x = 3.",
+        "Put x = 3 in x + y = 5: 3 + y = 5.",
+        "y = 2.",
+        "Check: 3 − 2 = 1."
+      ],
+      "aligned": [
+        "x+y=5",
+        "x-y=1",
+        "2x=6 \\Rightarrow x=3",
+        "y=2"
+      ],
+      "answer": "x = 3, y = 2",
+      "check": {
+        "type": "linear_pair",
+        "eqs": [
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            1,
+            -1,
+            1
+          ]
+        ],
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "L-SE-2",
+      "q": "Solve 2x + y = 7 and x = 2.",
+      "steps": [
+        "Put x = 2 in the first equation.",
+        "4 + y = 7.",
+        "y = 3."
+      ],
+      "aligned": [
+        "2(2)+y=7",
+        "y=3"
+      ],
+      "answer": "x = 2, y = 3",
+      "check": {
+        "type": "linear_pair",
+        "eqs": [
+          [
+            2,
+            1,
+            7
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "L-SE-3",
+      "q": "Without solving fully, say whether  x + y = 5 and x + y = 6 has a solution.",
+      "steps": [
+        "The left sides are identical.",
+        "The right sides are different.",
+        "The lines are parallel and distinct.",
+        "There is no solution."
+      ],
+      "aligned": [
+        "\\frac{a_1}{a_2}=\\frac{b_1}{b_2}\\ne\\frac{c_1}{c_2}"
+      ],
+      "answer": "No solution",
+      "check": {
+        "type": "text_ok",
+        "value": "no solution"
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "L1",
+      "type": "linear_pair",
+      "eqs": [
+        [
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          -1,
+          3
+        ]
+      ],
+      "x": 5,
+      "y": 2
+    }
+  ],
+  "mcq": [
+    {
+      "q": "A pair of linear equations a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 has a unique solution when",
+      "options": [
+        "a1/a2 ≠ b1/b2",
+        "a1/a2 = b1/b2 = c1/c2",
+        "a1/a2 = b1/b2 ≠ c1/c2",
+        "a1 = b1"
+      ],
+      "answer": 0,
+      "explanation": "The lines intersect at one point."
+    },
+    {
+      "q": "The pair has infinitely many solutions when",
+      "options": [
+        "a1/a2 ≠ b1/b2",
+        "a1/a2 = b1/b2 = c1/c2",
+        "a1/a2 = b1/b2 ≠ c1/c2",
+        "c1 = c2 = 0 only"
+      ],
+      "answer": 1,
+      "explanation": "The lines coincide."
+    },
+    {
+      "q": "The pair has no solution when",
+      "options": [
+        "a1/a2 ≠ b1/b2",
+        "a1/a2 = b1/b2 = c1/c2",
+        "a1/a2 = b1/b2 ≠ c1/c2",
+        "a1 = a2"
+      ],
+      "answer": 2,
+      "explanation": "The lines are parallel and distinct."
+    },
+    {
+      "q": "The solution of x + y = 5 and x − y = 1 is",
+      "options": [
+        "x = 3, y = 2",
+        "x = 2, y = 3",
+        "x = 4, y = 1",
+        "x = 5, y = 1"
+      ],
+      "answer": 0,
+      "explanation": "Adding gives 2x = 6."
+    },
+    {
+      "q": "The graph of a linear equation in two variables is a",
+      "options": [
+        "circle",
+        "straight line",
+        "parabola",
+        "point"
+      ],
+      "answer": 1,
+      "explanation": "ax + by + c = 0 is a line."
+    },
+    {
+      "q": "If two lines intersect, the pair is",
+      "options": [
+        "consistent with a unique solution",
+        "inconsistent",
+        "dependent only",
+        "never solvable"
+      ],
+      "answer": 0,
+      "explanation": "One common point."
+    },
+    {
+      "q": "If two lines are parallel and distinct, the pair is",
+      "options": [
+        "consistent",
+        "inconsistent",
+        "coincident",
+        "unique"
+      ],
+      "answer": 1,
+      "explanation": "No common point."
+    },
+    {
+      "q": "x + y = 7 and x − y = 3 give y equal to",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Subtract: 2y = 4, y = 2."
+    },
+    {
+      "q": "For that pair, x equals",
+      "options": [
+        "5",
+        "2",
+        "7",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "x + 2 = 7, x = 5."
+    },
+    {
+      "q": "Substitution means",
+      "options": [
+        "expressing one variable from one equation and putting it in the other",
+        "drawing only",
+        "adding the constants only",
+        "ignoring one equation"
+      ],
+      "answer": 0,
+      "explanation": "Standard algebraic method."
+    },
+    {
+      "q": "Elimination means",
+      "options": [
+        "making coefficients of one variable equal and adding or subtracting",
+        "guessing",
+        "only graphing",
+        "dividing by zero"
+      ],
+      "answer": 0,
+      "explanation": "One variable is removed."
+    },
+    {
+      "q": "2x + 3y = 12 and 4x + 6y = 24 represent",
+      "options": [
+        "intersecting lines",
+        "coincident lines",
+        "parallel distinct lines",
+        "a parabola"
+      ],
+      "answer": 1,
+      "explanation": "The second is twice the first."
+    },
+    {
+      "q": "2x + 3y = 12 and 4x + 6y = 25 represent",
+      "options": [
+        "coincident lines",
+        "parallel distinct lines",
+        "a unique solution",
+        "the same line"
+      ],
+      "answer": 1,
+      "explanation": "Coefficients proportional but constants not."
+    },
+    {
+      "q": "A consistent pair has",
+      "options": [
+        "at least one solution",
+        "no solution",
+        "only negative solutions",
+        "no graph"
+      ],
+      "answer": 0,
+      "explanation": "Consistent means solvable."
+    },
+    {
+      "q": "The lines x = 2 and y = 3 intersect at",
+      "options": [
+        "(2, 3)",
+        "(3, 2)",
+        "(0, 0)",
+        "(2, 0)"
+      ],
+      "answer": 0,
+      "explanation": "Both equations hold there."
+    },
+    {
+      "q": "If a1/a2 = b1/b2 = c1/c2, the lines are",
+      "options": [
+        "coincident",
+        "parallel distinct",
+        "perpendicular always",
+        "circles"
+      ],
+      "answer": 0,
+      "explanation": "Same line."
+    },
+    {
+      "q": "The equation x − 2y = 0 passes through",
+      "options": [
+        "(2, 1)",
+        "(1, 2)",
+        "(0, 1)",
+        "(1, 0)"
+      ],
+      "answer": 0,
+      "explanation": "2 − 2×1 = 0."
+    },
+    {
+      "q": "Cross multiplication is a method for",
+      "options": [
+        "a pair of linear equations",
+        "only circles",
+        "only APs",
+        "only triangles"
+      ],
+      "answer": 0,
+      "explanation": "It solves the pair directly."
+    },
+    {
+      "q": "If the graphs are coincident, the number of solutions is",
+      "options": [
+        "0",
+        "1",
+        "infinitely many",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Every point on the line is a solution."
+    },
+    {
+      "q": "3x + 2y = 12 and x = 2 give y =",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "6 + 2y = 12, y = 3."
+    },
+    {
+      "q": "A pair with no solution is called",
+      "options": [
+        "inconsistent",
+        "consistent",
+        "dependent",
+        "unique"
+      ],
+      "answer": 0,
+      "explanation": "No common solution."
+    },
+    {
+      "q": "y = 2x + 1 and y = 2x + 3 are",
+      "options": [
+        "parallel",
+        "coincident",
+        "intersecting",
+        "the same line"
+      ],
+      "answer": 0,
+      "explanation": "Same slope, different intercept."
+    },
+    {
+      "q": "The solution of x = 4, y = 1 satisfies x + y =",
+      "options": [
+        "5",
+        "4",
+        "1",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "4 + 1 = 5."
+    },
+    {
+      "q": "If two equations are proportional, they have",
+      "options": [
+        "infinitely many solutions",
+        "no solution",
+        "exactly one solution",
+        "exactly two solutions"
+      ],
+      "answer": 0,
+      "explanation": "They describe the same line."
+    },
+    {
+      "q": "Graphical solution is the point",
+      "options": [
+        "where the lines meet",
+        "where a line meets the y-axis only",
+        "always (0, 0)",
+        "where x = y always"
+      ],
+      "answer": 0,
+      "explanation": "The intersection satisfies both."
+    },
+    {
+      "q": "x + y = 0 and x − y = 0 meet at",
+      "options": [
+        "(0, 0)",
+        "(1, 1)",
+        "(1, −1)",
+        "(2, 0)"
+      ],
+      "answer": 0,
+      "explanation": "Both give x = 0, y = 0."
+    },
+    {
+      "q": "For 5x − 4y + 8 = 0, a1 is",
+      "options": [
+        "5",
+        "−4",
+        "8",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Coefficient of x."
+    },
+    {
+      "q": "A unique solution means the lines",
+      "options": [
+        "intersect at one point",
+        "never meet",
+        "coincide",
+        "are the same ray"
+      ],
+      "answer": 0,
+      "explanation": "One intersection."
+    },
+    {
+      "q": "If we get 0 = 0 after elimination, the pair has",
+      "options": [
+        "infinitely many solutions",
+        "no solution",
+        "one solution",
+        "two solutions"
+      ],
+      "answer": 0,
+      "explanation": "The equations are dependent."
+    },
+    {
+      "q": "If we get 0 = 5 after elimination, the pair has",
+      "options": [
+        "no solution",
+        "infinitely many",
+        "one solution",
+        "five solutions"
+      ],
+      "answer": 0,
+      "explanation": "A contradiction means inconsistent."
+    },
+    {
+      "q": "The pair x + y = 5, x + y = 6 is",
+      "options": [
+        "inconsistent",
+        "coincident",
+        "unique",
+        "dependent"
+      ],
+      "answer": 0,
+      "explanation": "Same left side, different right side."
+    },
+    {
+      "q": "Solving 2x + y = 7 and x = 2 gives y =",
+      "options": [
+        "3",
+        "2",
+        "7",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "4 + y = 7."
+    }
+  ],
+  "test": [
+    {
+      "q": "x + y = 5 and x − y = 1 give x =",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "2x = 6."
+    },
+    {
+      "q": "For that pair y =",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "3 + y = 5."
+    },
+    {
+      "q": "Unique solution when",
+      "options": [
+        "a1/a2 ≠ b1/b2",
+        "ratios all equal",
+        "a ratios equal but c not",
+        "always"
+      ],
+      "answer": 0,
+      "explanation": "Intersecting lines."
+    },
+    {
+      "q": "No solution when",
+      "options": [
+        "a1/a2 = b1/b2 ≠ c1/c2",
+        "a1/a2 ≠ b1/b2",
+        "all ratios equal",
+        "c1 = c2"
+      ],
+      "answer": 0,
+      "explanation": "Parallel distinct."
+    },
+    {
+      "q": "Infinitely many solutions when",
+      "options": [
+        "all three ratios equal",
+        "only a ratios equal",
+        "a ratios unequal",
+        "never"
+      ],
+      "answer": 0,
+      "explanation": "Coincident lines."
+    },
+    {
+      "q": "Graph of ax + by + c = 0 is a",
+      "options": [
+        "line",
+        "circle",
+        "parabola",
+        "point"
+      ],
+      "answer": 0,
+      "explanation": "Linear."
+    },
+    {
+      "q": "Parallel distinct lines are",
+      "options": [
+        "inconsistent",
+        "coincident",
+        "unique",
+        "dependent"
+      ],
+      "answer": 0,
+      "explanation": "No intersection."
+    },
+    {
+      "q": "2x + y = 7 and x = 2 give y =",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "4 + y = 7."
+    },
+    {
+      "q": "Coincident lines have",
+      "options": [
+        "infinitely many solutions",
+        "no solution",
+        "one solution",
+        "two solutions"
+      ],
+      "answer": 0,
+      "explanation": "Same line."
+    },
+    {
+      "q": "x + y = 5 and x + y = 6 is",
+      "options": [
+        "inconsistent",
+        "unique",
+        "coincident",
+        "dependent"
+      ],
+      "answer": 0,
+      "explanation": "Contradiction."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "A pair of linear equations a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 has a unique solution when",
+          "options": [
+            "a1/a2 ≠ b1/b2",
+            "a1/a2 = b1/b2 = c1/c2",
+            "a1/a2 = b1/b2 ≠ c1/c2",
+            "a1 = b1"
+          ],
+          "answer": 0,
+          "explanation": "The lines intersect at one point."
+        },
+        {
+          "q": "The pair has infinitely many solutions when",
+          "options": [
+            "a1/a2 ≠ b1/b2",
+            "a1/a2 = b1/b2 = c1/c2",
+            "a1/a2 = b1/b2 ≠ c1/c2",
+            "c1 = c2 = 0 only"
+          ],
+          "answer": 1,
+          "explanation": "The lines coincide."
+        },
+        {
+          "q": "The pair has no solution when",
+          "options": [
+            "a1/a2 ≠ b1/b2",
+            "a1/a2 = b1/b2 = c1/c2",
+            "a1/a2 = b1/b2 ≠ c1/c2",
+            "a1 = a2"
+          ],
+          "answer": 2,
+          "explanation": "The lines are parallel and distinct."
+        },
+        {
+          "q": "The solution of x + y = 5 and x − y = 1 is",
+          "options": [
+            "x = 3, y = 2",
+            "x = 2, y = 3",
+            "x = 4, y = 1",
+            "x = 5, y = 1"
+          ],
+          "answer": 0,
+          "explanation": "Adding gives 2x = 6."
+        },
+        {
+          "q": "The graph of a linear equation in two variables is a",
+          "options": [
+            "circle",
+            "straight line",
+            "parabola",
+            "point"
+          ],
+          "answer": 1,
+          "explanation": "ax + by + c = 0 is a line."
+        },
+        {
+          "q": "If two lines intersect, the pair is",
+          "options": [
+            "consistent with a unique solution",
+            "inconsistent",
+            "dependent only",
+            "never solvable"
+          ],
+          "answer": 0,
+          "explanation": "One common point."
+        }
+      ],
+      "fill": [
+        "x + y = 5 and x − y = 1 give x = ___.",
+        "For that pair, y = ___.",
+        "Parallel distinct lines have ___ solution."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Solve x + y = 5 and x − y = 1 by elimination."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Solve 2x + y = 7 and x = 2."
+      ],
+      "application": [
+        "Two conditions on two unknowns, such as cost and quantity, form a pair of equations."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "If two lines are parallel and distinct, the pair is",
+          "options": [
+            "consistent",
+            "inconsistent",
+            "coincident",
+            "unique"
+          ],
+          "answer": 1,
+          "explanation": "No common point."
+        },
+        {
+          "q": "x + y = 7 and x − y = 3 give y equal to",
+          "options": [
+            "2",
+            "5",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "Subtract: 2y = 4, y = 2."
+        },
+        {
+          "q": "For that pair, x equals",
+          "options": [
+            "5",
+            "2",
+            "7",
+            "3"
+          ],
+          "answer": 0,
+          "explanation": "x + 2 = 7, x = 5."
+        },
+        {
+          "q": "Substitution means",
+          "options": [
+            "expressing one variable from one equation and putting it in the other",
+            "drawing only",
+            "adding the constants only",
+            "ignoring one equation"
+          ],
+          "answer": 0,
+          "explanation": "Standard algebraic method."
+        },
+        {
+          "q": "Elimination means",
+          "options": [
+            "making coefficients of one variable equal and adding or subtracting",
+            "guessing",
+            "only graphing",
+            "dividing by zero"
+          ],
+          "answer": 0,
+          "explanation": "One variable is removed."
+        },
+        {
+          "q": "2x + 3y = 12 and 4x + 6y = 24 represent",
+          "options": [
+            "intersecting lines",
+            "coincident lines",
+            "parallel distinct lines",
+            "a parabola"
+          ],
+          "answer": 1,
+          "explanation": "The second is twice the first."
+        }
+      ],
+      "fill": [
+        "x + y = 5 and x − y = 1 give x = ___.",
+        "For that pair, y = ___.",
+        "Parallel distinct lines have ___ solution."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Solve x + y = 5 and x − y = 1 by elimination."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Solve 2x + y = 7 and x = 2."
+      ],
+      "application": [
+        "Two conditions on two unknowns, such as cost and quantity, form a pair of equations."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "2x + 3y = 12 and 4x + 6y = 25 represent",
+          "options": [
+            "coincident lines",
+            "parallel distinct lines",
+            "a unique solution",
+            "the same line"
+          ],
+          "answer": 1,
+          "explanation": "Coefficients proportional but constants not."
+        },
+        {
+          "q": "A consistent pair has",
+          "options": [
+            "at least one solution",
+            "no solution",
+            "only negative solutions",
+            "no graph"
+          ],
+          "answer": 0,
+          "explanation": "Consistent means solvable."
+        },
+        {
+          "q": "The lines x = 2 and y = 3 intersect at",
+          "options": [
+            "(2, 3)",
+            "(3, 2)",
+            "(0, 0)",
+            "(2, 0)"
+          ],
+          "answer": 0,
+          "explanation": "Both equations hold there."
+        },
+        {
+          "q": "If a1/a2 = b1/b2 = c1/c2, the lines are",
+          "options": [
+            "coincident",
+            "parallel distinct",
+            "perpendicular always",
+            "circles"
+          ],
+          "answer": 0,
+          "explanation": "Same line."
+        },
+        {
+          "q": "The equation x − 2y = 0 passes through",
+          "options": [
+            "(2, 1)",
+            "(1, 2)",
+            "(0, 1)",
+            "(1, 0)"
+          ],
+          "answer": 0,
+          "explanation": "2 − 2×1 = 0."
+        },
+        {
+          "q": "Cross multiplication is a method for",
+          "options": [
+            "a pair of linear equations",
+            "only circles",
+            "only APs",
+            "only triangles"
+          ],
+          "answer": 0,
+          "explanation": "It solves the pair directly."
+        }
+      ],
+      "fill": [
+        "x + y = 5 and x − y = 1 give x = ___.",
+        "For that pair, y = ___.",
+        "Parallel distinct lines have ___ solution."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Solve x + y = 5 and x − y = 1 by elimination."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Solve 2x + y = 7 and x = 2."
+      ],
+      "application": [
+        "Two conditions on two unknowns, such as cost and quantity, form a pair of equations."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Solve x + y = 7 and x − y = 3.",
+      "Classify 2x + 3y = 12 and 4x + 6y = 24.",
+      "Solve 2x + y = 7 with x = 2."
+    ],
+    "extra": [
+      "Show that x + y = 5 and x + y = 6 has no solution."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "3",
+      "2",
+      "no"
+    ],
+    "intermediate": [
+      "3",
+      "2",
+      "no"
+    ],
+    "advanced": [
+      "3",
+      "2",
+      "no"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Draw both lines",
+      "body": "The intersection is the graphical solution."
+    },
+    {
+      "title": "Compare ratios",
+      "body": "The ratios tell whether there is one solution, many, or none."
+    },
+    {
+      "title": "Eliminate a variable",
+      "body": "Make coefficients match, then add or subtract."
+    }
+  ],
+  "revision_points": [
+    "Unequal coefficient ratios give one solution.",
+    "All three ratios equal give infinitely many solutions.",
+    "Equal a and b ratios with a different c ratio give no solution."
+  ],
+  "summary": [
+    "A pair may have one solution, many solutions, or none.",
+    "Graphs and algebra should agree."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Pair[Pair of lines] --> Unique[Intersect]\n  Pair --> Same[Coincide]\n  Pair --> Par[Parallel]\n  Unique --> One[One solution]\n  Same --> Many[Infinitely many]\n  Par --> None[No solution]",
+  "exam_points": [
+    "Unequal coefficient ratios give one solution.",
+    "All three ratios equal give infinitely many solutions.",
+    "Equal a and b ratios with a different c ratio give no solution."
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "id": "C10-MATH-CH02",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Polynomials",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 2,
+  "objectives": [
+    "Identify degrees of polynomials.",
+    "Find zeroes from a graph or by factorising.",
+    "Relate zeroes and coefficients.",
+    "Build a quadratic from the sum and product of zeroes."
+  ],
+  "prerequisites": [
+    "Algebraic identities.",
+    "Plotting points."
+  ],
+  "definitions": [
+    {
+      "term": "Zero of a polynomial",
+      "meaning": "A value of x for which the polynomial equals 0."
+    },
+    {
+      "term": "Degree",
+      "meaning": "The highest power of the variable."
+    }
+  ],
+  "applications": [
+    "A quadratic model can describe a parabolic path.",
+    "Zeroes mark where a quantity becomes zero."
+  ],
+  "activity": {
+    "title": "Graph and zeroes",
+    "steps": [
+      "Open the polynomial grapher.",
+      "Set a quadratic.",
+      "Read the x-intercepts and compare with factorisation."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What is the sum of zeroes of x² − 5x + 6?",
+      "a": "5"
+    }
+  ],
+  "learn_html": "<p>A polynomial in one variable has terms with whole-number powers of \\(x\\). The highest power is the degree. A zero of \\(p(x)\\) is a number \\(a\\) such that \\(p(a)=0\\). On the graph, zeroes are the x-intercepts.</p>\n<div class='formula'>\\[\\alpha+\\beta=-\\frac{b}{a},\\qquad \\alpha\\beta=\\frac{c}{a}\\]</div>\n<p>For \\(ax^{2}+bx+c\\), these relations connect the zeroes and the coefficients. A quadratic with sum of zeroes \\(S\\) and product \\(P\\) is \\(k(x^{2}-Sx+P)\\), with \\(k\\ne 0\\).</p>\n<div class='formula'>\\[k(x^{2}-Sx+P)\\]</div>\n<p>Use the polynomial grapher to move the coefficients and watch the zeroes move.</p>",
+  "formulas": [
+    {
+      "name": "Sum of zeroes",
+      "expr": "α + β = −b/a",
+      "latex": "\\alpha+\\beta=-\\frac{b}{a}"
+    },
+    {
+      "name": "Product of zeroes",
+      "expr": "αβ = c/a",
+      "latex": "\\alpha\\beta=\\frac{c}{a}"
+    },
+    {
+      "name": "From sum and product",
+      "expr": "k(x² − Sx + P)",
+      "latex": "k(x^{2}-Sx+P)"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "P-SE-1",
+      "q": "Find the zeroes of x² − 5x + 6 and verify the sum and product.",
+      "steps": [
+        "x² − 5x + 6 = (x − 2)(x − 3).",
+        "Zeroes are 2 and 3.",
+        "Sum = 5 = −b/a.",
+        "Product = 6 = c/a."
+      ],
+      "aligned": [
+        "x^{2}-5x+6=(x-2)(x-3)",
+        "\\alpha+\\beta=5=-\\frac{b}{a}",
+        "\\alpha\\beta=6=\\frac{c}{a}"
+      ],
+      "answer": "2 and 3",
+      "check": {
+        "type": "quad_zeros",
+        "a": 1,
+        "b": -5,
+        "c": 6,
+        "sum": 5,
+        "product": 6
+      }
+    },
+    {
+      "id": "P-SE-2",
+      "q": "Find a quadratic polynomial whose zeroes have sum 4 and product 1.",
+      "steps": [
+        "A quadratic is k[x² − Sx + P].",
+        "Take k = 1.",
+        "The polynomial is x² − 4x + 1."
+      ],
+      "aligned": [
+        "x^{2} - Sx + P",
+        "x^{2} - 4x + 1"
+      ],
+      "answer": "x² − 4x + 1",
+      "check": {
+        "type": "quad_zeros",
+        "a": 1,
+        "b": -4,
+        "c": 1,
+        "sum": 4,
+        "product": 1
+      }
+    },
+    {
+      "id": "P-SE-3",
+      "q": "Find the zero of p(x) = 2x + 4.",
+      "steps": [
+        "Set 2x + 4 = 0.",
+        "2x = −4.",
+        "x = −2."
+      ],
+      "aligned": [
+        "2x+4=0",
+        "x=-2"
+      ],
+      "answer": "−2",
+      "check": {
+        "type": "linear_zero",
+        "a": 2,
+        "b": 4,
+        "zero": -2
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "P1",
+      "type": "quad_zeros",
+      "a": 1,
+      "b": -3,
+      "c": 2,
+      "sum": 3,
+      "product": 2
+    },
+    {
+      "id": "P2",
+      "type": "linear_zero",
+      "a": 3,
+      "b": -9,
+      "zero": 3
+    }
+  ],
+  "mcq": [
+    {
+      "q": "A polynomial of degree 2 is called",
+      "options": [
+        "linear",
+        "quadratic",
+        "cubic",
+        "constant"
+      ],
+      "answer": 1,
+      "explanation": "Degree 2 means quadratic."
+    },
+    {
+      "q": "The zeroes of x² − 5x + 6 are",
+      "options": [
+        "2 and 3",
+        "1 and 6",
+        "−2 and −3",
+        "5 and 6"
+      ],
+      "answer": 0,
+      "explanation": "(x−2)(x−3) = 0."
+    },
+    {
+      "q": "For ax² + bx + c, the sum of zeroes is",
+      "options": [
+        "b/a",
+        "−b/a",
+        "c/a",
+        "−c/a"
+      ],
+      "answer": 1,
+      "explanation": "α + β = −b/a."
+    },
+    {
+      "q": "For ax² + bx + c, the product of zeroes is",
+      "options": [
+        "b/a",
+        "−b/a",
+        "c/a",
+        "a/c"
+      ],
+      "answer": 2,
+      "explanation": "αβ = c/a."
+    },
+    {
+      "q": "A quadratic polynomial with sum of zeroes 5 and product 6 is",
+      "options": [
+        "x² − 5x + 6",
+        "x² + 5x + 6",
+        "x² − 6x + 5",
+        "x² + 6x + 5"
+      ],
+      "answer": 0,
+      "explanation": "x² − Sx + P."
+    },
+    {
+      "q": "The graph of a linear polynomial is a",
+      "options": [
+        "circle",
+        "straight line",
+        "parabola",
+        "point"
+      ],
+      "answer": 1,
+      "explanation": "y = ax + b is a line."
+    },
+    {
+      "q": "The graph of a quadratic polynomial is a",
+      "options": [
+        "line",
+        "parabola",
+        "circle",
+        "hyperbola only"
+      ],
+      "answer": 1,
+      "explanation": "y = ax² + bx + c is a parabola."
+    },
+    {
+      "q": "A quadratic polynomial can have at most",
+      "options": [
+        "1 zero",
+        "2 zeroes",
+        "3 zeroes",
+        "no limit"
+      ],
+      "answer": 1,
+      "explanation": "Degree 2."
+    },
+    {
+      "q": "If one zero of x² − 6x + k is 2, then k is",
+      "options": [
+        "4",
+        "8",
+        "6",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "2² − 12 + k = 0 so k = 8."
+    },
+    {
+      "q": "The zero of 2x + 4 is",
+      "options": [
+        "2",
+        "−2",
+        "4",
+        "−4"
+      ],
+      "answer": 1,
+      "explanation": "2x + 4 = 0 gives x = −2."
+    },
+    {
+      "q": "If α and β are zeroes of x² − 3x + 2, then α + β is",
+      "options": [
+        "3",
+        "−3",
+        "2",
+        "−2"
+      ],
+      "answer": 0,
+      "explanation": "Sum = −b/a = 3."
+    },
+    {
+      "q": "The product of zeroes of x² − 3x + 2 is",
+      "options": [
+        "3",
+        "2",
+        "−2",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "Product = c/a = 2."
+    },
+    {
+      "q": "A cubic polynomial has degree",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "Cubic means degree 3."
+    },
+    {
+      "q": "The number of zeroes equals the number of",
+      "options": [
+        "terms always",
+        "x-intercepts of the graph",
+        "coefficients",
+        "constants"
+      ],
+      "answer": 1,
+      "explanation": "A zero is where the graph meets the x-axis."
+    },
+    {
+      "q": "x² + 1 has",
+      "options": [
+        "two real zeroes",
+        "one real zero",
+        "no real zeroes",
+        "three real zeroes"
+      ],
+      "answer": 2,
+      "explanation": "x² + 1 = 0 has no real solution."
+    },
+    {
+      "q": "If sum of zeroes is 4 and product is 1, a quadratic is",
+      "options": [
+        "x² − 4x + 1",
+        "x² + 4x + 1",
+        "x² − x + 4",
+        "x² + x − 4"
+      ],
+      "answer": 0,
+      "explanation": "x² − Sx + P."
+    },
+    {
+      "q": "For 2x² − 8x + 6, sum of zeroes is",
+      "options": [
+        "4",
+        "−4",
+        "3",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "−b/a = 8/2 = 4."
+    },
+    {
+      "q": "For 2x² − 8x + 6, product of zeroes is",
+      "options": [
+        "3",
+        "6",
+        "−3",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "c/a = 6/2 = 3."
+    },
+    {
+      "q": "The degree of 7 is",
+      "options": [
+        "0",
+        "1",
+        "7",
+        "undefined"
+      ],
+      "answer": 0,
+      "explanation": "A non-zero constant has degree 0."
+    },
+    {
+      "q": "If the graph touches the x-axis at one point and turns back, the quadratic has",
+      "options": [
+        "two equal zeroes",
+        "no zero",
+        "three zeroes",
+        "one linear factor only with no zero"
+      ],
+      "answer": 0,
+      "explanation": "A repeated root."
+    },
+    {
+      "q": "(x − 1)(x + 2) = 0 has zeroes",
+      "options": [
+        "1 and −2",
+        "−1 and 2",
+        "1 and 2",
+        "−1 and −2"
+      ],
+      "answer": 0,
+      "explanation": "Each factor zero."
+    },
+    {
+      "q": "A polynomial p(x) has a zero at x = a if",
+      "options": [
+        "p(a) = 0",
+        "p(a) = 1",
+        "p(0) = a",
+        "p(a) = a"
+      ],
+      "answer": 0,
+      "explanation": "Definition of a zero."
+    },
+    {
+      "q": "The constant term of x² − 5x + 6 is",
+      "options": [
+        "6",
+        "−5",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "The term without x."
+    },
+    {
+      "q": "Dividing a polynomial by a linear factor uses",
+      "options": [
+        "the division algorithm",
+        "only a graph",
+        " Pythagoras",
+        "an AP"
+      ],
+      "answer": 0,
+      "explanation": "p(x) = g(x)q(x) + r(x)."
+    },
+    {
+      "q": "If both zeroes of a quadratic are positive, their product is",
+      "options": [
+        "positive",
+        "negative",
+        "zero always",
+        "imaginary"
+      ],
+      "answer": 0,
+      "explanation": "Positive times positive."
+    },
+    {
+      "q": "x² − 4 = 0 has zeroes",
+      "options": [
+        "2 and −2",
+        "4 and −4",
+        "2 only",
+        "0 and 4"
+      ],
+      "answer": 0,
+      "explanation": "x = ±2."
+    },
+    {
+      "q": "The coefficient of x in x² − 5x + 6 is",
+      "options": [
+        "−5",
+        "5",
+        "6",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "The linear coefficient."
+    },
+    {
+      "q": "A linear polynomial has",
+      "options": [
+        "exactly one zero",
+        "two zeroes",
+        "no zero",
+        "three zeroes"
+      ],
+      "answer": 0,
+      "explanation": "ax + b = 0 has one solution if a ≠ 0."
+    },
+    {
+      "q": "If α + β = 5 and αβ = 6, the zeroes are",
+      "options": [
+        "2 and 3",
+        "1 and 5",
+        "−2 and −3",
+        "6 and 5"
+      ],
+      "answer": 0,
+      "explanation": "The numbers with that sum and product."
+    },
+    {
+      "q": "The graph of y = x² − 4 crosses the x-axis at",
+      "options": [
+        "x = 2 and x = −2",
+        "x = 4 only",
+        "x = 0 only",
+        "nowhere"
+      ],
+      "answer": 0,
+      "explanation": "y = 0 when x = ±2."
+    },
+    {
+      "q": "For a cubic, α + β + γ equals",
+      "options": [
+        "−b/a",
+        "b/a",
+        "c/a",
+        "d/a"
+      ],
+      "answer": 0,
+      "explanation": "Sum of zeroes is −b/a."
+    },
+    {
+      "q": "k(x² − 5x + 6) represents",
+      "options": [
+        "a family of quadratics with the same zeroes",
+        "only one polynomial",
+        "a linear polynomial",
+        "a constant"
+      ],
+      "answer": 0,
+      "explanation": "Multiplying by k ≠ 0 does not change the zeroes."
+    }
+  ],
+  "test": [
+    {
+      "q": "Zeroes of x² − 5x + 6 are",
+      "options": [
+        "2 and 3",
+        "−2 and −3",
+        "1 and 6",
+        "5 and 6"
+      ],
+      "answer": 0,
+      "explanation": "Factors (x−2)(x−3)."
+    },
+    {
+      "q": "Sum of zeroes of x² − 5x + 6 is",
+      "options": [
+        "5",
+        "−5",
+        "6",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "−b/a = 5."
+    },
+    {
+      "q": "Product of zeroes of x² − 5x + 6 is",
+      "options": [
+        "6",
+        "5",
+        "−6",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "c/a = 6."
+    },
+    {
+      "q": "Zero of 2x + 4 is",
+      "options": [
+        "−2",
+        "2",
+        "4",
+        "−4"
+      ],
+      "answer": 0,
+      "explanation": "x = −2."
+    },
+    {
+      "q": "A quadratic can have at most",
+      "options": [
+        "2 zeroes",
+        "1 zero",
+        "3 zeroes",
+        "0 zeroes"
+      ],
+      "answer": 0,
+      "explanation": "Degree 2."
+    },
+    {
+      "q": "x² + 1 has how many real zeroes?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "No real root."
+    },
+    {
+      "q": "Quadratic with sum 5 and product 6 is",
+      "options": [
+        "x² − 5x + 6",
+        "x² + 5x + 6",
+        "x² − 6x + 5",
+        "x² − 5x − 6"
+      ],
+      "answer": 0,
+      "explanation": "x² − Sx + P."
+    },
+    {
+      "q": "Graph of a quadratic is a",
+      "options": [
+        "parabola",
+        "line",
+        "circle",
+        "point"
+      ],
+      "answer": 0,
+      "explanation": "Standard graph."
+    },
+    {
+      "q": "If one zero of x² − 6x + k is 2, k is",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "4 − 12 + k = 0."
+    },
+    {
+      "q": "p(a) = 0 means a is",
+      "options": [
+        "a zero of p",
+        "the degree",
+        "the leading coefficient",
+        "never a root"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "A polynomial of degree 2 is called",
+          "options": [
+            "linear",
+            "quadratic",
+            "cubic",
+            "constant"
+          ],
+          "answer": 1,
+          "explanation": "Degree 2 means quadratic."
+        },
+        {
+          "q": "The zeroes of x² − 5x + 6 are",
+          "options": [
+            "2 and 3",
+            "1 and 6",
+            "−2 and −3",
+            "5 and 6"
+          ],
+          "answer": 0,
+          "explanation": "(x−2)(x−3) = 0."
+        },
+        {
+          "q": "For ax² + bx + c, the sum of zeroes is",
+          "options": [
+            "b/a",
+            "−b/a",
+            "c/a",
+            "−c/a"
+          ],
+          "answer": 1,
+          "explanation": "α + β = −b/a."
+        },
+        {
+          "q": "For ax² + bx + c, the product of zeroes is",
+          "options": [
+            "b/a",
+            "−b/a",
+            "c/a",
+            "a/c"
+          ],
+          "answer": 2,
+          "explanation": "αβ = c/a."
+        },
+        {
+          "q": "A quadratic polynomial with sum of zeroes 5 and product 6 is",
+          "options": [
+            "x² − 5x + 6",
+            "x² + 5x + 6",
+            "x² − 6x + 5",
+            "x² + 6x + 5"
+          ],
+          "answer": 0,
+          "explanation": "x² − Sx + P."
+        },
+        {
+          "q": "The graph of a linear polynomial is a",
+          "options": [
+            "circle",
+            "straight line",
+            "parabola",
+            "point"
+          ],
+          "answer": 1,
+          "explanation": "y = ax + b is a line."
+        }
+      ],
+      "fill": [
+        "The sum of zeroes of x² − 5x + 6 is ___.",
+        "The product of those zeroes is ___.",
+        "The zero of 2x + 4 is ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the zeroes of x² − 5x + 6 and verify the sum and product."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find a quadratic polynomial whose zeroes have sum 4 and product 1."
+      ],
+      "application": [
+        "A quadratic model can describe a parabolic path."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "The graph of a quadratic polynomial is a",
+          "options": [
+            "line",
+            "parabola",
+            "circle",
+            "hyperbola only"
+          ],
+          "answer": 1,
+          "explanation": "y = ax² + bx + c is a parabola."
+        },
+        {
+          "q": "A quadratic polynomial can have at most",
+          "options": [
+            "1 zero",
+            "2 zeroes",
+            "3 zeroes",
+            "no limit"
+          ],
+          "answer": 1,
+          "explanation": "Degree 2."
+        },
+        {
+          "q": "If one zero of x² − 6x + k is 2, then k is",
+          "options": [
+            "4",
+            "8",
+            "6",
+            "2"
+          ],
+          "answer": 1,
+          "explanation": "2² − 12 + k = 0 so k = 8."
+        },
+        {
+          "q": "The zero of 2x + 4 is",
+          "options": [
+            "2",
+            "−2",
+            "4",
+            "−4"
+          ],
+          "answer": 1,
+          "explanation": "2x + 4 = 0 gives x = −2."
+        },
+        {
+          "q": "If α and β are zeroes of x² − 3x + 2, then α + β is",
+          "options": [
+            "3",
+            "−3",
+            "2",
+            "−2"
+          ],
+          "answer": 0,
+          "explanation": "Sum = −b/a = 3."
+        },
+        {
+          "q": "The product of zeroes of x² − 3x + 2 is",
+          "options": [
+            "3",
+            "2",
+            "−2",
+            "1"
+          ],
+          "answer": 1,
+          "explanation": "Product = c/a = 2."
+        }
+      ],
+      "fill": [
+        "The sum of zeroes of x² − 5x + 6 is ___.",
+        "The product of those zeroes is ___.",
+        "The zero of 2x + 4 is ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the zeroes of x² − 5x + 6 and verify the sum and product."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find a quadratic polynomial whose zeroes have sum 4 and product 1."
+      ],
+      "application": [
+        "A quadratic model can describe a parabolic path."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "A cubic polynomial has degree",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "Cubic means degree 3."
+        },
+        {
+          "q": "The number of zeroes equals the number of",
+          "options": [
+            "terms always",
+            "x-intercepts of the graph",
+            "coefficients",
+            "constants"
+          ],
+          "answer": 1,
+          "explanation": "A zero is where the graph meets the x-axis."
+        },
+        {
+          "q": "x² + 1 has",
+          "options": [
+            "two real zeroes",
+            "one real zero",
+            "no real zeroes",
+            "three real zeroes"
+          ],
+          "answer": 2,
+          "explanation": "x² + 1 = 0 has no real solution."
+        },
+        {
+          "q": "If sum of zeroes is 4 and product is 1, a quadratic is",
+          "options": [
+            "x² − 4x + 1",
+            "x² + 4x + 1",
+            "x² − x + 4",
+            "x² + x − 4"
+          ],
+          "answer": 0,
+          "explanation": "x² − Sx + P."
+        },
+        {
+          "q": "For 2x² − 8x + 6, sum of zeroes is",
+          "options": [
+            "4",
+            "−4",
+            "3",
+            "8"
+          ],
+          "answer": 0,
+          "explanation": "−b/a = 8/2 = 4."
+        },
+        {
+          "q": "For 2x² − 8x + 6, product of zeroes is",
+          "options": [
+            "3",
+            "6",
+            "−3",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "c/a = 6/2 = 3."
+        }
+      ],
+      "fill": [
+        "The sum of zeroes of x² − 5x + 6 is ___.",
+        "The product of those zeroes is ___.",
+        "The zero of 2x + 4 is ___."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the zeroes of x² − 5x + 6 and verify the sum and product."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find a quadratic polynomial whose zeroes have sum 4 and product 1."
+      ],
+      "application": [
+        "A quadratic model can describe a parabolic path."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Find the zeroes of x² − 3x + 2.",
+      "Find a quadratic with sum of zeroes 4 and product 1.",
+      "Find the zero of 3x − 9."
+    ],
+    "extra": [
+      "For 2x² − 8x + 6, find the sum and product of zeroes."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "5",
+      "6",
+      "−2"
+    ],
+    "intermediate": [
+      "5",
+      "6",
+      "−2"
+    ],
+    "advanced": [
+      "5",
+      "6",
+      "−2"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Read the degree",
+      "body": "The degree tells the maximum number of zeroes."
+    },
+    {
+      "title": "Find zeroes",
+      "body": "Factorise, or read the x-intercepts on the graph."
+    },
+    {
+      "title": "Use sum and product",
+      "body": "Sum is −b/a and product is c/a."
+    }
+  ],
+  "revision_points": [
+    "The sum of the zeroes of a quadratic is minus b over a.",
+    "The product of the zeroes is c over a.",
+    "A quadratic with known sum and product of zeroes can be written from those two numbers."
+  ],
+  "summary": [
+    "Zeroes are x-intercepts.",
+    "Coefficients determine the sum and product of zeroes."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Poly[Polynomial] --> Zero[Zeroes]\n  Zero --> Graph[x-intercepts]\n  Zero --> Rel[Sum and product]\n  Rel --> Build[Build quadratic]",
+  "exam_points": [
+    "The sum of the zeroes of a quadratic is minus b over a.",
+    "The product of the zeroes is c over a.",
+    "A quadratic with known sum and product of zeroes can be written from those two numbers."
+  ]
+}

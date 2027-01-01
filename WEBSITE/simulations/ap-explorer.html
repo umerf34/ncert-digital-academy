@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP explorer</title>
+<style>body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px}input{width:5rem} .card{background:#fff;border:1px solid #d9d0c1;border-radius:12px;padding:12px;margin-top:12px;max-width:720px}</style></head>
+<body>
+<h1>Arithmetic progression explorer</h1>
+<label>a <input id="a" type="number" value="3"></label>
+<label>d <input id="d" type="number" value="4"></label>
+<label>n <input id="n" type="number" value="10" min="1" max="30"></label>
+<div class="card" id="out"></div>
+<script>
+function run(){
+  const a=Number(aEl.value), d=Number(dEl.value), n=Number(nEl.value);
+  if(!Number.isInteger(n)||n<1){out.textContent="n must be a positive integer."; return;}
+  const terms=[]; for(let i=1;i<=n;i++) terms.push(a+(i-1)*d);
+  const term=a+(n-1)*d, sum=n/2*(2*a+(n-1)*d);
+  out.innerHTML=`<p>Terms: ${terms.join(", ")}</p><p>a<sub>${n}</sub> = ${term}</p><p>S<sub>${n}</sub> = ${sum}</p><p>Formulae: aₙ = a + (n − 1)d and Sₙ = n/2 [2a + (n − 1)d].</p>`;
+}
+const aEl=document.getElementById("a"), dEl=document.getElementById("d"), nEl=document.getElementById("n"), out=document.getElementById("out");
+[aEl,dEl,nEl].forEach(el=>el.oninput=run); run();
+</script></body></html>

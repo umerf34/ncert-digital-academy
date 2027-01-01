@@ -1,0 +1,1082 @@
+{
+  "id": "C10-MATH-CH07",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Coordinate Geometry",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 7,
+  "objectives": [
+    "Find the distance between two points.",
+    "Find a section point and a midpoint.",
+    "Use coordinates to test simple figures."
+  ],
+  "prerequisites": [
+    "Plotting points.",
+    "Pythagoras theorem.",
+    "Square roots."
+  ],
+  "definitions": [
+    {
+      "term": "Distance formula",
+      "meaning": "The formula for the distance between two points in the plane."
+    },
+    {
+      "term": "Section formula",
+      "meaning": "The formula for a point that divides a segment in a given ratio."
+    }
+  ],
+  "applications": [
+    "Coordinates locate a point on a map.",
+    "The midpoint finds the centre of a straight path between two places."
+  ],
+  "activity": {
+    "title": "Drag two points",
+    "steps": [
+      "Open the coordinate plotter.",
+      "Drag the points.",
+      "Read distance, midpoint and the 1 : 2 section point."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "Distance from (0, 0) to (3, 4)?",
+      "a": "5"
+    }
+  ],
+  "learn_html": "<p>The distance between \\((x_1,y_1)\\) and \\((x_2,y_2)\\) is</p>\n<div class='formula'>\\[d=\\sqrt{(x_2-x_1)^{2}+(y_2-y_1)^{2}}\\]</div>\n<p>The point dividing the join of these points internally in the ratio \\(m:n\\) is</p>\n<div class='formula'>\\[\\left(\\frac{m x_2+n x_1}{m+n},\\frac{m y_2+n y_1}{m+n}\\right)\\]</div>\n<p>The midpoint is the case \\(m=n\\). The coordinate plotter lets you drag two points and read the distance, midpoint and section point.</p>",
+  "formulas": [
+    {
+      "name": "Distance",
+      "expr": "d = √[(x2−x1)²+(y2−y1)²]",
+      "latex": "d=\\sqrt{(x_2-x_1)^{2}+(y_2-y_1)^{2}}"
+    },
+    {
+      "name": "Section formula",
+      "expr": "((m x2+n x1)/(m+n), (m y2+n y1)/(m+n))",
+      "latex": "\\left(\\frac{mx_2+nx_1}{m+n},\\frac{my_2+ny_1}{m+n}\\right)"
+    },
+    {
+      "name": "Midpoint",
+      "expr": "((x1+x2)/2, (y1+y2)/2)",
+      "latex": "\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "C-SE-1",
+      "q": "Find the distance between (0, 0) and (3, 4).",
+      "steps": [
+        "d = √[(3 − 0)² + (4 − 0)²].",
+        "d = √(9 + 16) = √25 = 5."
+      ],
+      "aligned": [
+        "d=\\sqrt{(3-0)^{2}+(4-0)^{2}}",
+        "d=\\sqrt{25}=5"
+      ],
+      "answer": "5",
+      "check": {
+        "type": "distance",
+        "p": [
+          0,
+          0
+        ],
+        "q": [
+          3,
+          4
+        ],
+        "d": 5
+      }
+    },
+    {
+      "id": "C-SE-2",
+      "q": "Find the midpoint of (0, 0) and (4, 6).",
+      "steps": [
+        "x = (0 + 4)/2 = 2.",
+        "y = (0 + 6)/2 = 3."
+      ],
+      "aligned": [
+        "\\left(\\frac{0+4}{2},\\frac{0+6}{2}\\right)=(2,3)"
+      ],
+      "answer": "(2, 3)",
+      "check": {
+        "type": "midpoint",
+        "p": [
+          0,
+          0
+        ],
+        "q": [
+          4,
+          6
+        ],
+        "m": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "C-SE-3",
+      "q": "Find the point that divides the join of (1, 2) and (4, 8) in the ratio 1 : 2.",
+      "steps": [
+        "x = (1×4 + 2×1)/(1+2) = 6/3 = 2.",
+        "y = (1×8 + 2×2)/(1+2) = 12/3 = 4."
+      ],
+      "aligned": [
+        "x=\\frac{1\\cdot 4+2\\cdot 1}{3}=2",
+        "y=\\frac{1\\cdot 8+2\\cdot 2}{3}=4"
+      ],
+      "answer": "(2, 4)",
+      "check": {
+        "type": "section",
+        "p": [
+          1,
+          2
+        ],
+        "q": [
+          4,
+          8
+        ],
+        "m": 1,
+        "n": 2,
+        "r": [
+          2,
+          4
+        ]
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "C1",
+      "type": "distance",
+      "p": [
+        1,
+        2
+      ],
+      "q": [
+        4,
+        6
+      ],
+      "d": 5
+    },
+    {
+      "id": "C2",
+      "type": "distance",
+      "p": [
+        0,
+        0
+      ],
+      "q": [
+        5,
+        12
+      ],
+      "d": 13
+    },
+    {
+      "id": "C3",
+      "type": "midpoint",
+      "p": [
+        2,
+        5
+      ],
+      "q": [
+        6,
+        9
+      ],
+      "m": [
+        4,
+        7
+      ]
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Distance between (x1, y1) and (x2, y2) is",
+      "options": [
+        "√[(x2−x1)² + (y2−y1)²]",
+        "(x2−x1)+(y2−y1)",
+        "x1+y1",
+        "x2 y2"
+      ],
+      "answer": 0,
+      "explanation": "Distance formula."
+    },
+    {
+      "q": "Distance between (0, 0) and (3, 4) is",
+      "options": [
+        "5",
+        "7",
+        "12",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "√(9+16) = 5."
+    },
+    {
+      "q": "Midpoint of (0, 0) and (4, 6) is",
+      "options": [
+        "(2, 3)",
+        "(4, 6)",
+        "(0, 0)",
+        "(3, 2)"
+      ],
+      "answer": 0,
+      "explanation": "Average of coordinates."
+    },
+    {
+      "q": "Section formula for internal division m : n is",
+      "options": [
+        "((m x2 + n x1)/(m+n), (m y2 + n y1)/(m+n))",
+        "midpoint only",
+        "distance formula",
+        "slope only"
+      ],
+      "answer": 0,
+      "explanation": "Weighted average."
+    },
+    {
+      "q": "The midpoint divides a segment in the ratio",
+      "options": [
+        "1 : 1",
+        "2 : 1",
+        "1 : 2",
+        "0 : 1"
+      ],
+      "answer": 0,
+      "explanation": "Equal parts."
+    },
+    {
+      "q": "Distance of (0, 5) from the origin is",
+      "options": [
+        "5",
+        "0",
+        "25",
+        "√5"
+      ],
+      "answer": 0,
+      "explanation": "On the y-axis."
+    },
+    {
+      "q": "Points (1, 2), (2, 4), (3, 6) are",
+      "options": [
+        "collinear",
+        "vertices of a right triangle only",
+        "the origin",
+        "not in a plane"
+      ],
+      "answer": 0,
+      "explanation": "They lie on y = 2x."
+    },
+    {
+      "q": "If three points are collinear, the area of the triangle they form is",
+      "options": [
+        "0",
+        "1",
+        "positive always",
+        "undefined"
+      ],
+      "answer": 0,
+      "explanation": "No triangle."
+    },
+    {
+      "q": "Distance is never",
+      "options": [
+        "negative",
+        "zero",
+        "positive",
+        "a length"
+      ],
+      "answer": 0,
+      "explanation": "Length is non-negative; distance between distinct points is positive."
+    },
+    {
+      "q": "The x-coordinate of the midpoint of (2, 5) and (6, 9) is",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "(2+6)/2 = 4."
+    },
+    {
+      "q": "The y-coordinate of that midpoint is",
+      "options": [
+        "7",
+        "5",
+        "9",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "(5+9)/2 = 7."
+    },
+    {
+      "q": "Point dividing (1, 2) and (4, 8) in 1 : 2 is",
+      "options": [
+        "(2, 4)",
+        "(4, 8)",
+        "(1, 2)",
+        "(3, 6)"
+      ],
+      "answer": 0,
+      "explanation": "((1×4+2×1)/3, (1×8+2×2)/3) = (2, 4)."
+    },
+    {
+      "q": "Quadrilateral with equal diagonals that bisect each other at right angles is a",
+      "options": [
+        "square, if sides are equal too; check fully",
+        "always a circle",
+        "always a line",
+        "never a square"
+      ],
+      "answer": 0,
+      "explanation": "Coordinate tests use distance and midpoint."
+    },
+    {
+      "q": "(0, 0), (4, 0), (4, 3) form a triangle with sides",
+      "options": [
+        "4, 3, 5",
+        "4, 4, 4",
+        "3, 3, 3",
+        "1, 1, 1"
+      ],
+      "answer": 0,
+      "explanation": "Right triangle."
+    },
+    {
+      "q": "Distance between (1, 1) and (1, 1) is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "√2"
+      ],
+      "answer": 0,
+      "explanation": "Same point."
+    },
+    {
+      "q": "The origin is",
+      "options": [
+        "(0, 0)",
+        "(1, 1)",
+        "(0, 1)",
+        "(1, 0)"
+      ],
+      "answer": 0,
+      "explanation": "Intersection of the axes."
+    },
+    {
+      "q": "Abscissa means",
+      "options": [
+        "x-coordinate",
+        "y-coordinate",
+        "distance",
+        "midpoint"
+      ],
+      "answer": 0,
+      "explanation": "x-coordinate."
+    },
+    {
+      "q": "Ordinate means",
+      "options": [
+        "y-coordinate",
+        "x-coordinate",
+        "origin",
+        "slope"
+      ],
+      "answer": 0,
+      "explanation": "y-coordinate."
+    },
+    {
+      "q": "If P divides AB in k : 1, the section formula uses m = k and n =",
+      "options": [
+        "1",
+        "0",
+        "k",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Ratio k : 1."
+    },
+    {
+      "q": "Distance formula comes from",
+      "options": [
+        "Pythagoras theorem",
+        "BPT only",
+        "an AP",
+        "a quadratic discriminant"
+      ],
+      "answer": 0,
+      "explanation": "Horizontal and vertical changes form a right triangle."
+    },
+    {
+      "q": "Points (0, 0), (2, 0), (0, 2) form",
+      "options": [
+        "a right isosceles triangle",
+        "a straight line",
+        "a circle",
+        "a single point"
+      ],
+      "answer": 0,
+      "explanation": "Two equal perpendicular sides."
+    },
+    {
+      "q": "Midpoint of (−2, 4) and (2, −4) is",
+      "options": [
+        "(0, 0)",
+        "(2, 4)",
+        "(−2, −4)",
+        "(4, 0)"
+      ],
+      "answer": 0,
+      "explanation": "Averages are 0 and 0."
+    },
+    {
+      "q": "Distance between (1, 2) and (4, 6) is",
+      "options": [
+        "5",
+        "7",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "√(9+16) = 5."
+    },
+    {
+      "q": "If the midpoint is (2, 3) and one end is (0, 0), the other end is",
+      "options": [
+        "(4, 6)",
+        "(2, 3)",
+        "(1, 1)",
+        "(0, 0)"
+      ],
+      "answer": 0,
+      "explanation": "Double the midpoint."
+    },
+    {
+      "q": "Collinear points lie on",
+      "options": [
+        "one straight line",
+        "a circle only",
+        "two parallel lines",
+        "no line"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "The ratio in which (2, 4) divides (1, 2) and (4, 8) is",
+      "options": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 1",
+        "3 : 1"
+      ],
+      "answer": 0,
+      "explanation": "Checked by the section formula."
+    },
+    {
+      "q": "A point on the x-axis has",
+      "options": [
+        "y = 0",
+        "x = 0",
+        "x = y",
+        "x = 1"
+      ],
+      "answer": 0,
+      "explanation": "Ordinate zero."
+    },
+    {
+      "q": "A point on the y-axis has",
+      "options": [
+        "x = 0",
+        "y = 0",
+        "x = y",
+        "y = 1"
+      ],
+      "answer": 0,
+      "explanation": "Abscissa zero."
+    },
+    {
+      "q": "Distance from (0, 0) to (5, 12) is",
+      "options": [
+        "13",
+        "17",
+        "7",
+        "60"
+      ],
+      "answer": 0,
+      "explanation": "√(25+144) = 13."
+    },
+    {
+      "q": "Section formula needs the ratio",
+      "options": [
+        "m : n",
+        "only m",
+        "only the distance",
+        "the area"
+      ],
+      "answer": 0,
+      "explanation": "Internal division."
+    },
+    {
+      "q": "If distances AB = BC = CA, the triangle is",
+      "options": [
+        "equilateral",
+        "right angled only",
+        "collinear",
+        "a point"
+      ],
+      "answer": 0,
+      "explanation": "Three equal sides."
+    },
+    {
+      "q": "The coordinate plotter shows",
+      "options": [
+        "distance, midpoint and section point",
+        "only a circle",
+        "only an AP",
+        "only a prism"
+      ],
+      "answer": 0,
+      "explanation": "Chapter tools."
+    }
+  ],
+  "test": [
+    {
+      "q": "Distance from (0, 0) to (3, 4) is",
+      "options": [
+        "5",
+        "7",
+        "12",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "3-4-5."
+    },
+    {
+      "q": "Midpoint of (0, 0) and (4, 6) is",
+      "options": [
+        "(2, 3)",
+        "(4, 6)",
+        "(1, 1)",
+        "(0, 0)"
+      ],
+      "answer": 0,
+      "explanation": "Averages."
+    },
+    {
+      "q": "Distance from (0, 0) to (5, 12) is",
+      "options": [
+        "13",
+        "17",
+        "7",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "5-12-13."
+    },
+    {
+      "q": "Midpoint divides a segment in",
+      "options": [
+        "1 : 1",
+        "2 : 1",
+        "1 : 3",
+        "0 : 1"
+      ],
+      "answer": 0,
+      "explanation": "Equal ratio."
+    },
+    {
+      "q": "Distance between a point and itself is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "undefined"
+      ],
+      "answer": 0,
+      "explanation": "Same point."
+    },
+    {
+      "q": "A point on the x-axis has",
+      "options": [
+        "y = 0",
+        "x = 0",
+        "x = y",
+        "x = 1"
+      ],
+      "answer": 0,
+      "explanation": "Ordinate zero."
+    },
+    {
+      "q": "Distance (1, 2) to (4, 6) is",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "3-4-5."
+    },
+    {
+      "q": "Section point of (1, 2) and (4, 8) in 1 : 2 is",
+      "options": [
+        "(2, 4)",
+        "(4, 8)",
+        "(1, 2)",
+        "(0, 0)"
+      ],
+      "answer": 0,
+      "explanation": "Formula."
+    },
+    {
+      "q": "Collinear points have triangle area",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "No area."
+    },
+    {
+      "q": "Origin is",
+      "options": [
+        "(0, 0)",
+        "(1, 0)",
+        "(0, 1)",
+        "(1, 1)"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "Distance between (x1, y1) and (x2, y2) is",
+          "options": [
+            "√[(x2−x1)² + (y2−y1)²]",
+            "(x2−x1)+(y2−y1)",
+            "x1+y1",
+            "x2 y2"
+          ],
+          "answer": 0,
+          "explanation": "Distance formula."
+        },
+        {
+          "q": "Distance between (0, 0) and (3, 4) is",
+          "options": [
+            "5",
+            "7",
+            "12",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "√(9+16) = 5."
+        },
+        {
+          "q": "Midpoint of (0, 0) and (4, 6) is",
+          "options": [
+            "(2, 3)",
+            "(4, 6)",
+            "(0, 0)",
+            "(3, 2)"
+          ],
+          "answer": 0,
+          "explanation": "Average of coordinates."
+        },
+        {
+          "q": "Section formula for internal division m : n is",
+          "options": [
+            "((m x2 + n x1)/(m+n), (m y2 + n y1)/(m+n))",
+            "midpoint only",
+            "distance formula",
+            "slope only"
+          ],
+          "answer": 0,
+          "explanation": "Weighted average."
+        },
+        {
+          "q": "The midpoint divides a segment in the ratio",
+          "options": [
+            "1 : 1",
+            "2 : 1",
+            "1 : 2",
+            "0 : 1"
+          ],
+          "answer": 0,
+          "explanation": "Equal parts."
+        },
+        {
+          "q": "Distance of (0, 5) from the origin is",
+          "options": [
+            "5",
+            "0",
+            "25",
+            "√5"
+          ],
+          "answer": 0,
+          "explanation": "On the y-axis."
+        }
+      ],
+      "fill": [
+        "The distance from (0, 0) to (3, 4) is ___.",
+        "The midpoint of (0, 0) and (4, 6) is (___ , 3).",
+        "The origin is (___ , 0)."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the distance between (0, 0) and (3, 4)."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the midpoint of (0, 0) and (4, 6)."
+      ],
+      "application": [
+        "Coordinates locate a point on a map."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "Points (1, 2), (2, 4), (3, 6) are",
+          "options": [
+            "collinear",
+            "vertices of a right triangle only",
+            "the origin",
+            "not in a plane"
+          ],
+          "answer": 0,
+          "explanation": "They lie on y = 2x."
+        },
+        {
+          "q": "If three points are collinear, the area of the triangle they form is",
+          "options": [
+            "0",
+            "1",
+            "positive always",
+            "undefined"
+          ],
+          "answer": 0,
+          "explanation": "No triangle."
+        },
+        {
+          "q": "Distance is never",
+          "options": [
+            "negative",
+            "zero",
+            "positive",
+            "a length"
+          ],
+          "answer": 0,
+          "explanation": "Length is non-negative; distance between distinct points is positive."
+        },
+        {
+          "q": "The x-coordinate of the midpoint of (2, 5) and (6, 9) is",
+          "options": [
+            "4",
+            "2",
+            "6",
+            "8"
+          ],
+          "answer": 0,
+          "explanation": "(2+6)/2 = 4."
+        },
+        {
+          "q": "The y-coordinate of that midpoint is",
+          "options": [
+            "7",
+            "5",
+            "9",
+            "14"
+          ],
+          "answer": 0,
+          "explanation": "(5+9)/2 = 7."
+        },
+        {
+          "q": "Point dividing (1, 2) and (4, 8) in 1 : 2 is",
+          "options": [
+            "(2, 4)",
+            "(4, 8)",
+            "(1, 2)",
+            "(3, 6)"
+          ],
+          "answer": 0,
+          "explanation": "((1×4+2×1)/3, (1×8+2×2)/3) = (2, 4)."
+        }
+      ],
+      "fill": [
+        "The distance from (0, 0) to (3, 4) is ___.",
+        "The midpoint of (0, 0) and (4, 6) is (___ , 3).",
+        "The origin is (___ , 0)."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the distance between (0, 0) and (3, 4)."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the midpoint of (0, 0) and (4, 6)."
+      ],
+      "application": [
+        "Coordinates locate a point on a map."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "Quadrilateral with equal diagonals that bisect each other at right angles is a",
+          "options": [
+            "square, if sides are equal too; check fully",
+            "always a circle",
+            "always a line",
+            "never a square"
+          ],
+          "answer": 0,
+          "explanation": "Coordinate tests use distance and midpoint."
+        },
+        {
+          "q": "(0, 0), (4, 0), (4, 3) form a triangle with sides",
+          "options": [
+            "4, 3, 5",
+            "4, 4, 4",
+            "3, 3, 3",
+            "1, 1, 1"
+          ],
+          "answer": 0,
+          "explanation": "Right triangle."
+        },
+        {
+          "q": "Distance between (1, 1) and (1, 1) is",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "√2"
+          ],
+          "answer": 0,
+          "explanation": "Same point."
+        },
+        {
+          "q": "The origin is",
+          "options": [
+            "(0, 0)",
+            "(1, 1)",
+            "(0, 1)",
+            "(1, 0)"
+          ],
+          "answer": 0,
+          "explanation": "Intersection of the axes."
+        },
+        {
+          "q": "Abscissa means",
+          "options": [
+            "x-coordinate",
+            "y-coordinate",
+            "distance",
+            "midpoint"
+          ],
+          "answer": 0,
+          "explanation": "x-coordinate."
+        },
+        {
+          "q": "Ordinate means",
+          "options": [
+            "y-coordinate",
+            "x-coordinate",
+            "origin",
+            "slope"
+          ],
+          "answer": 0,
+          "explanation": "y-coordinate."
+        }
+      ],
+      "fill": [
+        "The distance from (0, 0) to (3, 4) is ___.",
+        "The midpoint of (0, 0) and (4, 6) is (___ , 3).",
+        "The origin is (___ , 0)."
+      ],
+      "tf": [
+        "The formula in this chapter can be applied without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An answer without checking can still be accepted in this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the distance between (0, 0) and (3, 4)."
+      ],
+      "long": [
+        "Write a multi-step solution and check the answer."
+      ],
+      "numerical": [
+        "Find the midpoint of (0, 0) and (4, 6)."
+      ],
+      "application": [
+        "Coordinates locate a point on a map."
+      ],
+      "hots": [
+        "Explain why a wrong formula would give an impossible answer."
+      ],
+      "case": [
+        "Read a short situation, choose the correct formula, solve, and check."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Find the distance between (1, 2) and (4, 6).",
+      "Find the midpoint of (2, 5) and (6, 9).",
+      "Find the point dividing (1, 2) and (4, 8) in 1 : 2."
+    ],
+    "extra": [
+      "Show that (0, 0), (3, 4) and the origin distance is 5.",
+      "Find the distance from (0, 0) to (5, 12)."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "5",
+      "2",
+      "0"
+    ],
+    "intermediate": [
+      "5",
+      "2",
+      "0"
+    ],
+    "advanced": [
+      "5",
+      "2",
+      "0"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Plot the points",
+      "body": "Read the coordinates carefully, including signs."
+    },
+    {
+      "title": "Use the distance formula",
+      "body": "Square the changes, add, then take the square root."
+    },
+    {
+      "title": "Use the section formula",
+      "body": "The midpoint is the special case 1 : 1."
+    }
+  ],
+  "revision_points": [
+    "Distance comes from the horizontal and vertical changes.",
+    "The section formula divides a segment in a given ratio.",
+    "The midpoint is the section point for the ratio 1 to 1."
+  ],
+  "summary": [
+    "Coordinates give distance, midpoint and section point.",
+    "These formulae test shapes and collinearity."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Points[Two points] --> Dist[Distance]\n  Points --> Mid[Midpoint]\n  Points --> Sec[Section formula]\n  Dist --> Shape[Classify a figure]",
+  "exam_points": [
+    "Distance comes from the horizontal and vertical changes.",
+    "The section formula divides a segment in a given ratio.",
+    "The midpoint is the section point for the ratio 1 to 1."
+  ]
+}

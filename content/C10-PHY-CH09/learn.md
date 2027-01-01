@@ -18,7 +18,7 @@ A spherical mirror is a polished part of a sphere. If the reflecting surface is 
 - **Radius of curvature (R)**: distance PC.
 - **Principal axis**: the line through P and C.
 - **Principal focus (F)**: for a concave mirror, rays parallel to the principal axis meet at F after reflection. For a convex mirror they appear to come from F.
-- **Focal length (f)**: distance PF. For small apertures, R = 2f.
+- **Focal length (f)**: distance PF. For small apertures, \(R = 2f\).
 - **Aperture**: diameter of the reflecting surface.
 
 $$

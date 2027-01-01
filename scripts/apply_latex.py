@@ -140,14 +140,31 @@ def main():
             if part.startswith("<div class='formula'>"):
                 rebuilt.append(part)
                 continue
-            for src, dst in inline:
-                part = part.replace(src, dst)
-            rebuilt.append(part)
+            chunks = re.split(r"(\\\(.*?\\\))", part)
+            fixed = []
+            for chunk in chunks:
+                if chunk.startswith("\\("):
+                    fixed.append(chunk)
+                    continue
+                for src, dst in inline:
+                    chunk = chunk.replace(src, dst)
+                fixed.append(chunk)
+            rebuilt.append("".join(fixed))
         data["learn_html"] = "".join(rebuilt)
         path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
         md = html_to_markdown(html)
         (ROOT / "content" / cid / "learn.md").write_text(md, encoding="utf-8")
         print("LaTeX + Markdown written for", cid)
+    # Chapters that already store LaTeX still get a Markdown export.
+    for path in sorted((ROOT / "content").glob("*/chapter.json")):
+        cid = path.parent.name
+        if cid in LATEX:
+            continue
+        data = json.loads(path.read_text())
+        if not data.get("formulas") or not data["formulas"][0].get("latex"):
+            continue
+        (path.parent / "learn.md").write_text(html_to_markdown(data["learn_html"]), encoding="utf-8")
+        print("Markdown written for", cid)
 
 
 if __name__ == "__main__":
