@@ -8,6 +8,8 @@ Batch 2 (Class 10 Physics remaining chapters): C10-PHY-CH10, C10-PHY-CH11 and C1
 
 Batch 3 (Class 10 Mathematics chapters 1–7): C10-MATH-CH01 through C10-MATH-CH07 are marked approved after numerical, MCQ-key and link QA.
 
+Batch 4 (Class 10 Mathematics chapters 8–14): C10-MATH-CH08 through C10-MATH-CH14 are marked approved after numerical, MCQ-key and link QA.
+
 Pages deploy retriggered: 2027-01-01 09:52 UTC, after Settings > Pages > Source was set to GitHub Actions.
 
 # Chapter Checklist — 2026-27
@@ -115,13 +117,13 @@ Physics includes core and interdisciplinary chapters. Interdisciplinary chapters
 | C10-MATH-CH05 | Mathematics | 5 | Arithmetic Progressions | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | C10-MATH-CH06 | Mathematics | 6 | Triangles | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | C10-MATH-CH07 | Mathematics | 7 | Coordinate Geometry | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| C10-MATH-CH08 | Mathematics | 8 | Introduction to Trigonometry | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH09 | Mathematics | 9 | Some Applications of Trigonometry | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH10 | Mathematics | 10 | Circles | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH11 | Mathematics | 11 | Areas Related to Circles | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH12 | Mathematics | 12 | Surface Areas and Volumes | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH13 | Mathematics | 13 | Statistics | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-MATH-CH14 | Mathematics | 14 | Probability | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| C10-MATH-CH08 | Mathematics | 8 | Introduction to Trigonometry | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH09 | Mathematics | 9 | Some Applications of Trigonometry | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH10 | Mathematics | 10 | Circles | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH11 | Mathematics | 11 | Areas Related to Circles | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH12 | Mathematics | 12 | Surface Areas and Volumes | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH13 | Mathematics | 13 | Statistics | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-MATH-CH14 | Mathematics | 14 | Probability | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ## Complete Science chapter lists
 

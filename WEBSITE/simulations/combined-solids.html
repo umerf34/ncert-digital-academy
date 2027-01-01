@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combined solids</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}
+label{display:flex;gap:8px;align-items:center;margin:6px 0;font-weight:600}
+input[type=range]{width:min(240px,60vw)}
+svg{width:100%;max-width:420px;background:#fff;border:1px solid #d9d0c1;border-radius:12px}
+</style></head>
+<body>
+<h1>Cylinder with a hemisphere on top</h1>
+<p>This is one allowed combination: a right circular cylinder and a hemisphere of the same radius. Move the sliders.</p>
+<label>Radius r <input id="r" type="range" min="2" max="10" step="0.5" value="7"><output id="rv">7 cm</output></label>
+<label>Cylinder height h <input id="h" type="range" min="4" max="20" step="1" value="10"><output id="hv">10 cm</output></label>
+<svg id="fig" viewBox="0 0 320 360" aria-label="Cylinder with hemisphere"></svg>
+<p id="out"></p>
+<script>
+function draw(){
+  const r=Number(document.getElementById("r").value);
+  const h=Number(document.getElementById("h").value);
+  document.getElementById("rv").value=r+" cm";
+  document.getElementById("hv").value=h+" cm";
+  const pi=22/7;
+  const vol=pi*r*r*h + (2/3)*pi*r*r*r;
+  const surface=2*pi*r*h + 2*pi*r*r + pi*r*r;
+  const sx=12, cx=160, base=320, top=base-h*sx, rad=r*sx;
+  document.getElementById("fig").innerHTML=`
+    <ellipse cx="${cx}" cy="${base}" rx="${rad}" ry="${rad*0.28}" fill="#d7eef1" stroke="#0f4c5c"/>
+    <rect x="${cx-rad}" y="${top}" width="${2*rad}" height="${base-top}" fill="#e7f3f5" stroke="#0f4c5c"/>
+    <ellipse cx="${cx}" cy="${top}" rx="${rad}" ry="${rad*0.28}" fill="#f4d7c8" stroke="#c45c26"/>
+    <path d="M ${cx-rad} ${top} A ${rad} ${rad} 0 0 1 ${cx+rad} ${top}" fill="#f8e6dc" stroke="#c45c26"/>
+    <text x="16" y="24" fill="#1c2430">hemisphere on cylinder</text>`;
+  document.getElementById("out").textContent=`Volume = ${vol.toFixed(2)} cm³. Exposed surface = CSA of cylinder + curved surface of hemisphere + base = ${surface.toFixed(2)} cm². The joined circle is not counted.`;
+}
+document.getElementById("r").oninput=draw;
+document.getElementById("h").oninput=draw;
+draw();
+</script></body></html>

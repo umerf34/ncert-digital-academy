@@ -1,0 +1,1048 @@
+{
+  "id": "C10-MATH-CH08",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Introduction to Trigonometry",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 8,
+  "objectives": [
+    "Define the six trigonometric ratios.",
+    "Use standard-angle values.",
+    "Use the basic identities."
+  ],
+  "prerequisites": [
+    "Right triangles.",
+    "Pythagoras theorem.",
+    "Similar triangles."
+  ],
+  "definitions": [
+    {
+      "term": "Sine",
+      "meaning": "Opposite side divided by hypotenuse."
+    },
+    {
+      "term": "Cosine",
+      "meaning": "Adjacent side divided by hypotenuse."
+    },
+    {
+      "term": "Tangent",
+      "meaning": "Opposite side divided by adjacent side."
+    },
+    {
+      "term": "Trigonometric identity",
+      "meaning": "An equation in trigonometric ratios that holds wherever both sides are defined."
+    }
+  ],
+  "applications": [
+    "A surveyor uses a measured angle and one side to find another side of a right triangle."
+  ],
+  "activity": {
+    "title": "Change the angle",
+    "steps": [
+      "Open the trigonometry explorer.",
+      "Set the angle to 30°.",
+      "Check that sin²θ + cos²θ equals 1."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What is sin 30°?",
+      "a": "1/2"
+    },
+    {
+      "q": "What is sin²θ + cos²θ?",
+      "a": "1"
+    }
+  ],
+  "learn_html": "<p>In a right triangle, the trigonometric ratios of an acute angle \\(\\theta\\) are</p>\n<div class='formula'>\\[\\sin\\theta=\\frac{\\text{opposite}}{\\text{hypotenuse}}\\]</div>\n<div class='formula'>\\[\\cos\\theta=\\frac{\\text{adjacent}}{\\text{hypotenuse}}\\]</div>\n<div class='formula'>\\[\\tan\\theta=\\frac{\\text{opposite}}{\\text{adjacent}}\\]</div>\n<p>The reciprocal ratios are cosec, sec and cot. The ratios depend only on the angle, because triangles with the same acute angle are similar.</p>\n<div class='formula'>\\[\\sin^{2}\\theta+\\cos^{2}\\theta=1\\]</div>\n<div class='formula'>\\[1+\\tan^{2}\\theta=\\sec^{2}\\theta\\]</div>\n<div class='formula'>\\[1+\\cot^{2}\\theta=\\mathrm{cosec}^{2}\\theta\\]</div>\n<p>Standard values are needed for \\(0^{\\circ}\\), \\(30^{\\circ}\\), \\(45^{\\circ}\\), \\(60^{\\circ}\\) and \\(90^{\\circ}\\). The explorer shows the same angle on a right triangle and on the unit circle.</p>",
+  "formulas": [
+    {
+      "name": "Sine, cosine, tangent",
+      "expr": "sin = opp/hyp",
+      "latex": "\\sin\\theta=\\frac{\\mathrm{opposite}}{\\mathrm{hypotenuse}}"
+    },
+    {
+      "name": "Identity",
+      "expr": "sin²θ + cos²θ = 1",
+      "latex": "\\sin^{2}\\theta+\\cos^{2}\\theta=1"
+    },
+    {
+      "name": "Tangent identity",
+      "expr": "1 + tan²θ = sec²θ",
+      "latex": "1+\\tan^{2}\\theta=\\sec^{2}\\theta"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "TR-SE-1",
+      "q": "In a right triangle the side opposite θ is 3 cm and the hypotenuse is 5 cm. Find sin θ, cos θ and tan θ.",
+      "steps": [
+        "Adjacent side = √(5² − 3²) = 4 cm.",
+        "sin θ = 3/5.",
+        "cos θ = 4/5.",
+        "tan θ = 3/4."
+      ],
+      "aligned": [
+        "\\sin\\theta=\\frac{3}{5}",
+        "\\cos\\theta=\\frac{4}{5}",
+        "\\tan\\theta=\\frac{3}{4}"
+      ],
+      "answer": "sin θ = 3/5, cos θ = 4/5, tan θ = 3/4",
+      "check": {
+        "type": "trig_sides",
+        "opp": 3,
+        "adj": 4,
+        "hyp": 5,
+        "sin": 0.6,
+        "cos": 0.8,
+        "tan": 0.75
+      }
+    },
+    {
+      "id": "TR-SE-2",
+      "q": "Evaluate sin 30° + cos 60°.",
+      "steps": [
+        "sin 30° = 1/2.",
+        "cos 60° = 1/2.",
+        "Sum = 1."
+      ],
+      "aligned": [
+        "\\sin 30^{\\circ}=\\frac{1}{2}",
+        "\\cos 60^{\\circ}=\\frac{1}{2}",
+        "\\frac{1}{2}+\\frac{1}{2}=1"
+      ],
+      "answer": "1",
+      "check": {
+        "type": "trig_value",
+        "expr": "sin30+cos60",
+        "value": 1
+      }
+    },
+    {
+      "id": "TR-SE-3",
+      "q": "If sin θ = 3/5 and θ is acute, find cos θ.",
+      "steps": [
+        "cos²θ = 1 − sin²θ = 1 − 9/25 = 16/25.",
+        "θ is acute, so cos θ is positive.",
+        "cos θ = 4/5."
+      ],
+      "aligned": [
+        "\\cos^{2}\\theta=1-\\sin^{2}\\theta=\\frac{16}{25}",
+        "\\cos\\theta=\\frac{4}{5}"
+      ],
+      "answer": "4/5",
+      "check": {
+        "type": "trig_from_sin",
+        "sin": 0.6,
+        "cos": 0.8
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "TR1",
+      "type": "trig_sides",
+      "opp": 5,
+      "adj": 12,
+      "hyp": 13,
+      "sin": 0.38461538461538464,
+      "cos": 0.9230769230769231,
+      "tan": 0.4166666666666667
+    },
+    {
+      "id": "TR2",
+      "type": "trig_value",
+      "expr": "tan45",
+      "value": 1
+    }
+  ],
+  "mcq": [
+    {
+      "q": "sin θ equals",
+      "options": [
+        "opposite/hypotenuse",
+        "adjacent/hypotenuse",
+        "opposite/adjacent",
+        "hypotenuse/opposite"
+      ],
+      "answer": 0,
+      "explanation": "Sine is opposite over hypotenuse."
+    },
+    {
+      "q": "cos θ equals",
+      "options": [
+        "adjacent/hypotenuse",
+        "opposite/hypotenuse",
+        "opposite/adjacent",
+        "adjacent/opposite"
+      ],
+      "answer": 0,
+      "explanation": "Cosine is adjacent over hypotenuse."
+    },
+    {
+      "q": "tan θ equals",
+      "options": [
+        "opposite/adjacent",
+        "adjacent/opposite",
+        "opposite/hypotenuse",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Tangent is opposite over adjacent."
+    },
+    {
+      "q": "cosec θ is the reciprocal of",
+      "options": [
+        "sin θ",
+        "cos θ",
+        "tan θ",
+        "sec θ"
+      ],
+      "answer": 0,
+      "explanation": "cosec θ = 1/sin θ."
+    },
+    {
+      "q": "sec θ is the reciprocal of",
+      "options": [
+        "cos θ",
+        "sin θ",
+        "tan θ",
+        "cot θ"
+      ],
+      "answer": 0,
+      "explanation": "sec θ = 1/cos θ."
+    },
+    {
+      "q": "cot θ is the reciprocal of",
+      "options": [
+        "tan θ",
+        "sin θ",
+        "cos θ",
+        "sec θ"
+      ],
+      "answer": 0,
+      "explanation": "cot θ = 1/tan θ."
+    },
+    {
+      "q": "sin²θ + cos²θ equals",
+      "options": [
+        "1",
+        "0",
+        "tan θ",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Fundamental identity."
+    },
+    {
+      "q": "1 + tan²θ equals",
+      "options": [
+        "sec²θ",
+        "cosec²θ",
+        "cot²θ",
+        "sin²θ"
+      ],
+      "answer": 0,
+      "explanation": "Second identity."
+    },
+    {
+      "q": "1 + cot²θ equals",
+      "options": [
+        "cosec²θ",
+        "sec²θ",
+        "tan²θ",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Third identity."
+    },
+    {
+      "q": "tan θ equals",
+      "options": [
+        "sin θ / cos θ",
+        "cos θ / sin θ",
+        "sin θ × cos θ",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "sin 30° equals",
+      "options": [
+        "1/2",
+        "√3/2",
+        "1/√2",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "cos 60° equals",
+      "options": [
+        "1/2",
+        "√3/2",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "tan 45° equals",
+      "options": [
+        "1",
+        "0",
+        "√3",
+        "1/√3"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "sin 90° equals",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "cos 0° equals",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "undefined"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "tan 0° equals",
+      "options": [
+        "0",
+        "1",
+        "undefined",
+        "√3"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "sin 0° equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "cos 90° equals",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "undefined as a ratio of sides in the same way"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "In a 3-4-5 triangle, if the side opposite θ is 3, sin θ is",
+      "options": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "5/3"
+      ],
+      "answer": 0,
+      "explanation": "Opposite 3, hypotenuse 5."
+    },
+    {
+      "q": "In that triangle, cos θ is",
+      "options": [
+        "4/5",
+        "3/5",
+        "3/4",
+        "5/4"
+      ],
+      "answer": 0,
+      "explanation": "Adjacent 4, hypotenuse 5."
+    },
+    {
+      "q": "In that triangle, tan θ is",
+      "options": [
+        "3/4",
+        "4/3",
+        "3/5",
+        "4/5"
+      ],
+      "answer": 0,
+      "explanation": "Opposite over adjacent."
+    },
+    {
+      "q": "If sin θ = 3/5 and θ is acute, cos θ is",
+      "options": [
+        "4/5",
+        "3/5",
+        "5/3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "cos θ = √(1 − sin²θ) = 4/5."
+    },
+    {
+      "q": "The trigonometric ratios of an acute angle depend on",
+      "options": [
+        "the angle only",
+        "the size of the triangle only",
+        "the units only",
+        "the colour of the diagram"
+      ],
+      "answer": 0,
+      "explanation": "Similar triangles give the same ratios."
+    },
+    {
+      "q": "sec 60° equals",
+      "options": [
+        "2",
+        "1",
+        "√2",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "1/cos 60° = 2."
+    },
+    {
+      "q": "cosec 30° equals",
+      "options": [
+        "2",
+        "1",
+        "1/2",
+        "√3"
+      ],
+      "answer": 0,
+      "explanation": "1/sin 30° = 2."
+    },
+    {
+      "q": "cot 45° equals",
+      "options": [
+        "1",
+        "0",
+        "√3",
+        "undefined"
+      ],
+      "answer": 0,
+      "explanation": "1/tan 45° = 1."
+    },
+    {
+      "q": "sin 45° equals",
+      "options": [
+        "1/√2",
+        "1/2",
+        "√3/2",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "cos 45° equals",
+      "options": [
+        "1/√2",
+        "1",
+        "0",
+        "√3/2"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "tan 30° equals",
+      "options": [
+        "1/√3",
+        "√3",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "tan 60° equals",
+      "options": [
+        "√3",
+        "1/√3",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Standard value."
+    },
+    {
+      "q": "If tan θ = 1 and θ is acute, θ is",
+      "options": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "answer": 0,
+      "explanation": "tan 45° = 1."
+    },
+    {
+      "q": "An identity is true",
+      "options": [
+        "for every angle where both sides are defined",
+        "for only one angle",
+        "never",
+        "only for 90°"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    }
+  ],
+  "test": [
+    {
+      "q": "sin θ is",
+      "options": [
+        "opposite/hypotenuse",
+        "adjacent/hypotenuse",
+        "opposite/adjacent",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "sin²θ + cos²θ =",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "tan θ"
+      ],
+      "answer": 0,
+      "explanation": "Identity."
+    },
+    {
+      "q": "sin 30° =",
+      "options": [
+        "1/2",
+        "1",
+        "0",
+        "√3/2"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "tan 45° =",
+      "options": [
+        "1",
+        "0",
+        "√3",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "cos 60° =",
+      "options": [
+        "1/2",
+        "√3/2",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "In a 3-4-5 triangle with opposite side 3, sin θ =",
+      "options": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "5/3"
+      ],
+      "answer": 0,
+      "explanation": "3/5."
+    },
+    {
+      "q": "1 + tan²θ =",
+      "options": [
+        "sec²θ",
+        "cosec²θ",
+        "1",
+        "cot²θ"
+      ],
+      "answer": 0,
+      "explanation": "Identity."
+    },
+    {
+      "q": "tan θ =",
+      "options": [
+        "sin θ/cos θ",
+        "cos θ/sin θ",
+        "sin θ",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Quotient."
+    },
+    {
+      "q": "cosec 30° =",
+      "options": [
+        "2",
+        "1/2",
+        "1",
+        "√3"
+      ],
+      "answer": 0,
+      "explanation": "Reciprocal of 1/2."
+    },
+    {
+      "q": "Ratios of an acute angle depend on",
+      "options": [
+        "the angle only",
+        "triangle size only",
+        "units",
+        "colour"
+      ],
+      "answer": 0,
+      "explanation": "Similarity."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "sin θ equals",
+          "options": [
+            "opposite/hypotenuse",
+            "adjacent/hypotenuse",
+            "opposite/adjacent",
+            "hypotenuse/opposite"
+          ],
+          "answer": 0,
+          "explanation": "Sine is opposite over hypotenuse."
+        },
+        {
+          "q": "cos θ equals",
+          "options": [
+            "adjacent/hypotenuse",
+            "opposite/hypotenuse",
+            "opposite/adjacent",
+            "adjacent/opposite"
+          ],
+          "answer": 0,
+          "explanation": "Cosine is adjacent over hypotenuse."
+        },
+        {
+          "q": "tan θ equals",
+          "options": [
+            "opposite/adjacent",
+            "adjacent/opposite",
+            "opposite/hypotenuse",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "Tangent is opposite over adjacent."
+        },
+        {
+          "q": "cosec θ is the reciprocal of",
+          "options": [
+            "sin θ",
+            "cos θ",
+            "tan θ",
+            "sec θ"
+          ],
+          "answer": 0,
+          "explanation": "cosec θ = 1/sin θ."
+        },
+        {
+          "q": "sec θ is the reciprocal of",
+          "options": [
+            "cos θ",
+            "sin θ",
+            "tan θ",
+            "cot θ"
+          ],
+          "answer": 0,
+          "explanation": "sec θ = 1/cos θ."
+        },
+        {
+          "q": "cot θ is the reciprocal of",
+          "options": [
+            "tan θ",
+            "sin θ",
+            "cos θ",
+            "sec θ"
+          ],
+          "answer": 0,
+          "explanation": "cot θ = 1/tan θ."
+        }
+      ],
+      "fill": [
+        "sin θ = opposite / ___.",
+        "sin 30° = ___.",
+        "sin²θ + cos²θ = ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "In a right triangle the side opposite θ is 3 cm and the hypotenuse is 5 cm. Find sin θ, cos θ and tan θ."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Evaluate sin 30° + cos 60°."
+      ],
+      "application": [
+        "A surveyor uses a measured angle and one side to find another side of a right triangle."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "sin²θ + cos²θ equals",
+          "options": [
+            "1",
+            "0",
+            "tan θ",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "Fundamental identity."
+        },
+        {
+          "q": "1 + tan²θ equals",
+          "options": [
+            "sec²θ",
+            "cosec²θ",
+            "cot²θ",
+            "sin²θ"
+          ],
+          "answer": 0,
+          "explanation": "Second identity."
+        },
+        {
+          "q": "1 + cot²θ equals",
+          "options": [
+            "cosec²θ",
+            "sec²θ",
+            "tan²θ",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "Third identity."
+        },
+        {
+          "q": "tan θ equals",
+          "options": [
+            "sin θ / cos θ",
+            "cos θ / sin θ",
+            "sin θ × cos θ",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "sin 30° equals",
+          "options": [
+            "1/2",
+            "√3/2",
+            "1/√2",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "Standard value."
+        },
+        {
+          "q": "cos 60° equals",
+          "options": [
+            "1/2",
+            "√3/2",
+            "0",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "Standard value."
+        }
+      ],
+      "fill": [
+        "sin θ = opposite / ___.",
+        "sin 30° = ___.",
+        "sin²θ + cos²θ = ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "In a right triangle the side opposite θ is 3 cm and the hypotenuse is 5 cm. Find sin θ, cos θ and tan θ."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Evaluate sin 30° + cos 60°."
+      ],
+      "application": [
+        "A surveyor uses a measured angle and one side to find another side of a right triangle."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "tan 45° equals",
+          "options": [
+            "1",
+            "0",
+            "√3",
+            "1/√3"
+          ],
+          "answer": 0,
+          "explanation": "Standard value."
+        },
+        {
+          "q": "sin 90° equals",
+          "options": [
+            "1",
+            "0",
+            "1/2",
+            "√3/2"
+          ],
+          "answer": 0,
+          "explanation": "Standard value."
+        },
+        {
+          "q": "cos 0° equals",
+          "options": [
+            "1",
+            "0",
+            "1/2",
+            "undefined"
+          ],
+          "answer": 0,
+          "explanation": "Standard value."
+        },
+        {
+          "q": "tan 0° equals",
+          "options": [
+            "0",
+            "1",
+            "undefined",
+            "√3"
+          ],
+          "answer": 0,
+          "explanation": "Standard value."
+        },
+        {
+          "q": "sin 0° equals",
+          "options": [
+            "0",
+            "1",
+            "1/2",
+            "√3/2"
+          ],
+          "answer": 0,
+          "explanation": "Standard value."
+        },
+        {
+          "q": "cos 90° equals",
+          "options": [
+            "0",
+            "1",
+            "1/2",
+            "undefined as a ratio of sides in the same way"
+          ],
+          "answer": 0,
+          "explanation": "Standard value."
+        }
+      ],
+      "fill": [
+        "sin θ = opposite / ___.",
+        "sin 30° = ___.",
+        "sin²θ + cos²θ = ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "In a right triangle the side opposite θ is 3 cm and the hypotenuse is 5 cm. Find sin θ, cos θ and tan θ."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Evaluate sin 30° + cos 60°."
+      ],
+      "application": [
+        "A surveyor uses a measured angle and one side to find another side of a right triangle."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "In a 5-12-13 triangle, find sin θ if the opposite side is 5.",
+      "Evaluate tan 45°.",
+      "If sin θ = 3/5 and θ is acute, find cos θ."
+    ],
+    "extra": [
+      "Show that 1 + tan² 45° = sec² 45°."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "hypotenuse",
+      "1/2",
+      "1"
+    ],
+    "intermediate": [
+      "hypotenuse",
+      "1/2",
+      "1"
+    ],
+    "advanced": [
+      "hypotenuse",
+      "1/2",
+      "1"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Name the sides",
+      "body": "Opposite and adjacent are named from the angle, not from the page."
+    },
+    {
+      "title": "Use a standard value",
+      "body": "Memorise the ratios for 0°, 30°, 45°, 60° and 90°."
+    },
+    {
+      "title": "Use an identity",
+      "body": "If one ratio is known, an identity can give another."
+    }
+  ],
+  "revision_points": [
+    "Sine, cosine and tangent compare sides of a right triangle.",
+    "The three squared identities connect the ratios.",
+    "Standard angles have fixed values."
+  ],
+  "summary": [
+    "Ratios depend only on the angle.",
+    "Identities are used to rewrite expressions."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Angle[Acute angle] --> Ratios[Six ratios]\n  Ratios --> Standard[Standard values]\n  Ratios --> Identities[Identities]",
+  "exam_points": [
+    "Sine, cosine and tangent compare sides of a right triangle.",
+    "The three squared identities connect the ratios.",
+    "Standard angles have fixed values."
+  ]
+}

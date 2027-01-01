@@ -1,0 +1,1098 @@
+{
+  "id": "C10-MATH-CH13",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Statistics",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 13,
+  "objectives": [
+    "Find the mean of grouped data.",
+    "Find median and mode.",
+    "Read a cumulative frequency graph."
+  ],
+  "prerequisites": [
+    "Mean of ungrouped data.",
+    "Class intervals."
+  ],
+  "definitions": [
+    {
+      "term": "Class mark",
+      "meaning": "The midpoint of a class interval."
+    },
+    {
+      "term": "Modal class",
+      "meaning": "The class with the highest frequency."
+    },
+    {
+      "term": "Median class",
+      "meaning": "The class in which the cumulative frequency first reaches n/2."
+    },
+    {
+      "term": "Cumulative frequency",
+      "meaning": "The running total of frequencies."
+    }
+  ],
+  "applications": [
+    "Grouped marks or heights can be summarised by mean, median and mode."
+  ],
+  "activity": {
+    "title": "Change a frequency",
+    "steps": [
+      "Open the statistics lab.",
+      "Keep the default frequencies.",
+      "Check that the mean is 27 and the median is 28."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What is the mean of the worked table?",
+      "a": "27"
+    }
+  ],
+  "learn_html": "<p>Grouped data are summarised by class marks and frequencies. The mean can be found by the direct method, the assumed-mean method or the step-deviation method.</p>\n<div class='formula'>\\[\\bar{x}=\\frac{\\sum f_i x_i}{\\sum f_i}\\]</div>\n<div class='formula'>\\[\\text{median}=l+\\left(\\frac{\\frac{n}{2}-cf}{f}\\right)h\\]</div>\n<div class='formula'>\\[\\text{mode}=l+\\left(\\frac{f_1-f_0}{2f_1-f_0-f_2}\\right)h\\]</div>\n<p>The empirical relation is \\(3\\,\\text{median} \\approx \\text{mode} + 2\\,\\text{mean}\\). A histogram shows frequencies. An ogive shows cumulative frequency. The statistics lab links the table to both graphs.</p>",
+  "formulas": [
+    {
+      "name": "Mean",
+      "expr": "Σfx/Σf",
+      "latex": "\\bar{x}=\\frac{\\sum f_i x_i}{\\sum f_i}"
+    },
+    {
+      "name": "Median",
+      "expr": "l + [(n/2 − cf)/f]h",
+      "latex": "\\mathrm{median}=l+\\left(\\frac{n/2-cf}{f}\\right)h"
+    },
+    {
+      "name": "Mode",
+      "expr": "l + [(f1−f0)/(2f1−f0−f2)]h",
+      "latex": "\\mathrm{mode}=l+\\left(\\frac{f_1-f_0}{2f_1-f_0-f_2}\\right)h"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "ST-SE-1",
+      "q": "Find the mean of the classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 5, 8, 15, 16, 6.",
+      "steps": [
+        "Class marks are 5, 15, 25, 35, 45.",
+        "Σfx = 1350 and Σf = 50.",
+        "Mean = 1350/50 = 27."
+      ],
+      "aligned": [
+        "\\bar{x}=\\frac{\\sum f_i x_i}{\\sum f_i}=\\frac{1350}{50}=27"
+      ],
+      "answer": "27",
+      "check": {
+        "type": "stats_mean",
+        "freq": [
+          5,
+          8,
+          15,
+          16,
+          6
+        ],
+        "marks": [
+          5,
+          15,
+          25,
+          35,
+          45
+        ],
+        "mean": 27
+      }
+    },
+    {
+      "id": "ST-SE-2",
+      "q": "Find the median of the same grouped data.",
+      "steps": [
+        "n/2 = 25.",
+        "Cumulative frequencies are 5, 13, 28, 44, 50.",
+        "Median class is 20–30.",
+        "Median = 20 + (25 − 13)/15 × 10 = 28."
+      ],
+      "aligned": [
+        "\\mathrm{median}=20+\\frac{25-13}{15}\\times 10=28"
+      ],
+      "answer": "28",
+      "check": {
+        "type": "stats_median",
+        "freq": [
+          5,
+          8,
+          15,
+          16,
+          6
+        ],
+        "lows": [
+          0,
+          10,
+          20,
+          30,
+          40
+        ],
+        "h": 10,
+        "median": 28
+      }
+    },
+    {
+      "id": "ST-SE-3",
+      "q": "Find the mode of the same grouped data.",
+      "steps": [
+        "Modal class is 30–40.",
+        "l = 30, f1 = 16, f0 = 15, f2 = 6, h = 10.",
+        "Mode = 30 + (16 − 15)/(32 − 15 − 6) × 10 = 30 + 10/11."
+      ],
+      "aligned": [
+        "\\mathrm{mode}=30+\\frac{16-15}{32-15-6}\\times 10=30+\\frac{10}{11}"
+      ],
+      "answer": "30 + 10/11",
+      "check": {
+        "type": "stats_mode",
+        "freq": [
+          5,
+          8,
+          15,
+          16,
+          6
+        ],
+        "lows": [
+          0,
+          10,
+          20,
+          30,
+          40
+        ],
+        "h": 10,
+        "mode": 30.90909090909091
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "ST1",
+      "type": "stats_mean",
+      "freq": [
+        5,
+        8,
+        15,
+        16,
+        6
+      ],
+      "marks": [
+        5,
+        15,
+        25,
+        35,
+        45
+      ],
+      "mean": 27
+    },
+    {
+      "id": "ST2",
+      "type": "stats_median",
+      "freq": [
+        5,
+        8,
+        15,
+        16,
+        6
+      ],
+      "lows": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "h": 10,
+      "median": 28
+    }
+  ],
+  "mcq": [
+    {
+      "q": "The class mark is the",
+      "options": [
+        "midpoint of the class",
+        "frequency",
+        "class width",
+        "cumulative frequency"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "The modal class is the class with the",
+      "options": [
+        "highest frequency",
+        "lowest frequency",
+        "highest class mark only",
+        "first class"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "The median class is the class where cumulative frequency first reaches",
+      "options": [
+        "n/2",
+        "n",
+        "0",
+        "the mode"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Direct mean is",
+      "options": [
+        "Σfᵢxᵢ / Σfᵢ",
+        "Σfᵢ",
+        "Σxᵢ",
+        "n/2"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Assumed-mean mean is",
+      "options": [
+        "a + Σfᵢdᵢ / Σfᵢ",
+        "a + Σfᵢ",
+        "Σdᵢ",
+        "a − n"
+      ],
+      "answer": 0,
+      "explanation": "dᵢ = xᵢ − a."
+    },
+    {
+      "q": "Step-deviation mean is",
+      "options": [
+        "a + h(Σfᵢuᵢ / Σfᵢ)",
+        "a + h",
+        "Σuᵢ",
+        "h/n"
+      ],
+      "answer": 0,
+      "explanation": "uᵢ = (xᵢ − a)/h."
+    },
+    {
+      "q": "Mode formula is",
+      "options": [
+        "l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)]h",
+        "l + n/2",
+        "Σfx",
+        "a + d"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Median formula is",
+      "options": [
+        "l + [(n/2 − cf)/f]h",
+        "l + f",
+        "n/2",
+        "Σf"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "For the worked table, n is",
+      "options": [
+        "50",
+        "27",
+        "15",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "5+8+15+16+6 = 50."
+    },
+    {
+      "q": "For that table, the mean is",
+      "options": [
+        "27",
+        "28",
+        "25",
+        "30"
+      ],
+      "answer": 0,
+      "explanation": "1350/50 = 27."
+    },
+    {
+      "q": "For that table, the median is",
+      "options": [
+        "28",
+        "27",
+        "25",
+        "30"
+      ],
+      "answer": 0,
+      "explanation": "20 + (25 − 13)/15 × 10 = 28."
+    },
+    {
+      "q": "The modal class of that table is",
+      "options": [
+        "30–40",
+        "20–30",
+        "10–20",
+        "40–50"
+      ],
+      "answer": 0,
+      "explanation": "Highest frequency 16."
+    },
+    {
+      "q": "The median class of that table is",
+      "options": [
+        "20–30",
+        "30–40",
+        "10–20",
+        "0–10"
+      ],
+      "answer": 0,
+      "explanation": "n/2 = 25, cumulative frequency reaches 28 in 20–30."
+    },
+    {
+      "q": "Empirical relation is",
+      "options": [
+        "3 median ≈ mode + 2 mean",
+        "mean = mode",
+        "median = n",
+        "mode = 2 mean"
+      ],
+      "answer": 0,
+      "explanation": "Approximate relation."
+    },
+    {
+      "q": "Cumulative frequency is a",
+      "options": [
+        "running total",
+        "class mark",
+        "mean",
+        "mode"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "An ogive is a graph of",
+      "options": [
+        "cumulative frequency",
+        "only the mean",
+        "probability",
+        "a circle"
+      ],
+      "answer": 0,
+      "explanation": "Statistics graph."
+    },
+    {
+      "q": "A histogram for continuous classes has",
+      "options": [
+        "bars with no gaps",
+        "separate bars with gaps always",
+        "only a line",
+        "only points"
+      ],
+      "answer": 0,
+      "explanation": "Continuous classes."
+    },
+    {
+      "q": "Class width of 10–20 is",
+      "options": [
+        "10",
+        "20",
+        "15",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Upper minus lower."
+    },
+    {
+      "q": "Class mark of 10–20 is",
+      "options": [
+        "15",
+        "10",
+        "20",
+        "30"
+      ],
+      "answer": 0,
+      "explanation": "Midpoint."
+    },
+    {
+      "q": "If every frequency is doubled, the mean",
+      "options": [
+        "stays the same",
+        "doubles",
+        "halves",
+        "becomes zero"
+      ],
+      "answer": 0,
+      "explanation": "Mean depends on relative frequencies."
+    },
+    {
+      "q": "The assumed mean is often chosen as",
+      "options": [
+        "a convenient class mark",
+        "always zero",
+        "the highest frequency",
+        "n"
+      ],
+      "answer": 0,
+      "explanation": "It simplifies arithmetic."
+    },
+    {
+      "q": "Step deviation divides the deviation by",
+      "options": [
+        "class width h",
+        "n",
+        "the mean",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "u = (x − a)/h."
+    },
+    {
+      "q": "f₁ in the mode formula is the frequency of the",
+      "options": [
+        "modal class",
+        "class before",
+        "class after",
+        "first class"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "cf in the median formula is the cumulative frequency",
+      "options": [
+        "before the median class",
+        "of the last class",
+        "equal to the mode",
+        "always zero"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Mean, median and mode are measures of",
+      "options": [
+        "central tendency",
+        "dispersion only",
+        "probability",
+        "area"
+      ],
+      "answer": 0,
+      "explanation": "Statistics."
+    },
+    {
+      "q": "For the worked table, Σfᵢxᵢ is",
+      "options": [
+        "1350",
+        "50",
+        "27",
+        "28"
+      ],
+      "answer": 0,
+      "explanation": "25+120+375+560+270 = 1350."
+    },
+    {
+      "q": "n/2 for that table is",
+      "options": [
+        "25",
+        "50",
+        "27",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "Half of 50."
+    },
+    {
+      "q": "A missing frequency can be found if",
+      "options": [
+        "the mean or total is given",
+        "only the title is given",
+        "never",
+        "only a circle is given"
+      ],
+      "answer": 0,
+      "explanation": "Use the mean formula."
+    },
+    {
+      "q": "The less-than ogive plots",
+      "options": [
+        "upper class limits against cumulative frequency",
+        "class marks only",
+        "angles",
+        "radii"
+      ],
+      "answer": 0,
+      "explanation": "Standard ogive."
+    },
+    {
+      "q": "If classes have equal width, the modal class is still chosen by",
+      "options": [
+        "highest frequency",
+        "highest class mark",
+        "lowest frequency",
+        "the mean"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "The median is useful when",
+      "options": [
+        "extreme values should not dominate",
+        "only the mode is known",
+        "data are not numbers",
+        "n = 0"
+      ],
+      "answer": 0,
+      "explanation": "Median is resistant to extremes."
+    },
+    {
+      "q": "After calculating, the mean should lie",
+      "options": [
+        "inside the range of the class marks",
+        "always above every class",
+        "always at zero",
+        "outside the data"
+      ],
+      "answer": 0,
+      "explanation": "Reasonableness."
+    }
+  ],
+  "test": [
+    {
+      "q": "Class mark is the",
+      "options": [
+        "midpoint",
+        "frequency",
+        "width",
+        "total"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Mean =",
+      "options": [
+        "Σfx/Σf",
+        "Σf",
+        "n/2",
+        "mode"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Worked table mean",
+      "options": [
+        "27",
+        "28",
+        "50",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "27."
+    },
+    {
+      "q": "Worked table median",
+      "options": [
+        "28",
+        "27",
+        "25",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "28."
+    },
+    {
+      "q": "Modal class",
+      "options": [
+        "30–40",
+        "20–30",
+        "0–10",
+        "40–50"
+      ],
+      "answer": 0,
+      "explanation": "Frequency 16."
+    },
+    {
+      "q": "Median class",
+      "options": [
+        "20–30",
+        "30–40",
+        "10–20",
+        "0–10"
+      ],
+      "answer": 0,
+      "explanation": "cf reaches 25."
+    },
+    {
+      "q": "n for the worked table",
+      "options": [
+        "50",
+        "27",
+        "28",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "Sum of frequencies."
+    },
+    {
+      "q": "Empirical relation",
+      "options": [
+        "3 median ≈ mode + 2 mean",
+        "mean = mode",
+        "median = n",
+        "mode = mean"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Ogive shows",
+      "options": [
+        "cumulative frequency",
+        "only area",
+        "probability",
+        "radius"
+      ],
+      "answer": 0,
+      "explanation": "Graph."
+    },
+    {
+      "q": "Modal class has",
+      "options": [
+        "highest frequency",
+        "lowest frequency",
+        "zero frequency",
+        "the mean"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "The class mark is the",
+          "options": [
+            "midpoint of the class",
+            "frequency",
+            "class width",
+            "cumulative frequency"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "The modal class is the class with the",
+          "options": [
+            "highest frequency",
+            "lowest frequency",
+            "highest class mark only",
+            "first class"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "The median class is the class where cumulative frequency first reaches",
+          "options": [
+            "n/2",
+            "n",
+            "0",
+            "the mode"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "Direct mean is",
+          "options": [
+            "Σfᵢxᵢ / Σfᵢ",
+            "Σfᵢ",
+            "Σxᵢ",
+            "n/2"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        },
+        {
+          "q": "Assumed-mean mean is",
+          "options": [
+            "a + Σfᵢdᵢ / Σfᵢ",
+            "a + Σfᵢ",
+            "Σdᵢ",
+            "a − n"
+          ],
+          "answer": 0,
+          "explanation": "dᵢ = xᵢ − a."
+        },
+        {
+          "q": "Step-deviation mean is",
+          "options": [
+            "a + h(Σfᵢuᵢ / Σfᵢ)",
+            "a + h",
+            "Σuᵢ",
+            "h/n"
+          ],
+          "answer": 0,
+          "explanation": "uᵢ = (xᵢ − a)/h."
+        }
+      ],
+      "fill": [
+        "The class mark is the ___ of the class.",
+        "The worked table has mean ___.",
+        "The worked table has median ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the mean of the classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 5, 8, 15, 16, 6."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Find the median of the same grouped data."
+      ],
+      "application": [
+        "Grouped marks or heights can be summarised by mean, median and mode."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "Mode formula is",
+          "options": [
+            "l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)]h",
+            "l + n/2",
+            "Σfx",
+            "a + d"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        },
+        {
+          "q": "Median formula is",
+          "options": [
+            "l + [(n/2 − cf)/f]h",
+            "l + f",
+            "n/2",
+            "Σf"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        },
+        {
+          "q": "For the worked table, n is",
+          "options": [
+            "50",
+            "27",
+            "15",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "5+8+15+16+6 = 50."
+        },
+        {
+          "q": "For that table, the mean is",
+          "options": [
+            "27",
+            "28",
+            "25",
+            "30"
+          ],
+          "answer": 0,
+          "explanation": "1350/50 = 27."
+        },
+        {
+          "q": "For that table, the median is",
+          "options": [
+            "28",
+            "27",
+            "25",
+            "30"
+          ],
+          "answer": 0,
+          "explanation": "20 + (25 − 13)/15 × 10 = 28."
+        },
+        {
+          "q": "The modal class of that table is",
+          "options": [
+            "30–40",
+            "20–30",
+            "10–20",
+            "40–50"
+          ],
+          "answer": 0,
+          "explanation": "Highest frequency 16."
+        }
+      ],
+      "fill": [
+        "The class mark is the ___ of the class.",
+        "The worked table has mean ___.",
+        "The worked table has median ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the mean of the classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 5, 8, 15, 16, 6."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Find the median of the same grouped data."
+      ],
+      "application": [
+        "Grouped marks or heights can be summarised by mean, median and mode."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "The median class of that table is",
+          "options": [
+            "20–30",
+            "30–40",
+            "10–20",
+            "0–10"
+          ],
+          "answer": 0,
+          "explanation": "n/2 = 25, cumulative frequency reaches 28 in 20–30."
+        },
+        {
+          "q": "Empirical relation is",
+          "options": [
+            "3 median ≈ mode + 2 mean",
+            "mean = mode",
+            "median = n",
+            "mode = 2 mean"
+          ],
+          "answer": 0,
+          "explanation": "Approximate relation."
+        },
+        {
+          "q": "Cumulative frequency is a",
+          "options": [
+            "running total",
+            "class mark",
+            "mean",
+            "mode"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "An ogive is a graph of",
+          "options": [
+            "cumulative frequency",
+            "only the mean",
+            "probability",
+            "a circle"
+          ],
+          "answer": 0,
+          "explanation": "Statistics graph."
+        },
+        {
+          "q": "A histogram for continuous classes has",
+          "options": [
+            "bars with no gaps",
+            "separate bars with gaps always",
+            "only a line",
+            "only points"
+          ],
+          "answer": 0,
+          "explanation": "Continuous classes."
+        },
+        {
+          "q": "Class width of 10–20 is",
+          "options": [
+            "10",
+            "20",
+            "15",
+            "5"
+          ],
+          "answer": 0,
+          "explanation": "Upper minus lower."
+        }
+      ],
+      "fill": [
+        "The class mark is the ___ of the class.",
+        "The worked table has mean ___.",
+        "The worked table has median ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the mean of the classes 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 5, 8, 15, 16, 6."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Find the median of the same grouped data."
+      ],
+      "application": [
+        "Grouped marks or heights can be summarised by mean, median and mode."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Find the mean of the worked table.",
+      "Find the median.",
+      "Find the modal class."
+    ],
+    "extra": [
+      "Check the empirical relation for the worked table."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "midpoint",
+      "27",
+      "28"
+    ],
+    "intermediate": [
+      "midpoint",
+      "27",
+      "28"
+    ],
+    "advanced": [
+      "midpoint",
+      "27",
+      "28"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Write the class marks",
+      "body": "The class mark is the midpoint."
+    },
+    {
+      "title": "Find the mean",
+      "body": "Multiply each class mark by its frequency, add, and divide by n."
+    },
+    {
+      "title": "Locate median and mode",
+      "body": "Use cumulative frequency for the median and the highest frequency for the mode."
+    }
+  ],
+  "revision_points": [
+    "The mean uses class marks and frequencies.",
+    "The median uses the median class.",
+    "The mode uses the modal class."
+  ],
+  "summary": [
+    "Grouped data need class marks.",
+    "Mean, median and mode describe the centre in different ways."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Data[Grouped data] --> Mean[Mean]\n  Data --> Median[Median]\n  Data --> Mode[Mode]\n  Data --> Ogive[Ogive]",
+  "exam_points": [
+    "The mean uses class marks and frequencies.",
+    "The median uses the median class.",
+    "The mode uses the modal class."
+  ]
+}

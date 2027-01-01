@@ -88,4 +88,46 @@ PUBLISHED = {
         "class_dir": "CLASS-10/MATHEMATICS",
         "sims": [("Coordinate plotter", "simulations/coordinate-plotter.html")],
     },
+    "C10-MATH-CH08": {
+        "json": ROOT / "content/C10-MATH-CH08/chapter.json",
+        "slug": "introduction-to-trigonometry",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Trigonometry explorer", "simulations/trig-explorer.html")],
+    },
+    "C10-MATH-CH09": {
+        "json": ROOT / "content/C10-MATH-CH09/chapter.json",
+        "slug": "applications-of-trigonometry",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Heights and distances", "simulations/heights-distances.html")],
+    },
+    "C10-MATH-CH10": {
+        "json": ROOT / "content/C10-MATH-CH10/chapter.json",
+        "slug": "circles",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Circle tangent explorer", "simulations/circle-tangent.html")],
+    },
+    "C10-MATH-CH11": {
+        "json": ROOT / "content/C10-MATH-CH11/chapter.json",
+        "slug": "areas-related-to-circles",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Sector and segment", "simulations/sector-segment.html")],
+    },
+    "C10-MATH-CH12": {
+        "json": ROOT / "content/C10-MATH-CH12/chapter.json",
+        "slug": "surface-areas-and-volumes",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Combined solids", "simulations/combined-solids.html")],
+    },
+    "C10-MATH-CH13": {
+        "json": ROOT / "content/C10-MATH-CH13/chapter.json",
+        "slug": "statistics",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Statistics lab", "simulations/statistics-lab.html")],
+    },
+    "C10-MATH-CH14": {
+        "json": ROOT / "content/C10-MATH-CH14/chapter.json",
+        "slug": "probability",
+        "class_dir": "CLASS-10/MATHEMATICS",
+        "sims": [("Probability lab", "simulations/probability-lab.html")],
+    },
 }

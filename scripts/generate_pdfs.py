@@ -262,6 +262,9 @@ def pdf_clean(text: str) -> str:
     text = text.replace("\\sqrt{2}", "√2").replace("\\sqrt{3}", "√3").replace("\\sqrt{5}", "√5")
     text = text.replace("a_n", "aₙ").replace("S_n", "Sₙ").replace("S_{n-1}", "Sₙ₋₁")
     text = text.replace("_1", "₁").replace("_2", "₂")
+    text = text.replace("\\theta", "θ").replace("^{\\circ}", "°").replace("\\circ", "°")
+    text = text.replace("\\sin", "sin").replace("\\cos", "cos").replace("\\tan", "tan")
+    text = text.replace("\\pi", "π").replace("\\approx", "≈")
     return text
 
 
@@ -271,10 +274,12 @@ def mathtext_safe(latex: str) -> str:
     text = text.replace(r"\quad", r"\ ")
     text = text.replace(r"\,", r"\ ")
     text = text.replace(r"\cdots", r"\ldots")
-    text = text.replace(r"\le", r"\leq").replace(r"\ge", r"\geq")
     text = text.replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
     for token in (r"\bigl", r"\bigr", r"\left", r"\right", r"\Bigl", r"\Bigr"):
         text = text.replace(token, "")
+    # Replace \le only when it is not the start of \left or \leq.
+    text = text.replace(r"\leq", "\u0001").replace(r"\le", r"\leq").replace("\u0001", r"\leq")
+    text = text.replace(r"\geq", "\u0002").replace(r"\ge", r"\geq").replace("\u0002", r"\geq")
     return text
 
 
@@ -800,6 +805,74 @@ def diagram_batch3(cid: str, tmpdir: Path):
     return paths
 
 
+def diagram_batch4(cid: str, tmpdir: Path):
+    paths = {}
+    fig, ax = plt.subplots(figsize=(6.4, 3.4))
+    if cid == "C10-MATH-CH08":
+        ax.plot([0, 4, 4, 0], [0, 0, 3, 0], color="#0f4c5c", lw=2)
+        ax.text(0.3, 0.2, "θ")
+        ax.text(1.6, -0.35, "adjacent 4")
+        ax.text(4.1, 1.4, "opposite 3")
+        ax.text(1.5, 1.7, "hypotenuse 5")
+        ax.set_xlim(-0.5, 5.5)
+        ax.set_ylim(-0.8, 3.6)
+        ax.axis("off")
+        ax.set_title("Right triangle for the trigonometric ratios")
+    elif cid == "C10-MATH-CH09":
+        ax.plot([0, 6], [0, 0], color="#99a")
+        ax.plot([6, 6], [0, 3.5], color="#0f4c5c", lw=4)
+        ax.plot([0.4, 6], [0.2, 3.5], color="#c45c26")
+        ax.text(0.5, 0.35, "45°")
+        ax.text(2.6, -0.4, "20 m")
+        ax.text(6.1, 1.6, "20 m")
+        ax.set_xlim(-0.4, 7.2)
+        ax.set_ylim(-0.8, 4.2)
+        ax.axis("off")
+        ax.set_title("Angle of elevation 45°, height equals distance")
+    elif cid == "C10-MATH-CH10":
+        circ = plt.Circle((0, 0), 1.5, fill=False, color="#0f4c5c", lw=2)
+        ax.add_patch(circ)
+        ax.plot([0, 1.2], [0, 0.9], color="#1d6fd8")
+        ax.plot([3.2, 1.2], [0, 0.9], color="#c45c26")
+        ax.plot([3.2, 1.2], [0, -0.9], color="#c45c26")
+        ax.plot([0, 1.2], [0, -0.9], color="#1d6fd8")
+        ax.text(-0.2, -0.2, "O")
+        ax.text(3.3, 0, "P")
+        ax.set_xlim(-2.2, 4.2)
+        ax.set_ylim(-2.2, 2.2)
+        ax.set_aspect("equal")
+        ax.axis("off")
+        ax.set_title("Tangents from an external point")
+    elif cid == "C10-MATH-CH11":
+        wedge = plt.matplotlib.patches.Wedge((0, 0), 2, 0, 90, facecolor="#f4d7c8", edgecolor="#0f4c5c")
+        ax.add_patch(wedge)
+        ax.plot([0, 2], [0, 0], color="#0f4c5c")
+        ax.plot([0, 0], [0, 2], color="#0f4c5c")
+        ax.set_xlim(-0.4, 2.6)
+        ax.set_ylim(-0.4, 2.6)
+        ax.set_aspect("equal")
+        ax.axis("off")
+        ax.set_title("Sector of 90°")
+    elif cid == "C10-MATH-CH12":
+        ax.add_patch(plt.Rectangle((2, 0.4), 2.2, 2.2, fill=False, lw=2, color="#0f4c5c"))
+        ax.add_patch(plt.matplotlib.patches.Arc((3.1, 2.6), 2.2, 2.2, theta1=0, theta2=180, lw=2, color="#c45c26"))
+        ax.set_xlim(0, 6)
+        ax.set_ylim(0, 4.2)
+        ax.axis("off")
+        ax.set_title("Cylinder with a hemisphere")
+    elif cid == "C10-MATH-CH13":
+        ax.bar(["0-10", "10-20", "20-30", "30-40", "40-50"], [5, 8, 15, 16, 6], color="#7ec8d4", edgecolor="#0f4c5c")
+        ax.set_title("Grouped-data histogram")
+        ax.set_ylabel("Frequency")
+    else:
+        ax.bar(["Heads", "Tails"], [0.5, 0.5], color="#7ec8d4", edgecolor="#0f4c5c")
+        ax.set_ylim(0, 1)
+        ax.set_title("Fair coin: theoretical probability 1/2")
+    paths["diag"] = save_fig(fig, tmpdir / "diag.png")
+    paths["_order"] = [("diag", 13 * cm)]
+    return paths
+
+
 def diagram_math(tmpdir: Path):
     paths = {}
     fig, ax = plt.subplots(figsize=(6.2, 2.6))
@@ -827,7 +900,9 @@ def generate_one(meta):
         "C10-PHY-CH11": (diagram_electricity, None),
         "C10-PHY-CH12": (diagram_magnet, None),
     }
-    if meta["id"].startswith("C10-MATH-"):
+    if meta["id"].startswith("C10-MATH-CH") and int(meta["id"][-2:]) >= 8:
+        maker, order = (lambda tmp, cid=meta["id"]: diagram_batch4(cid, tmp)), None
+    elif meta["id"].startswith("C10-MATH-"):
         maker, order = (lambda tmp, cid=meta["id"]: diagram_batch3(cid, tmp)), None
     else:
         maker, order = makers.get(meta["id"], (diagram_math, None))

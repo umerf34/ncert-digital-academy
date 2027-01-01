@@ -1,0 +1,1029 @@
+{
+  "id": "C10-MATH-CH11",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Areas Related to Circles",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 11,
+  "objectives": [
+    "Find arc length and sector area.",
+    "Find a segment area for the allowed angles.",
+    "Combine plane areas."
+  ],
+  "prerequisites": [
+    "Circumference and area of a circle.",
+    "Area of a triangle.",
+    "Sine of 60°, 90° and 120°."
+  ],
+  "definitions": [
+    {
+      "term": "Sector",
+      "meaning": "The region between two radii and the arc joining their ends."
+    },
+    {
+      "term": "Segment",
+      "meaning": "The region between a chord and the corresponding arc."
+    }
+  ],
+  "applications": [
+    "A slice of a circular pizza is a sector.",
+    "The area between a chord and the rim is a segment."
+  ],
+  "activity": {
+    "title": "Set 90 degrees",
+    "steps": [
+      "Open the sector tool.",
+      "Set r = 7 and θ = 90°.",
+      "Check arc 11 and segment area 14."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "For r = 7 cm and θ = 90°, what is the arc length?",
+      "a": "11 cm"
+    }
+  ],
+  "learn_html": "<p>An arc is part of the circumference. A sector is bounded by two radii and an arc. A segment is bounded by a chord and the corresponding arc.</p>\n<div class='formula'>\\[\\text{arc length}=\\frac{\\theta}{360^{\\circ}}\\times 2\\pi r\\]</div>\n<div class='formula'>\\[\\text{sector area}=\\frac{\\theta}{360^{\\circ}}\\times \\pi r^{2}\\]</div>\n<div class='formula'>\\[\\text{segment}=\\frac{\\theta}{360^{\\circ}}\\pi r^{2}-\\frac{1}{2}r^{2}\\sin\\theta\\]</div>\n<p>CBSE 2026-27 restricts segment-area problems to central angles of \\(60^{\\circ}\\), \\(90^{\\circ}\\) and \\(120^{\\circ}\\). The sector tool uses \\(\\pi=22/7\\).</p>",
+  "formulas": [
+    {
+      "name": "Arc length",
+      "expr": "(θ/360)×2πr",
+      "latex": "l=\\frac{\\theta}{360^{\\circ}}\\times 2\\pi r"
+    },
+    {
+      "name": "Sector area",
+      "expr": "(θ/360)×πr²",
+      "latex": "A=\\frac{\\theta}{360^{\\circ}}\\times\\pi r^{2}"
+    },
+    {
+      "name": "Segment area",
+      "expr": "sector − triangle",
+      "latex": "A=\\frac{\\theta}{360^{\\circ}}\\pi r^{2}-\\frac{1}{2}r^{2}\\sin\\theta"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "AR-SE-1",
+      "q": "Find the arc length and sector area for r = 7 cm and θ = 90°. Use π = 22/7.",
+      "steps": [
+        "Arc = (90/360) × 2 × 22/7 × 7 = 11 cm.",
+        "Sector area = (90/360) × 22/7 × 49 = 38.5 cm²."
+      ],
+      "aligned": [
+        "l=\\frac{90}{360}\\times 2\\times\\frac{22}{7}\\times 7=11\\,\\mathrm{cm}",
+        "A=\\frac{90}{360}\\times\\frac{22}{7}\\times 49=38.5\\,\\mathrm{cm}^{2}"
+      ],
+      "answer": "Arc 11 cm, sector area 38.5 cm²",
+      "check": {
+        "type": "sector",
+        "r": 7,
+        "theta": 90,
+        "arc": 11,
+        "area": 38.5
+      }
+    },
+    {
+      "id": "AR-SE-2",
+      "q": "Find the area of the minor segment for r = 7 cm and θ = 90°. Use π = 22/7.",
+      "steps": [
+        "Sector area = 38.5 cm².",
+        "Triangle area = (1/2) × 7 × 7 × sin 90° = 24.5 cm².",
+        "Segment area = 38.5 − 24.5 = 14 cm²."
+      ],
+      "aligned": [
+        "A=38.5-24.5=14\\,\\mathrm{cm}^{2}"
+      ],
+      "answer": "14 cm²",
+      "check": {
+        "type": "segment",
+        "r": 7,
+        "theta": 90,
+        "area": 14
+      }
+    },
+    {
+      "id": "AR-SE-3",
+      "q": "Find the area of a circle of radius 7 cm. Use π = 22/7.",
+      "steps": [
+        "Area = πr² = (22/7) × 49 = 154 cm²."
+      ],
+      "aligned": [
+        "\\pi r^{2}=\\frac{22}{7}\\times 49=154\\,\\mathrm{cm}^{2}"
+      ],
+      "answer": "154 cm²",
+      "check": {
+        "type": "sector",
+        "r": 7,
+        "theta": 360,
+        "arc": 44,
+        "area": 154
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "AR1",
+      "type": "sector",
+      "r": 7,
+      "theta": 60,
+      "arc": 7.333333333333333,
+      "area": 25.666666666666668
+    },
+    {
+      "id": "AR2",
+      "type": "segment",
+      "r": 7,
+      "theta": 90,
+      "area": 14
+    }
+  ],
+  "mcq": [
+    {
+      "q": "A sector is the region between",
+      "options": [
+        "two radii and the arc",
+        "a chord and an arc only",
+        "two tangents",
+        "two diameters only"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "A segment is the region between",
+      "options": [
+        "a chord and the corresponding arc",
+        "two radii only",
+        "two tangents",
+        "the centre and a point"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Arc length is",
+      "options": [
+        "(θ/360°) × 2πr",
+        "πr²",
+        "2πr",
+        "θr"
+      ],
+      "answer": 0,
+      "explanation": "Fraction of the circumference."
+    },
+    {
+      "q": "Sector area is",
+      "options": [
+        "(θ/360°) × πr²",
+        "2πr",
+        "(θ/360°) × 2πr",
+        "πr"
+      ],
+      "answer": 0,
+      "explanation": "Fraction of the circle area."
+    },
+    {
+      "q": "For a minor segment, area equals",
+      "options": [
+        "sector area − triangle area",
+        "sector area + triangle area",
+        "πr²",
+        "2πr"
+      ],
+      "answer": 0,
+      "explanation": "θ < 180°."
+    },
+    {
+      "q": "CBSE 2026-27 segment problems use central angles",
+      "options": [
+        "60°, 90° and 120°",
+        "any angle",
+        "only 180°",
+        "only 45°"
+      ],
+      "answer": 0,
+      "explanation": "Syllabus limit."
+    },
+    {
+      "q": "For r = 7 cm and θ = 90°, using π = 22/7, the arc length is",
+      "options": [
+        "11 cm",
+        "22 cm",
+        "7 cm",
+        "44 cm"
+      ],
+      "answer": 0,
+      "explanation": "(1/4) × 2 × 22/7 × 7 = 11."
+    },
+    {
+      "q": "For the same sector, the area is",
+      "options": [
+        "38.5 cm²",
+        "77 cm²",
+        "11 cm²",
+        "154 cm²"
+      ],
+      "answer": 0,
+      "explanation": "(1/4) × 22/7 × 49 = 38.5."
+    },
+    {
+      "q": "The triangle area for that 90° sector is",
+      "options": [
+        "24.5 cm²",
+        "38.5 cm²",
+        "49 cm²",
+        "7 cm²"
+      ],
+      "answer": 0,
+      "explanation": "(1/2) × 7 × 7 = 24.5."
+    },
+    {
+      "q": "The minor segment area is",
+      "options": [
+        "14 cm²",
+        "38.5 cm²",
+        "24.5 cm²",
+        "11 cm²"
+      ],
+      "answer": 0,
+      "explanation": "38.5 − 24.5 = 14."
+    },
+    {
+      "q": "The circumference of a circle is",
+      "options": [
+        "2πr",
+        "πr²",
+        "πr",
+        "2r"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "The area of a circle is",
+      "options": [
+        "πr²",
+        "2πr",
+        "πd",
+        "r²"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "A full circle has central angle",
+      "options": [
+        "360°",
+        "180°",
+        "90°",
+        "100°"
+      ],
+      "answer": 0,
+      "explanation": "One full turn."
+    },
+    {
+      "q": "A semicircle has central angle",
+      "options": [
+        "180°",
+        "90°",
+        "360°",
+        "60°"
+      ],
+      "answer": 0,
+      "explanation": "Half turn."
+    },
+    {
+      "q": "If θ doubles and r stays the same, sector area",
+      "options": [
+        "doubles",
+        "halves",
+        "stays the same",
+        "becomes zero"
+      ],
+      "answer": 0,
+      "explanation": "Sector area is proportional to θ."
+    },
+    {
+      "q": "If r doubles and θ stays the same, sector area becomes",
+      "options": [
+        "4 times",
+        "2 times",
+        "the same",
+        "half"
+      ],
+      "answer": 0,
+      "explanation": "Area depends on r²."
+    },
+    {
+      "q": "Perimeter of a sector is",
+      "options": [
+        "2r + arc length",
+        "arc length only",
+        "πr²",
+        "2πr"
+      ],
+      "answer": 0,
+      "explanation": "Two radii plus the arc."
+    },
+    {
+      "q": "For r = 7 cm and θ = 60°, arc length with π = 22/7 is",
+      "options": [
+        "22/3 cm",
+        "11 cm",
+        "44 cm",
+        "7 cm"
+      ],
+      "answer": 0,
+      "explanation": "(60/360) × 44 = 22/3."
+    },
+    {
+      "q": "Minor segment means the central angle is",
+      "options": [
+        "less than 180°",
+        "more than 180°",
+        "exactly 360°",
+        "0°"
+      ],
+      "answer": 0,
+      "explanation": "Minor arc."
+    },
+    {
+      "q": "Major segment means the central angle is",
+      "options": [
+        "more than 180°",
+        "less than 90°",
+        "exactly 60°",
+        "0°"
+      ],
+      "answer": 0,
+      "explanation": "Major arc."
+    },
+    {
+      "q": "Area of a quadrant of radius 7 cm, π = 22/7, is",
+      "options": [
+        "38.5 cm²",
+        "154 cm²",
+        "77 cm²",
+        "11 cm²"
+      ],
+      "answer": 0,
+      "explanation": "Quarter of 154."
+    },
+    {
+      "q": "Area of a circle of radius 7 cm is",
+      "options": [
+        "154 cm²",
+        "44 cm²",
+        "22 cm²",
+        "49 cm²"
+      ],
+      "answer": 0,
+      "explanation": "22/7 × 49 = 154."
+    },
+    {
+      "q": "Units of area are",
+      "options": [
+        "square units",
+        "linear units",
+        "cubic units",
+        "degrees"
+      ],
+      "answer": 0,
+      "explanation": "Area."
+    },
+    {
+      "q": "Units of arc length are",
+      "options": [
+        "linear units",
+        "square units",
+        "cubic units",
+        "degrees only"
+      ],
+      "answer": 0,
+      "explanation": "Length."
+    },
+    {
+      "q": "A composite figure is found by",
+      "options": [
+        "adding or subtracting areas of simpler figures",
+        "adding angles only",
+        "using HCF",
+        "using probability"
+      ],
+      "answer": 0,
+      "explanation": "Mensuration method."
+    },
+    {
+      "q": "The angle in the sector formula must be in",
+      "options": [
+        "degrees, matching 360°",
+        "radians only in this chapter",
+        "metres",
+        "square centimetres"
+      ],
+      "answer": 0,
+      "explanation": "The formula uses 360°."
+    },
+    {
+      "q": "sin 90° =",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "√3/2"
+      ],
+      "answer": 0,
+      "explanation": "Used in the segment formula."
+    },
+    {
+      "q": "sin 60° =",
+      "options": [
+        "√3/2",
+        "1/2",
+        "1",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Used for a 60° segment."
+    },
+    {
+      "q": "sin 120° =",
+      "options": [
+        "√3/2",
+        "1/2",
+        "−1",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "sin 120° = sin 60°."
+    },
+    {
+      "q": "For θ = 90°, (1/2)r² sin θ equals",
+      "options": [
+        "(1/2)r²",
+        "r²",
+        "0",
+        "2r"
+      ],
+      "answer": 0,
+      "explanation": "sin 90° = 1."
+    },
+    {
+      "q": "If the chord is a diameter, the segment is a",
+      "options": [
+        "semicircle",
+        "quadrant",
+        "tangent",
+        "point"
+      ],
+      "answer": 0,
+      "explanation": "Central angle 180°."
+    },
+    {
+      "q": "π is taken as 22/7 when the radius is a multiple of",
+      "options": [
+        "7",
+        "3",
+        "5",
+        "11"
+      ],
+      "answer": 0,
+      "explanation": "The 7 cancels."
+    }
+  ],
+  "test": [
+    {
+      "q": "Arc length formula",
+      "options": [
+        "(θ/360)×2πr",
+        "πr²",
+        "2r",
+        "θr"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Sector area formula",
+      "options": [
+        "(θ/360)×πr²",
+        "2πr",
+        "πr",
+        "θr"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "r = 7, θ = 90°, arc length",
+      "options": [
+        "11 cm",
+        "22 cm",
+        "7 cm",
+        "44 cm"
+      ],
+      "answer": 0,
+      "explanation": "11 cm."
+    },
+    {
+      "q": "That sector area",
+      "options": [
+        "38.5 cm²",
+        "154 cm²",
+        "11 cm²",
+        "77 cm²"
+      ],
+      "answer": 0,
+      "explanation": "38.5."
+    },
+    {
+      "q": "That minor segment area",
+      "options": [
+        "14 cm²",
+        "38.5 cm²",
+        "24.5 cm²",
+        "7 cm²"
+      ],
+      "answer": 0,
+      "explanation": "14."
+    },
+    {
+      "q": "Segment angles in CBSE 2026-27",
+      "options": [
+        "60, 90, 120",
+        "any",
+        "only 45",
+        "only 180"
+      ],
+      "answer": 0,
+      "explanation": "Syllabus."
+    },
+    {
+      "q": "Circle area",
+      "options": [
+        "πr²",
+        "2πr",
+        "2r",
+        "πr"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Sector perimeter",
+      "options": [
+        "2r + arc",
+        "arc only",
+        "πr²",
+        "r²"
+      ],
+      "answer": 0,
+      "explanation": "Two radii and arc."
+    },
+    {
+      "q": "Minor segment angle is",
+      "options": [
+        "less than 180°",
+        "more than 180°",
+        "360°",
+        "0°"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Area of circle radius 7",
+      "options": [
+        "154 cm²",
+        "44",
+        "22",
+        "49"
+      ],
+      "answer": 0,
+      "explanation": "154."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "A sector is the region between",
+          "options": [
+            "two radii and the arc",
+            "a chord and an arc only",
+            "two tangents",
+            "two diameters only"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "A segment is the region between",
+          "options": [
+            "a chord and the corresponding arc",
+            "two radii only",
+            "two tangents",
+            "the centre and a point"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "Arc length is",
+          "options": [
+            "(θ/360°) × 2πr",
+            "πr²",
+            "2πr",
+            "θr"
+          ],
+          "answer": 0,
+          "explanation": "Fraction of the circumference."
+        },
+        {
+          "q": "Sector area is",
+          "options": [
+            "(θ/360°) × πr²",
+            "2πr",
+            "(θ/360°) × 2πr",
+            "πr"
+          ],
+          "answer": 0,
+          "explanation": "Fraction of the circle area."
+        },
+        {
+          "q": "For a minor segment, area equals",
+          "options": [
+            "sector area − triangle area",
+            "sector area + triangle area",
+            "πr²",
+            "2πr"
+          ],
+          "answer": 0,
+          "explanation": "θ < 180°."
+        },
+        {
+          "q": "CBSE 2026-27 segment problems use central angles",
+          "options": [
+            "60°, 90° and 120°",
+            "any angle",
+            "only 180°",
+            "only 45°"
+          ],
+          "answer": 0,
+          "explanation": "Syllabus limit."
+        }
+      ],
+      "fill": [
+        "Arc length = (θ/360) × ___.",
+        "For r = 7 cm and θ = 90°, arc length = ___ cm.",
+        "The minor segment area in that case is ___ cm²."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the arc length and sector area for r = 7 cm and θ = 90°. Use π = 22/7."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Find the area of the minor segment for r = 7 cm and θ = 90°. Use π = 22/7."
+      ],
+      "application": [
+        "A slice of a circular pizza is a sector."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "For r = 7 cm and θ = 90°, using π = 22/7, the arc length is",
+          "options": [
+            "11 cm",
+            "22 cm",
+            "7 cm",
+            "44 cm"
+          ],
+          "answer": 0,
+          "explanation": "(1/4) × 2 × 22/7 × 7 = 11."
+        },
+        {
+          "q": "For the same sector, the area is",
+          "options": [
+            "38.5 cm²",
+            "77 cm²",
+            "11 cm²",
+            "154 cm²"
+          ],
+          "answer": 0,
+          "explanation": "(1/4) × 22/7 × 49 = 38.5."
+        },
+        {
+          "q": "The triangle area for that 90° sector is",
+          "options": [
+            "24.5 cm²",
+            "38.5 cm²",
+            "49 cm²",
+            "7 cm²"
+          ],
+          "answer": 0,
+          "explanation": "(1/2) × 7 × 7 = 24.5."
+        },
+        {
+          "q": "The minor segment area is",
+          "options": [
+            "14 cm²",
+            "38.5 cm²",
+            "24.5 cm²",
+            "11 cm²"
+          ],
+          "answer": 0,
+          "explanation": "38.5 − 24.5 = 14."
+        },
+        {
+          "q": "The circumference of a circle is",
+          "options": [
+            "2πr",
+            "πr²",
+            "πr",
+            "2r"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        },
+        {
+          "q": "The area of a circle is",
+          "options": [
+            "πr²",
+            "2πr",
+            "πd",
+            "r²"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        }
+      ],
+      "fill": [
+        "Arc length = (θ/360) × ___.",
+        "For r = 7 cm and θ = 90°, arc length = ___ cm.",
+        "The minor segment area in that case is ___ cm²."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the arc length and sector area for r = 7 cm and θ = 90°. Use π = 22/7."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Find the area of the minor segment for r = 7 cm and θ = 90°. Use π = 22/7."
+      ],
+      "application": [
+        "A slice of a circular pizza is a sector."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "A full circle has central angle",
+          "options": [
+            "360°",
+            "180°",
+            "90°",
+            "100°"
+          ],
+          "answer": 0,
+          "explanation": "One full turn."
+        },
+        {
+          "q": "A semicircle has central angle",
+          "options": [
+            "180°",
+            "90°",
+            "360°",
+            "60°"
+          ],
+          "answer": 0,
+          "explanation": "Half turn."
+        },
+        {
+          "q": "If θ doubles and r stays the same, sector area",
+          "options": [
+            "doubles",
+            "halves",
+            "stays the same",
+            "becomes zero"
+          ],
+          "answer": 0,
+          "explanation": "Sector area is proportional to θ."
+        },
+        {
+          "q": "If r doubles and θ stays the same, sector area becomes",
+          "options": [
+            "4 times",
+            "2 times",
+            "the same",
+            "half"
+          ],
+          "answer": 0,
+          "explanation": "Area depends on r²."
+        },
+        {
+          "q": "Perimeter of a sector is",
+          "options": [
+            "2r + arc length",
+            "arc length only",
+            "πr²",
+            "2πr"
+          ],
+          "answer": 0,
+          "explanation": "Two radii plus the arc."
+        },
+        {
+          "q": "For r = 7 cm and θ = 60°, arc length with π = 22/7 is",
+          "options": [
+            "22/3 cm",
+            "11 cm",
+            "44 cm",
+            "7 cm"
+          ],
+          "answer": 0,
+          "explanation": "(60/360) × 44 = 22/3."
+        }
+      ],
+      "fill": [
+        "Arc length = (θ/360) × ___.",
+        "For r = 7 cm and θ = 90°, arc length = ___ cm.",
+        "The minor segment area in that case is ___ cm²."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the arc length and sector area for r = 7 cm and θ = 90°. Use π = 22/7."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "Find the area of the minor segment for r = 7 cm and θ = 90°. Use π = 22/7."
+      ],
+      "application": [
+        "A slice of a circular pizza is a sector."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "r = 7 cm, θ = 90°. Find the arc length.",
+      "Find the sector area.",
+      "Find the minor segment area."
+    ],
+    "extra": [
+      "Find the arc length for r = 7 cm and θ = 60°."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "2πr",
+      "11",
+      "14"
+    ],
+    "intermediate": [
+      "2πr",
+      "11",
+      "14"
+    ],
+    "advanced": [
+      "2πr",
+      "11",
+      "14"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Take the fraction of the circle",
+      "body": "The fraction is θ/360."
+    },
+    {
+      "title": "Separate length and area",
+      "body": "Arc length uses 2πr. Sector area uses πr²."
+    },
+    {
+      "title": "Subtract the triangle",
+      "body": "A minor segment is the sector minus the triangular part."
+    }
+  ],
+  "revision_points": [
+    "Arc length is a fraction of the circumference.",
+    "Sector area is a fraction of the circle.",
+    "A minor segment is sector area minus triangle area."
+  ],
+  "summary": [
+    "Sectors and segments are parts of a circle.",
+    "Segment problems in this syllabus use 60°, 90° and 120°."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Circle[Circle] --> Arc[Arc]\n  Circle --> Sector[Sector]\n  Sector --> Segment[Segment]\n  Segment --> Combo[Combined area]",
+  "exam_points": [
+    "Arc length is a fraction of the circumference.",
+    "Sector area is a fraction of the circle.",
+    "A minor segment is sector area minus triangle area."
+  ]
+}

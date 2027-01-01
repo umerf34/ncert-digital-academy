@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics lab</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}
+input{width:3.2rem}
+canvas{display:block;width:100%;max-width:720px;height:auto;background:#fff;border:1px solid #d9d0c1;border-radius:12px;margin-top:12px}
+table{border-collapse:collapse;background:#fff}
+td,th{border:1px solid #d9d0c1;padding:4px 8px}
+</style></head>
+<body>
+<h1>Grouped data: mean, median, mode</h1>
+<p>Edit the frequencies. The histogram, ogive, mean, median and mode update together. Class width is 10.</p>
+<table id="tbl"></table>
+<canvas id="hist" width="720" height="260"></canvas>
+<canvas id="ogive" width="720" height="260"></canvas>
+<p id="out"></p>
+<script>
+const lows=[0,10,20,30,40];
+let freq=[5,8,15,16,6];
+const tbl=document.getElementById("tbl");
+function renderTable(){
+  tbl.innerHTML="<tr><th>Class</th><th>Frequency</th></tr>"+lows.map((l,i)=>`<tr><td>${l}–${l+10}</td><td><input data-i="${i}" type="number" min="0" value="${freq[i]}"></td></tr>`).join("");
+  tbl.querySelectorAll("input").forEach(inp=>inp.oninput=()=>{freq[Number(inp.dataset.i)]=Math.max(0,Number(inp.value)||0); draw();});
+}
+function draw(){
+  const n=freq.reduce((a,b)=>a+b,0)||1;
+  const marks=lows.map(l=>l+5);
+  const mean=freq.reduce((s,f,i)=>s+f*marks[i],0)/n;
+  const cf=[]; freq.reduce((s,f)=>{s+=f; cf.push(s); return s;},0);
+  let mi=cf.findIndex(c=>c>=n/2); if(mi<0) mi=0;
+  const cfPrev=mi===0?0:cf[mi-1];
+  const median=lows[mi]+((n/2-cfPrev)/freq[mi])*10;
+  let modal=freq.indexOf(Math.max(...freq));
+  const f1=freq[modal], f0=modal?freq[modal-1]:0, f2=modal<freq.length-1?freq[modal+1]:0;
+  const mode=lows[modal]+((f1-f0)/(2*f1-f0-f2))*10;
+  const hist=document.getElementById("hist"), h=hist.getContext("2d");
+  h.clearRect(0,0,720,260);
+  const maxF=Math.max(...freq,1);
+  freq.forEach((f,i)=>{const bh=f/maxF*180; h.fillStyle="#7ec8d4"; h.fillRect(60+i*120,220-bh,90,bh); h.fillStyle="#1c2430"; h.fillText(String(f),90+i*120,214-bh); h.fillText(lows[i]+"–"+(lows[i]+10),70+i*120,242);});
+  h.fillText("Histogram", 16, 20);
+  const og=document.getElementById("ogive"), o=og.getContext("2d");
+  o.clearRect(0,0,720,260);
+  o.strokeStyle="#0f4c5c"; o.beginPath();
+  cf.forEach((c,i)=>{const x=80+i*120, y=220-c/n*180; if(i===0) o.moveTo(x,y); else o.lineTo(x,y); o.fillStyle="#c45c26"; o.fillRect(x-3,y-3,6,6);});
+  o.stroke(); o.fillStyle="#1c2430"; o.fillText("Less-than ogive (cumulative frequency)", 16, 20);
+  document.getElementById("out").textContent=`n = ${n}. Mean = ${mean.toFixed(2)}. Median = ${median.toFixed(2)}. Mode = ${mode.toFixed(2)}. Empirical check: 3 median = ${(3*median).toFixed(2)}, mode + 2 mean = ${(mode+2*mean).toFixed(2)}.`;
+}
+renderTable(); draw();
+</script></body></html>

@@ -208,6 +208,118 @@ def check_physics_num(cid, n):
             fail(f"{cid} {nid}: section mismatch")
         else:
             ok(f"{cid} {nid}: section formula OK")
+    elif t == "trig_sides":
+        hyp = math.hypot(n["opp"], n["adj"])
+        if not almost(hyp, n["hyp"]) or not almost(n["opp"] / n["hyp"], n["sin"]) or not almost(n["adj"] / n["hyp"], n["cos"]) or not almost(n["opp"] / n["adj"], n["tan"]):
+            fail(f"{cid} {nid}: trig sides mismatch")
+        else:
+            ok(f"{cid} {nid}: trig ratios OK")
+    elif t == "trig_value":
+        values = {"sin30+cos60": 1, "tan45": 1}
+        if not almost(values[n["expr"]], n["value"]):
+            fail(f"{cid} {nid}: trig value mismatch")
+        else:
+            ok(f"{cid} {nid}: trig value OK")
+    elif t == "trig_from_sin":
+        cos = math.sqrt(1 - n["sin"] ** 2)
+        if not almost(cos, n["cos"]):
+            fail(f"{cid} {nid}: cosine from sine mismatch")
+        else:
+            ok(f"{cid} {nid}: identity cosine OK")
+    elif t == "elevation":
+        height = n["distance"] * math.tan(math.radians(n["angle"]))
+        if not almost(height, n["height"], 1e-6):
+            fail(f"{cid} {nid}: elevation height {height} != {n['height']}")
+        else:
+            ok(f"{cid} {nid}: elevation OK")
+    elif t == "tangent_length":
+        length = math.sqrt(n["op"] ** 2 - n["r"] ** 2)
+        if not almost(length, n["length"]):
+            fail(f"{cid} {nid}: tangent length mismatch")
+        else:
+            ok(f"{cid} {nid}: tangent length OK")
+    elif t == "equal_tangents":
+        if not almost(n["pa"], n["pb"]):
+            fail(f"{cid} {nid}: tangents not equal")
+        else:
+            ok(f"{cid} {nid}: equal tangents OK")
+    elif t == "sector":
+        pi = 22 / 7
+        arc = (n["theta"] / 360) * 2 * pi * n["r"]
+        area = (n["theta"] / 360) * pi * n["r"] ** 2
+        if not almost(arc, n["arc"], 1e-6) or not almost(area, n["area"], 1e-6):
+            fail(f"{cid} {nid}: sector mismatch arc={arc} area={area}")
+        else:
+            ok(f"{cid} {nid}: sector OK")
+    elif t == "segment":
+        pi = 22 / 7
+        sector = (n["theta"] / 360) * pi * n["r"] ** 2
+        tri = 0.5 * n["r"] ** 2 * math.sin(math.radians(n["theta"]))
+        if not almost(sector - tri, n["area"], 1e-6):
+            fail(f"{cid} {nid}: segment mismatch")
+        else:
+            ok(f"{cid} {nid}: segment OK")
+    elif t == "cylinder_volume":
+        vol = (22 / 7) * n["r"] ** 2 * n["h"]
+        if not almost(vol, n["volume"], 1e-6):
+            fail(f"{cid} {nid}: cylinder volume mismatch")
+        else:
+            ok(f"{cid} {nid}: cylinder volume OK")
+    elif t == "cyl_hemi_surface":
+        pi = 22 / 7
+        area = 2 * pi * n["r"] * n["h"] + 2 * pi * n["r"] ** 2 + pi * n["r"] ** 2
+        if not almost(area, n["area"], 1e-6):
+            fail(f"{cid} {nid}: combined surface mismatch")
+        else:
+            ok(f"{cid} {nid}: combined surface OK")
+    elif t == "cyl_hemi_volume":
+        pi = 22 / 7
+        vol = pi * n["r"] ** 2 * n["h"] + (2 / 3) * pi * n["r"] ** 3
+        if not almost(vol, n["volume"], 1e-6):
+            fail(f"{cid} {nid}: combined volume mismatch")
+        else:
+            ok(f"{cid} {nid}: combined volume OK")
+    elif t == "stats_mean":
+        mean = sum(f * x for f, x in zip(n["freq"], n["marks"])) / sum(n["freq"])
+        if not almost(mean, n["mean"]):
+            fail(f"{cid} {nid}: mean mismatch")
+        else:
+            ok(f"{cid} {nid}: mean OK")
+    elif t == "stats_median":
+        freq, lows, h = n["freq"], n["lows"], n["h"]
+        total = sum(freq)
+        cf = []
+        run = 0
+        for f in freq:
+            run += f
+            cf.append(run)
+        idx = next(i for i, c in enumerate(cf) if c >= total / 2)
+        prev = 0 if idx == 0 else cf[idx - 1]
+        median = lows[idx] + ((total / 2 - prev) / freq[idx]) * h
+        if not almost(median, n["median"]):
+            fail(f"{cid} {nid}: median mismatch")
+        else:
+            ok(f"{cid} {nid}: median OK")
+    elif t == "stats_mode":
+        freq, lows, h = n["freq"], n["lows"], n["h"]
+        idx = freq.index(max(freq))
+        f0 = freq[idx - 1] if idx else 0
+        f2 = freq[idx + 1] if idx + 1 < len(freq) else 0
+        mode = lows[idx] + ((freq[idx] - f0) / (2 * freq[idx] - f0 - f2)) * h
+        if not almost(mode, n["mode"]):
+            fail(f"{cid} {nid}: mode mismatch")
+        else:
+            ok(f"{cid} {nid}: mode OK")
+    elif t == "probability":
+        if not almost(n["favourable"] / n["total"], n["p"]):
+            fail(f"{cid} {nid}: probability mismatch")
+        else:
+            ok(f"{cid} {nid}: probability OK")
+    elif t == "complement":
+        if not almost(1 - n["p"], n["pc"]):
+            fail(f"{cid} {nid}: complement mismatch")
+        else:
+            ok(f"{cid} {nid}: complement OK")
     elif t == "direction":
         if n.get("value") not in {"north", "south", "east", "west"}:
             fail(f"{cid} {nid}: direction value missing")

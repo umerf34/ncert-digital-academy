@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probability lab</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}
+button,select{font:inherit;margin:4px 6px 4px 0;padding:6px 10px}
+.card{background:#fff;border:1px solid #d9d0c1;border-radius:12px;padding:12px;margin-top:12px;max-width:720px}
+</style></head>
+<body>
+<h1>Coins, dice and cards</h1>
+<p>Choose an experiment and run trials. The live frequency is compared with the theoretical probability.</p>
+<label>Experiment
+<select id="exp">
+  <option value="coin">Fair coin: P(heads) = 1/2</option>
+  <option value="die">Fair die: P(even) = 1/2</option>
+  <option value="card">52 cards: P(ace) = 1/13</option>
+</select></label>
+<button id="one" type="button">Run 1 trial</button>
+<button id="many" type="button">Run 100 trials</button>
+<button id="reset" type="button">Reset</button>
+<div class="card" id="out"></div>
+<script>
+let trials=0, hits=0;
+const theory={coin:0.5, die:0.5, card:1/13};
+function success(kind){
+  if(kind==="coin") return Math.random()<0.5;
+  if(kind==="die") return (1+Math.floor(Math.random()*6))%2===0;
+  return Math.floor(Math.random()*52)<4;
+}
+function show(){
+  const kind=document.getElementById("exp").value;
+  const freq=trials?hits/trials:0;
+  document.getElementById("out").innerHTML=`<p>Trials: ${trials}</p><p>Favourable outcomes: ${hits}</p><p>Live frequency: ${freq.toFixed(3)}</p><p>Theoretical probability: ${theory[kind].toFixed(3)}</p>`;
+}
+function run(n){const kind=document.getElementById("exp").value; for(let i=0;i<n;i++){trials++; if(success(kind)) hits++;} show();}
+document.getElementById("one").onclick=()=>run(1);
+document.getElementById("many").onclick=()=>run(100);
+document.getElementById("reset").onclick=()=>{trials=0; hits=0; show();};
+document.getElementById("exp").onchange=()=>{trials=0; hits=0; show();};
+show();
+</script></body></html>

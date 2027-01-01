@@ -35,6 +35,9 @@ jobs:
           python3 scripts/fill_questions_batch2.py
           python3 scripts/build_batch3.py
           python3 scripts/build_batch3_rest.py
+          python3 scripts/restore_batch3_worksheets.py
+          python3 scripts/build_batch4.py
+          python3 scripts/build_batch4_rest.py
           python3 scripts/apply_latex.py
           python3 scripts/generate_pdfs.py
 

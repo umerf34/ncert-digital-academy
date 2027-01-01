@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trigonometry explorer</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}
+label{display:flex;gap:8px;align-items:center;font-weight:600}
+input[type=range]{width:min(280px,70vw)}
+canvas{display:block;width:100%;max-width:720px;height:auto;background:#fff;border:1px solid #d9d0c1;border-radius:12px;margin-top:12px}
+.card{background:#fff;border:1px solid #d9d0c1;border-radius:12px;padding:12px;margin-top:12px;max-width:720px}
+</style></head>
+<body>
+<h1>Right triangle and unit circle</h1>
+<p>Move the angle. The ratios depend only on the angle, and sin²θ + cos²θ stays 1.</p>
+<label>Angle θ <input id="ang" type="range" min="1" max="89" value="30"><output id="angv">30°</output></label>
+<canvas id="cv" width="720" height="380"></canvas>
+<div class="card" id="out"></div>
+<script>
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+function draw(){
+  const deg=Number(document.getElementById("ang").value);
+  document.getElementById("angv").value=deg+"°";
+  const th=deg*Math.PI/180;
+  const s=Math.sin(th), c=Math.cos(th), t=Math.tan(th);
+  ctx.clearRect(0,0,720,380);
+  // right triangle
+  const O={x:40,y:320}, A={x:280,y:320}, B={x:280,y:320-240*Math.tan(Math.min(th,1.2))};
+  const scale=Math.min(1, 240/(240*Math.tan(th)||1));
+  const top={x:40+240*scale, y:320-240*Math.tan(th)*scale};
+  const foot={x:top.x, y:320};
+  ctx.strokeStyle="#0f4c5c"; ctx.lineWidth=2;
+  ctx.beginPath(); ctx.moveTo(O.x,O.y); ctx.lineTo(foot.x,foot.y); ctx.lineTo(top.x,top.y); ctx.closePath(); ctx.stroke();
+  ctx.fillStyle="#1c2430"; ctx.font="16px sans-serif";
+  ctx.fillText("θ", O.x+28, O.y-8);
+  ctx.fillText("adjacent", (O.x+foot.x)/2-30, O.y+18);
+  ctx.fillText("opposite", foot.x+8, (foot.y+top.y)/2);
+  // unit circle
+  const cx=540, cy=190, R=120;
+  ctx.strokeStyle="#99a"; ctx.beginPath(); ctx.arc(cx,cy,R,0,Math.PI*2); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(cx-140,cy); ctx.lineTo(cx+140,cy); ctx.moveTo(cx,cy-140); ctx.lineTo(cx,cy+140); ctx.stroke();
+  const px=cx+R*c, py=cy-R*s;
+  ctx.strokeStyle="#c45c26"; ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(px,py); ctx.stroke();
+  ctx.strokeStyle="#1d6fd8"; ctx.beginPath(); ctx.moveTo(px,cy); ctx.lineTo(px,py); ctx.stroke();
+  ctx.fillStyle="#c45c26"; ctx.beginPath(); ctx.arc(px,py,5,0,7); ctx.fill();
+  ctx.fillStyle="#1c2430"; ctx.fillText("unit circle", cx-36, 28);
+  const id=s*s+c*c;
+  document.getElementById("out").innerHTML=
+    `<p>sin ${deg}° = ${s.toFixed(4)}</p>
+     <p>cos ${deg}° = ${c.toFixed(4)}</p>
+     <p>tan ${deg}° = ${t.toFixed(4)}</p>
+     <p>cosec = ${(1/s).toFixed(4)}, sec = ${(1/c).toFixed(4)}, cot = ${(1/t).toFixed(4)}</p>
+     <p>Check: sin²θ + cos²θ = ${id.toFixed(6)}</p>
+     <p>1 + tan²θ = ${(1+t*t).toFixed(4)}, sec²θ = ${(1/(c*c)).toFixed(4)}</p>`;
+}
+document.getElementById("ang").oninput=draw; draw();
+</script></body></html>

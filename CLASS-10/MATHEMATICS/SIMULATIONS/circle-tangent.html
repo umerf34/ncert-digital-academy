@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circle tangent explorer</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}
+canvas{display:block;width:100%;max-width:720px;height:auto;background:#fff;border:1px solid #d9d0c1;border-radius:12px;touch-action:none}
+</style></head>
+<body>
+<h1>Tangents from an external point</h1>
+<p>Drag P. The two tangents from P are equal, and each radius is perpendicular to the tangent at the point of contact.</p>
+<canvas id="cv" width="720" height="420"></canvas>
+<p id="out"></p>
+<script>
+const O={x:300,y:220}, R=90;
+let P={x:560,y:220};
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+function contacts(){
+  const dx=P.x-O.x, dy=P.y-O.y, d=Math.hypot(dx,dy);
+  const L=Math.sqrt(Math.max(d*d-R*R,0));
+  const a=Math.atan2(dy,dx), b=Math.acos(Math.min(1,R/d));
+  return {
+    d, L,
+    A:{x:O.x+R*Math.cos(a+b), y:O.y+R*Math.sin(a+b)},
+    B:{x:O.x+R*Math.cos(a-b), y:O.y+R*Math.sin(a-b)}
+  };
+}
+function draw(){
+  const c=contacts();
+  ctx.clearRect(0,0,720,420);
+  ctx.strokeStyle="#0f4c5c"; ctx.lineWidth=2;
+  ctx.beginPath(); ctx.arc(O.x,O.y,R,0,7); ctx.stroke();
+  ctx.strokeStyle="#c45c26";
+  ctx.beginPath(); ctx.moveTo(P.x,P.y); ctx.lineTo(c.A.x,c.A.y); ctx.moveTo(P.x,P.y); ctx.lineTo(c.B.x,c.B.y); ctx.stroke();
+  ctx.strokeStyle="#1d6fd8";
+  ctx.beginPath(); ctx.moveTo(O.x,O.y); ctx.lineTo(c.A.x,c.A.y); ctx.moveTo(O.x,O.y); ctx.lineTo(c.B.x,c.B.y); ctx.stroke();
+  ctx.fillStyle="#1c2430"; ctx.font="16px sans-serif";
+  ctx.fillText("O", O.x-16, O.y-8); ctx.fillText("P", P.x+8, P.y-8);
+  ctx.fillText("A", c.A.x+6, c.A.y-6); ctx.fillText("B", c.B.x+6, c.B.y+16);
+  const pa=Math.hypot(P.x-c.A.x,P.y-c.A.y), pb=Math.hypot(P.x-c.B.x,P.y-c.B.y);
+  document.getElementById("out").textContent=`OP = ${c.d.toFixed(1)}, radius = ${R}. PA = ${pa.toFixed(1)}, PB = ${pb.toFixed(1)}. Check: OP² = r² + PA² → ${(R*R+pa*pa).toFixed(0)} and OP² = ${(c.d*c.d).toFixed(0)}.`;
+}
+function move(ev){
+  const r=cv.getBoundingClientRect();
+  const x=(ev.clientX-r.left)*(cv.width/r.width), y=(ev.clientY-r.top)*(cv.height/r.height);
+  if(Math.hypot(x-O.x,y-O.y)>R+18){ P={x,y}; draw(); }
+}
+cv.addEventListener("pointerdown", ev=>{cv.setPointerCapture(ev.pointerId); move(ev);});
+cv.addEventListener("pointermove", ev=>{if(ev.buttons) move(ev);});
+draw();
+</script></body></html>

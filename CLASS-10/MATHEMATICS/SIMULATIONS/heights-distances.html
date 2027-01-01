@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heights and distances</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}
+label{display:flex;gap:8px;align-items:center;margin:6px 0;font-weight:600}
+input[type=range]{width:min(260px,65vw)}
+canvas{display:block;width:100%;max-width:720px;height:auto;background:#fff;border:1px solid #d9d0c1;border-radius:12px;margin-top:12px}
+</style></head>
+<body>
+<h1>Angle of elevation</h1>
+<p>CBSE 2026-27 uses angles of 30°, 45° and 60°, and at most two right triangles. This model uses one observer and one tower.</p>
+<label>Angle <select id="ang"><option>30</option><option selected>45</option><option>60</option></select> degrees</label>
+<label>Distance from tower <input id="dist" type="range" min="10" max="60" value="20"><output id="dv">20 m</output></label>
+<canvas id="cv" width="720" height="380"></canvas>
+<p id="out"></p>
+<script>
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+function draw(){
+  const deg=Number(document.getElementById("ang").value);
+  const d=Number(document.getElementById("dist").value);
+  document.getElementById("dv").value=d+" m";
+  const h=d*Math.tan(deg*Math.PI/180);
+  ctx.clearRect(0,0,720,380);
+  const ground=320, left=80, towerX=560;
+  const scale=Math.min(7, 240/Math.max(h,1));
+  const top=ground-h*scale;
+  ctx.strokeStyle="#99a"; ctx.beginPath(); ctx.moveTo(40,ground); ctx.lineTo(680,ground); ctx.stroke();
+  ctx.fillStyle="#0f4c5c"; ctx.fillRect(towerX-12, top, 24, ground-top);
+  ctx.strokeStyle="#c45c26"; ctx.beginPath(); ctx.moveTo(left, ground-18); ctx.lineTo(towerX, top); ctx.stroke();
+  ctx.strokeStyle="#1d6fd8"; ctx.setLineDash([5,4]); ctx.beginPath(); ctx.moveTo(left, ground-18); ctx.lineTo(towerX, ground-18); ctx.stroke(); ctx.setLineDash([]);
+  ctx.fillStyle="#1c2430"; ctx.font="16px sans-serif";
+  ctx.fillText("observer", left-20, ground+20);
+  ctx.fillText(deg+"°", left+16, ground-28);
+  ctx.fillText("tower", towerX-18, top-8);
+  const exact = deg===45 ? d.toFixed(2)+" m" : deg===30 ? (d/Math.sqrt(3)).toFixed(2)+" m" : (d*Math.sqrt(3)).toFixed(2)+" m";
+  document.getElementById("out").textContent=`tan ${deg}° = height / ${d} m. Height = ${exact}.`;
+}
+document.getElementById("ang").onchange=draw;
+document.getElementById("dist").oninput=draw;
+draw();
+</script></body></html>

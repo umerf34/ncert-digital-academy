@@ -1,0 +1,1029 @@
+{
+  "id": "C10-MATH-CH12",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Surface Areas and Volumes",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 12,
+  "objectives": [
+    "Identify the component solids.",
+    "Find exposed surface area.",
+    "Find volume and capacity."
+  ],
+  "prerequisites": [
+    "Surface area and volume of a cylinder, cone, sphere and hemisphere.",
+    "Unit conversion."
+  ],
+  "definitions": [
+    {
+      "term": "Combined solid",
+      "meaning": "An object formed by joining two or more basic solids."
+    },
+    {
+      "term": "Capacity",
+      "meaning": "The volume a container can hold."
+    }
+  ],
+  "applications": [
+    "A capsule or a circus tent can be modelled as a cylinder joined to a hemisphere or a cone."
+  ],
+  "activity": {
+    "title": "Change the radius",
+    "steps": [
+      "Open the combined-solid model.",
+      "Set r = 7 cm and h = 10 cm.",
+      "Check that the exposed surface is 902 cm²."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What is the volume of a cylinder with r = 7 cm and h = 10 cm?",
+      "a": "1540 cm³"
+    }
+  ],
+  "learn_html": "<p>A combined solid is made by joining simpler solids. Its volume is the sum of the component volumes. Its exposed surface leaves out the faces that are joined and hidden.</p>\n<div class='formula'>\\[V_{\\text{cylinder}}=\\pi r^{2}h\\]</div>\n<div class='formula'>\\[V_{\\text{cone}}=\\frac{1}{3}\\pi r^{2}h\\]</div>\n<div class='formula'>\\[V_{\\text{hemisphere}}=\\frac{2}{3}\\pi r^{3}\\]</div>\n<div class='formula'>\\[1\\,\\mathrm{m}^{3}=1000\\,\\mathrm{L}\\]</div>\n<div class='formula'>\\[1\\,\\mathrm{L}=1000\\,\\mathrm{cm}^{3}\\]</div>\n<p>CBSE 2026-27 covers combinations of any two of a cuboid, sphere, hemisphere, right circular cylinder and right circular cone. The solid model joins a cylinder and a hemisphere.</p>",
+  "formulas": [
+    {
+      "name": "Cylinder volume",
+      "expr": "πr²h",
+      "latex": "V=\\pi r^{2}h"
+    },
+    {
+      "name": "Cone volume",
+      "expr": "(1/3)πr²h",
+      "latex": "V=\\frac{1}{3}\\pi r^{2}h"
+    },
+    {
+      "name": "Hemisphere volume",
+      "expr": "(2/3)πr³",
+      "latex": "V=\\frac{2}{3}\\pi r^{3}"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "SV-SE-1",
+      "q": "Find the volume of a cylinder of radius 7 cm and height 10 cm. Use π = 22/7.",
+      "steps": [
+        "V = πr²h = (22/7) × 49 × 10.",
+        "V = 1540 cm³."
+      ],
+      "aligned": [
+        "V=\\pi r^{2}h=\\frac{22}{7}\\times 49\\times 10=1540\\,\\mathrm{cm}^{3}"
+      ],
+      "answer": "1540 cm³",
+      "check": {
+        "type": "cylinder_volume",
+        "r": 7,
+        "h": 10,
+        "volume": 1540
+      }
+    },
+    {
+      "id": "SV-SE-2",
+      "q": "A cylinder of radius 7 cm and height 10 cm has a hemisphere of the same radius on top. Find the exposed surface area. Use π = 22/7.",
+      "steps": [
+        "CSA of cylinder = 2πrh = 440 cm².",
+        "Curved surface of hemisphere = 2πr² = 308 cm².",
+        "Base of cylinder = πr² = 154 cm².",
+        "Exposed area = 440 + 308 + 154 = 902 cm²."
+      ],
+      "aligned": [
+        "2\\pi rh=440",
+        "2\\pi r^{2}=308",
+        "\\pi r^{2}=154",
+        "440+308+154=902\\,\\mathrm{cm}^{2}"
+      ],
+      "answer": "902 cm²",
+      "check": {
+        "type": "cyl_hemi_surface",
+        "r": 7,
+        "h": 10,
+        "area": 902
+      }
+    },
+    {
+      "id": "SV-SE-3",
+      "q": "Find the volume of the same combined solid. Use π = 22/7.",
+      "steps": [
+        "Cylinder volume = 1540 cm³.",
+        "Hemisphere volume = (2/3)πr³ = 2156/3 cm³.",
+        "Total = 1540 + 2156/3 = 6776/3 cm³."
+      ],
+      "aligned": [
+        "V=1540+\\frac{2156}{3}=\\frac{6776}{3}\\,\\mathrm{cm}^{3}"
+      ],
+      "answer": "6776/3 cm³",
+      "check": {
+        "type": "cyl_hemi_volume",
+        "r": 7,
+        "h": 10,
+        "volume": 2258.6666666666665
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "SV1",
+      "type": "cylinder_volume",
+      "r": 7,
+      "h": 14,
+      "volume": 2156
+    },
+    {
+      "id": "SV2",
+      "type": "cyl_hemi_surface",
+      "r": 7,
+      "h": 10,
+      "area": 902
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Volume of a cylinder is",
+      "options": [
+        "πr²h",
+        "2πrh",
+        "πr²",
+        "(1/3)πr²h"
+      ],
+      "answer": 0,
+      "explanation": "Base area times height."
+    },
+    {
+      "q": "Curved surface area of a cylinder is",
+      "options": [
+        "2πrh",
+        "πr²h",
+        "2πr²",
+        "πrl"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Volume of a cone is",
+      "options": [
+        "(1/3)πr²h",
+        "πr²h",
+        "2πrh",
+        "(2/3)πr³"
+      ],
+      "answer": 0,
+      "explanation": "One third of the cylinder."
+    },
+    {
+      "q": "Volume of a sphere is",
+      "options": [
+        "(4/3)πr³",
+        "(2/3)πr³",
+        "4πr²",
+        "πr²h"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Volume of a hemisphere is",
+      "options": [
+        "(2/3)πr³",
+        "(4/3)πr³",
+        "2πr²",
+        "πr³"
+      ],
+      "answer": 0,
+      "explanation": "Half the sphere."
+    },
+    {
+      "q": "Curved surface of a hemisphere is",
+      "options": [
+        "2πr²",
+        "3πr²",
+        "4πr²",
+        "πr²"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Total surface of a hemisphere is",
+      "options": [
+        "3πr²",
+        "2πr²",
+        "4πr²",
+        "πr²"
+      ],
+      "answer": 0,
+      "explanation": "Curved plus the flat circle."
+    },
+    {
+      "q": "Volume of a combined solid is",
+      "options": [
+        "the sum of the component volumes",
+        "the difference of areas",
+        "always πr²",
+        "the HCF of the radii"
+      ],
+      "answer": 0,
+      "explanation": "Volumes add."
+    },
+    {
+      "q": "Joined faces are",
+      "options": [
+        "left out of the exposed surface",
+        "counted twice",
+        "always the answer",
+        "volumes"
+      ],
+      "answer": 0,
+      "explanation": "They are hidden."
+    },
+    {
+      "q": "1 m³ equals",
+      "options": [
+        "1000 L",
+        "100 L",
+        "10 L",
+        "1 L"
+      ],
+      "answer": 0,
+      "explanation": "Capacity conversion."
+    },
+    {
+      "q": "1 L equals",
+      "options": [
+        "1000 cm³",
+        "100 cm³",
+        "1 cm³",
+        "10 cm³"
+      ],
+      "answer": 0,
+      "explanation": "Capacity conversion."
+    },
+    {
+      "q": "CBSE 2026-27 combinations use any two of",
+      "options": [
+        "cuboid, sphere, hemisphere, cylinder and cone",
+        "only cubes",
+        "only prisms of any kind",
+        "only circles"
+      ],
+      "answer": 0,
+      "explanation": "Syllabus."
+    },
+    {
+      "q": "Cylinder r = 7 cm, h = 10 cm, volume with π = 22/7 is",
+      "options": [
+        "1540 cm³",
+        "440 cm³",
+        "154 cm³",
+        "770 cm³"
+      ],
+      "answer": 0,
+      "explanation": "22/7 × 49 × 10 = 1540."
+    },
+    {
+      "q": "Cone r = 7 cm, h = 24 cm, volume is",
+      "options": [
+        "1232 cm³",
+        "3696 cm³",
+        "1540 cm³",
+        "616 cm³"
+      ],
+      "answer": 0,
+      "explanation": "(1/3) × 22/7 × 49 × 24 = 1232."
+    },
+    {
+      "q": "A cylinder r = 7 cm, h = 10 cm with a hemisphere on top has exposed surface",
+      "options": [
+        "902 cm²",
+        "1540 cm²",
+        "440 cm²",
+        "308 cm²"
+      ],
+      "answer": 0,
+      "explanation": "440 + 308 + 154 = 902."
+    },
+    {
+      "q": "The volume of that combined solid is",
+      "options": [
+        "6776/3 cm³",
+        "1540 cm³",
+        "902 cm³",
+        "2156 cm³"
+      ],
+      "answer": 0,
+      "explanation": "1540 + 2156/3 = 6776/3."
+    },
+    {
+      "q": "CSA of that cylinder is",
+      "options": [
+        "440 cm²",
+        "154 cm²",
+        "308 cm²",
+        "902 cm²"
+      ],
+      "answer": 0,
+      "explanation": "2 × 22/7 × 7 × 10 = 440."
+    },
+    {
+      "q": "Curved surface of a hemisphere of radius 7 cm is",
+      "options": [
+        "308 cm²",
+        "154 cm²",
+        "616 cm²",
+        "440 cm²"
+      ],
+      "answer": 0,
+      "explanation": "2 × 22/7 × 49 = 308."
+    },
+    {
+      "q": "Capacity is",
+      "options": [
+        "the volume a container can hold",
+        "the outer paint area",
+        "the radius",
+        "the height only"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Surface area is measured in",
+      "options": [
+        "square units",
+        "cubic units",
+        "litres only",
+        "degrees"
+      ],
+      "answer": 0,
+      "explanation": "Area."
+    },
+    {
+      "q": "Volume is measured in",
+      "options": [
+        "cubic units",
+        "square units",
+        "metres only",
+        "degrees"
+      ],
+      "answer": 0,
+      "explanation": "Volume."
+    },
+    {
+      "q": "A cuboid volume is",
+      "options": [
+        "length × breadth × height",
+        "2(lb + bh + hl)",
+        "πr²h",
+        "4πr²"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "When a cone is placed on a cylinder of the same radius, the joined circles are",
+      "options": [
+        "not part of the exposed surface",
+        "counted twice",
+        "the volume",
+        "tangents"
+      ],
+      "answer": 0,
+      "explanation": "Hidden faces."
+    },
+    {
+      "q": "Slant height of a cone is",
+      "options": [
+        "√(r² + h²)",
+        "r + h",
+        "r h",
+        "2r"
+      ],
+      "answer": 0,
+      "explanation": "Pythagoras."
+    },
+    {
+      "q": "CSA of a cone is",
+      "options": [
+        "πrl",
+        "πr²h",
+        "2πrh",
+        "(1/3)πr²h"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Sphere surface area is",
+      "options": [
+        "4πr²",
+        "2πr²",
+        "πr²",
+        "(4/3)πr³"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "If dimensions are in cm, volume is in",
+      "options": [
+        "cm³",
+        "cm²",
+        "cm",
+        "litres only"
+      ],
+      "answer": 0,
+      "explanation": "Cubic units."
+    },
+    {
+      "q": "A vessel question usually asks for",
+      "options": [
+        "capacity or volume",
+        "only an angle",
+        "HCF",
+        "probability"
+      ],
+      "answer": 0,
+      "explanation": "Mensuration."
+    },
+    {
+      "q": "Paint on the outside of a solid uses",
+      "options": [
+        "exposed surface area",
+        "volume",
+        "capacity only",
+        "mass only"
+      ],
+      "answer": 0,
+      "explanation": "Surface."
+    },
+    {
+      "q": "Two hemispheres joined on their flat faces make a",
+      "options": [
+        "sphere",
+        "cylinder",
+        "cone",
+        "cube"
+      ],
+      "answer": 0,
+      "explanation": "The flat faces disappear."
+    },
+    {
+      "q": "The radius must be the same when a hemisphere sits exactly on a cylinder",
+      "options": [
+        "if the question says the hemisphere covers the top",
+        "never",
+        "only for cubes",
+        "only in statistics"
+      ],
+      "answer": 0,
+      "explanation": "Matching bases."
+    },
+    {
+      "q": "After finding a volume in cm³, litres are found by",
+      "options": [
+        "dividing by 1000",
+        "multiplying by 1000",
+        "adding 1000",
+        "squaring"
+      ],
+      "answer": 0,
+      "explanation": "1000 cm³ = 1 L."
+    }
+  ],
+  "test": [
+    {
+      "q": "Cylinder volume",
+      "options": [
+        "πr²h",
+        "2πrh",
+        "(1/3)πr²h",
+        "4πr²"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Cone volume",
+      "options": [
+        "(1/3)πr²h",
+        "πr²h",
+        "2πrh",
+        "πrl"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "Hemisphere volume",
+      "options": [
+        "(2/3)πr³",
+        "(4/3)πr³",
+        "2πr²",
+        "πr³"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "1 m³ =",
+      "options": [
+        "1000 L",
+        "100 L",
+        "10 L",
+        "1 L"
+      ],
+      "answer": 0,
+      "explanation": "Conversion."
+    },
+    {
+      "q": "Cylinder r=7, h=10, volume",
+      "options": [
+        "1540 cm³",
+        "440",
+        "154",
+        "770"
+      ],
+      "answer": 0,
+      "explanation": "1540."
+    },
+    {
+      "q": "Cone r=7, h=24, volume",
+      "options": [
+        "1232 cm³",
+        "3696",
+        "1540",
+        "616"
+      ],
+      "answer": 0,
+      "explanation": "1232."
+    },
+    {
+      "q": "Combined exposed surface of the worked solid",
+      "options": [
+        "902 cm²",
+        "1540",
+        "440",
+        "308"
+      ],
+      "answer": 0,
+      "explanation": "902."
+    },
+    {
+      "q": "Joined faces are",
+      "options": [
+        "excluded from exposed area",
+        "counted twice",
+        "volumes",
+        "angles"
+      ],
+      "answer": 0,
+      "explanation": "Hidden."
+    },
+    {
+      "q": "1 L =",
+      "options": [
+        "1000 cm³",
+        "100 cm³",
+        "10 cm³",
+        "1 cm³"
+      ],
+      "answer": 0,
+      "explanation": "Conversion."
+    },
+    {
+      "q": "Hemisphere curved surface",
+      "options": [
+        "2πr²",
+        "3πr²",
+        "4πr²",
+        "πr²"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "Volume of a cylinder is",
+          "options": [
+            "πr²h",
+            "2πrh",
+            "πr²",
+            "(1/3)πr²h"
+          ],
+          "answer": 0,
+          "explanation": "Base area times height."
+        },
+        {
+          "q": "Curved surface area of a cylinder is",
+          "options": [
+            "2πrh",
+            "πr²h",
+            "2πr²",
+            "πrl"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        },
+        {
+          "q": "Volume of a cone is",
+          "options": [
+            "(1/3)πr²h",
+            "πr²h",
+            "2πrh",
+            "(2/3)πr³"
+          ],
+          "answer": 0,
+          "explanation": "One third of the cylinder."
+        },
+        {
+          "q": "Volume of a sphere is",
+          "options": [
+            "(4/3)πr³",
+            "(2/3)πr³",
+            "4πr²",
+            "πr²h"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        },
+        {
+          "q": "Volume of a hemisphere is",
+          "options": [
+            "(2/3)πr³",
+            "(4/3)πr³",
+            "2πr²",
+            "πr³"
+          ],
+          "answer": 0,
+          "explanation": "Half the sphere."
+        },
+        {
+          "q": "Curved surface of a hemisphere is",
+          "options": [
+            "2πr²",
+            "3πr²",
+            "4πr²",
+            "πr²"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        }
+      ],
+      "fill": [
+        "Volume of a cylinder is ___.",
+        "1 L = ___ cm³.",
+        "Cylinder r = 7 cm, h = 10 cm has volume ___ cm³."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the volume of a cylinder of radius 7 cm and height 10 cm. Use π = 22/7."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "A cylinder of radius 7 cm and height 10 cm has a hemisphere of the same radius on top. Find the exposed surface area. Use π = 22/7."
+      ],
+      "application": [
+        "A capsule or a circus tent can be modelled as a cylinder joined to a hemisphere or a cone."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "Total surface of a hemisphere is",
+          "options": [
+            "3πr²",
+            "2πr²",
+            "4πr²",
+            "πr²"
+          ],
+          "answer": 0,
+          "explanation": "Curved plus the flat circle."
+        },
+        {
+          "q": "Volume of a combined solid is",
+          "options": [
+            "the sum of the component volumes",
+            "the difference of areas",
+            "always πr²",
+            "the HCF of the radii"
+          ],
+          "answer": 0,
+          "explanation": "Volumes add."
+        },
+        {
+          "q": "Joined faces are",
+          "options": [
+            "left out of the exposed surface",
+            "counted twice",
+            "always the answer",
+            "volumes"
+          ],
+          "answer": 0,
+          "explanation": "They are hidden."
+        },
+        {
+          "q": "1 m³ equals",
+          "options": [
+            "1000 L",
+            "100 L",
+            "10 L",
+            "1 L"
+          ],
+          "answer": 0,
+          "explanation": "Capacity conversion."
+        },
+        {
+          "q": "1 L equals",
+          "options": [
+            "1000 cm³",
+            "100 cm³",
+            "1 cm³",
+            "10 cm³"
+          ],
+          "answer": 0,
+          "explanation": "Capacity conversion."
+        },
+        {
+          "q": "CBSE 2026-27 combinations use any two of",
+          "options": [
+            "cuboid, sphere, hemisphere, cylinder and cone",
+            "only cubes",
+            "only prisms of any kind",
+            "only circles"
+          ],
+          "answer": 0,
+          "explanation": "Syllabus."
+        }
+      ],
+      "fill": [
+        "Volume of a cylinder is ___.",
+        "1 L = ___ cm³.",
+        "Cylinder r = 7 cm, h = 10 cm has volume ___ cm³."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the volume of a cylinder of radius 7 cm and height 10 cm. Use π = 22/7."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "A cylinder of radius 7 cm and height 10 cm has a hemisphere of the same radius on top. Find the exposed surface area. Use π = 22/7."
+      ],
+      "application": [
+        "A capsule or a circus tent can be modelled as a cylinder joined to a hemisphere or a cone."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "Cylinder r = 7 cm, h = 10 cm, volume with π = 22/7 is",
+          "options": [
+            "1540 cm³",
+            "440 cm³",
+            "154 cm³",
+            "770 cm³"
+          ],
+          "answer": 0,
+          "explanation": "22/7 × 49 × 10 = 1540."
+        },
+        {
+          "q": "Cone r = 7 cm, h = 24 cm, volume is",
+          "options": [
+            "1232 cm³",
+            "3696 cm³",
+            "1540 cm³",
+            "616 cm³"
+          ],
+          "answer": 0,
+          "explanation": "(1/3) × 22/7 × 49 × 24 = 1232."
+        },
+        {
+          "q": "A cylinder r = 7 cm, h = 10 cm with a hemisphere on top has exposed surface",
+          "options": [
+            "902 cm²",
+            "1540 cm²",
+            "440 cm²",
+            "308 cm²"
+          ],
+          "answer": 0,
+          "explanation": "440 + 308 + 154 = 902."
+        },
+        {
+          "q": "The volume of that combined solid is",
+          "options": [
+            "6776/3 cm³",
+            "1540 cm³",
+            "902 cm³",
+            "2156 cm³"
+          ],
+          "answer": 0,
+          "explanation": "1540 + 2156/3 = 6776/3."
+        },
+        {
+          "q": "CSA of that cylinder is",
+          "options": [
+            "440 cm²",
+            "154 cm²",
+            "308 cm²",
+            "902 cm²"
+          ],
+          "answer": 0,
+          "explanation": "2 × 22/7 × 7 × 10 = 440."
+        },
+        {
+          "q": "Curved surface of a hemisphere of radius 7 cm is",
+          "options": [
+            "308 cm²",
+            "154 cm²",
+            "616 cm²",
+            "440 cm²"
+          ],
+          "answer": 0,
+          "explanation": "2 × 22/7 × 49 = 308."
+        }
+      ],
+      "fill": [
+        "Volume of a cylinder is ___.",
+        "1 L = ___ cm³.",
+        "Cylinder r = 7 cm, h = 10 cm has volume ___ cm³."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "Find the volume of a cylinder of radius 7 cm and height 10 cm. Use π = 22/7."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "A cylinder of radius 7 cm and height 10 cm has a hemisphere of the same radius on top. Find the exposed surface area. Use π = 22/7."
+      ],
+      "application": [
+        "A capsule or a circus tent can be modelled as a cylinder joined to a hemisphere or a cone."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Find the volume of a cylinder with r = 7 cm and h = 10 cm.",
+      "Find the exposed surface of that cylinder with a hemisphere on top.",
+      "Convert 1540 cm³ into litres."
+    ],
+    "extra": [
+      "Find the volume of a cone with r = 7 cm and h = 24 cm."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "πr²h",
+      "1000",
+      "1540"
+    ],
+    "intermediate": [
+      "πr²h",
+      "1000",
+      "1540"
+    ],
+    "advanced": [
+      "πr²h",
+      "1000",
+      "1540"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "Name the two solids",
+      "body": "The syllabus combinations use two of the listed solids."
+    },
+    {
+      "title": "Add the volumes",
+      "body": "Volume is not lost when solids are joined."
+    },
+    {
+      "title": "Drop the hidden faces",
+      "body": "Exposed area does not include the joined surfaces."
+    }
+  ],
+  "revision_points": [
+    "Volume of a combination is the sum of the volumes.",
+    "Exposed area leaves out joined faces.",
+    "1 m³ = 1000 L."
+  ],
+  "summary": [
+    "Combined solids use the formulae of the separate solids.",
+    "Surface and volume answer different questions."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Combo[Combined solid] --> Vol[Sum of volumes]\n  Combo --> Surf[Exposed surfaces]\n  Vol --> Cap[Capacity]",
+  "exam_points": [
+    "Volume of a combination is the sum of the volumes.",
+    "Exposed area leaves out joined faces.",
+    "1 m³ = 1000 L."
+  ]
+}

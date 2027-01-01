@@ -1,0 +1,1025 @@
+{
+  "id": "C10-MATH-CH14",
+  "class": 10,
+  "subject": "Mathematics",
+  "title": "Probability",
+  "ncert_book": "Mathematics — Textbook for Class X",
+  "ncert_chapter_no": 14,
+  "objectives": [
+    "Calculate classical probability.",
+    "Use complementary events.",
+    "Solve coin, die and card problems."
+  ],
+  "prerequisites": [
+    "Fractions.",
+    "Counting equally likely outcomes."
+  ],
+  "definitions": [
+    {
+      "term": "Elementary event",
+      "meaning": "An event with a single outcome."
+    },
+    {
+      "term": "Complementary event",
+      "meaning": "The event that a given event does not occur."
+    }
+  ],
+  "applications": [
+    "A game with a fair die uses equally likely outcomes.",
+    "A quality check can compare observed frequency with a theoretical probability."
+  ],
+  "activity": {
+    "title": "Run trials",
+    "steps": [
+      "Open the probability lab.",
+      "Choose the die.",
+      "Run 100 trials and compare the frequency with 1/2."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What is the probability of an ace?",
+      "a": "1/13"
+    }
+  ],
+  "learn_html": "<p>If outcomes are equally likely, the probability of an event is the number of favourable outcomes divided by the total number of outcomes.</p>\n<div class='formula'>\\[P(E)=\\frac{n(E)}{n(S)}\\]</div>\n<div class='formula'>\\[0\\le P(E)\\le 1\\]</div>\n<div class='formula'>\\[P(E)+P(\\bar{E})=1\\]</div>\n<p>An impossible event has probability 0. A sure event has probability 1. Coins, dice and a pack of 52 cards are the standard equally likely models. The probability lab compares live frequency with the theoretical value.</p>",
+  "formulas": [
+    {
+      "name": "Classical probability",
+      "expr": "favourable/total",
+      "latex": "P(E)=\\frac{n(E)}{n(S)}"
+    },
+    {
+      "name": "Complement",
+      "expr": "P(E)+P(not E)=1",
+      "latex": "P(E)+P(\\bar{E})=1"
+    }
+  ],
+  "solved_examples": [
+    {
+      "id": "PR-SE-1",
+      "q": "A fair die is thrown once. Find the probability of an even number.",
+      "steps": [
+        "Outcomes: 1, 2, 3, 4, 5, 6.",
+        "Even outcomes: 2, 4, 6.",
+        "P = 3/6 = 1/2."
+      ],
+      "aligned": [
+        "P(\\mathrm{even})=\\frac{3}{6}=\\frac{1}{2}"
+      ],
+      "answer": "1/2",
+      "check": {
+        "type": "probability",
+        "favourable": 3,
+        "total": 6,
+        "p": 0.5
+      }
+    },
+    {
+      "id": "PR-SE-2",
+      "q": "One card is drawn from a pack of 52. Find the probability that it is an ace.",
+      "steps": [
+        "There are 4 aces.",
+        "P = 4/52 = 1/13."
+      ],
+      "aligned": [
+        "P(\\mathrm{ace})=\\frac{4}{52}=\\frac{1}{13}"
+      ],
+      "answer": "1/13",
+      "check": {
+        "type": "probability",
+        "favourable": 4,
+        "total": 52,
+        "p": 0.07692307692307693
+      }
+    },
+    {
+      "id": "PR-SE-3",
+      "q": "Find the probability that the card is not an ace.",
+      "steps": [
+        "P(ace) = 1/13.",
+        "P(not ace) = 1 − 1/13 = 12/13."
+      ],
+      "aligned": [
+        "P(\\mathrm{not\\ ace})=1-\\frac{1}{13}=\\frac{12}{13}"
+      ],
+      "answer": "12/13",
+      "check": {
+        "type": "complement",
+        "p": 0.07692307692307693,
+        "pc": 0.9230769230769231
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "PR1",
+      "type": "probability",
+      "favourable": 1,
+      "total": 2,
+      "p": 0.5
+    },
+    {
+      "id": "PR2",
+      "type": "probability",
+      "favourable": 4,
+      "total": 52,
+      "p": 0.07692307692307693
+    },
+    {
+      "id": "PR3",
+      "type": "complement",
+      "p": 0.25,
+      "pc": 0.75
+    }
+  ],
+  "mcq": [
+    {
+      "q": "Classical probability of E is",
+      "options": [
+        "favourable outcomes / total outcomes",
+        "total / favourable",
+        "favourable + total",
+        "1 always"
+      ],
+      "answer": 0,
+      "explanation": "Equally likely outcomes."
+    },
+    {
+      "q": "P(E) always satisfies",
+      "options": [
+        "0 ≤ P(E) ≤ 1",
+        "P(E) > 1",
+        "P(E) < 0",
+        "P(E) = 2"
+      ],
+      "answer": 0,
+      "explanation": "Probability range."
+    },
+    {
+      "q": "P(E) + P(not E) equals",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "P(E)"
+      ],
+      "answer": 0,
+      "explanation": "Complement."
+    },
+    {
+      "q": "P(heads) for a fair coin is",
+      "options": [
+        "1/2",
+        "1",
+        "0",
+        "1/4"
+      ],
+      "answer": 0,
+      "explanation": "Two equally likely faces."
+    },
+    {
+      "q": "P(even number) on a fair die is",
+      "options": [
+        "1/2",
+        "1/6",
+        "1/3",
+        "2/3"
+      ],
+      "answer": 0,
+      "explanation": "2, 4, 6 out of 6."
+    },
+    {
+      "q": "P(ace) from 52 cards is",
+      "options": [
+        "1/13",
+        "1/52",
+        "4/13",
+        "1/4"
+      ],
+      "answer": 0,
+      "explanation": "4/52 = 1/13."
+    },
+    {
+      "q": "P(not an ace) is",
+      "options": [
+        "12/13",
+        "1/13",
+        "4/52",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "1 − 1/13."
+    },
+    {
+      "q": "P(two heads) with two fair coins is",
+      "options": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "HH out of HH, HT, TH, TT."
+    },
+    {
+      "q": "An impossible event has probability",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "A sure event has probability",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "P(number greater than 6) on one die is",
+      "options": [
+        "0",
+        "1",
+        "1/6",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "Impossible."
+    },
+    {
+      "q": "P(number less than 7) on one die is",
+      "options": [
+        "1",
+        "0",
+        "1/6",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "Sure event."
+    },
+    {
+      "q": "A pack has how many cards?",
+      "options": [
+        "52",
+        "54",
+        "50",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "Standard pack, without jokers."
+    },
+    {
+      "q": "A pack has how many suits?",
+      "options": [
+        "4",
+        "2",
+        "13",
+        "52"
+      ],
+      "answer": 0,
+      "explanation": "Hearts, diamonds, clubs, spades."
+    },
+    {
+      "q": "Each suit has how many cards?",
+      "options": [
+        "13",
+        "4",
+        "52",
+        "26"
+      ],
+      "answer": 0,
+      "explanation": "Standard."
+    },
+    {
+      "q": "P(king) is",
+      "options": [
+        "1/13",
+        "1/52",
+        "4/13",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "4 kings."
+    },
+    {
+      "q": "P(red card) is",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/13",
+        "1/26"
+      ],
+      "answer": 0,
+      "explanation": "26 red cards."
+    },
+    {
+      "q": "P(heart) is",
+      "options": [
+        "1/4",
+        "1/2",
+        "1/13",
+        "1/52"
+      ],
+      "answer": 0,
+      "explanation": "13 hearts."
+    },
+    {
+      "q": "Elementary event means",
+      "options": [
+        "an event with one outcome",
+        "a sure event",
+        "an impossible event",
+        "two coins"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Complementary event of E is",
+      "options": [
+        "not E",
+        "E itself",
+        "a sure event always",
+        "an impossible event always"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Equally likely outcomes are",
+      "options": [
+        "outcomes with the same chance",
+        "impossible outcomes",
+        "only heads",
+        "only aces"
+      ],
+      "answer": 0,
+      "explanation": "Classical model."
+    },
+    {
+      "q": "P(multiple of 3) on a die is",
+      "options": [
+        "1/3",
+        "1/2",
+        "1/6",
+        "2/3"
+      ],
+      "answer": 0,
+      "explanation": "3 and 6."
+    },
+    {
+      "q": "P(prime number) on a die is",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/6",
+        "2/3"
+      ],
+      "answer": 0,
+      "explanation": "2, 3, 5."
+    },
+    {
+      "q": "Two coins have how many outcomes?",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "HH, HT, TH, TT."
+    },
+    {
+      "q": "P(at least one head) with two coins is",
+      "options": [
+        "3/4",
+        "1/4",
+        "1/2",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Complement of TT."
+    },
+    {
+      "q": "A bag has 3 red and 2 blue balls. P(red) is",
+      "options": [
+        "3/5",
+        "2/5",
+        "1/2",
+        "3/2"
+      ],
+      "answer": 0,
+      "explanation": "3 out of 5."
+    },
+    {
+      "q": "For that bag, P(blue) is",
+      "options": [
+        "2/5",
+        "3/5",
+        "1/2",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "2 out of 5."
+    },
+    {
+      "q": "Experimental probability uses",
+      "options": [
+        "observed frequency",
+        "only a formula with no trial",
+        "a circle area",
+        "HCF"
+      ],
+      "answer": 0,
+      "explanation": "Relative frequency."
+    },
+    {
+      "q": "As the number of trials grows, relative frequency tends to",
+      "options": [
+        "the theoretical probability",
+        "zero always",
+        "2",
+        "the radius"
+      ],
+      "answer": 0,
+      "explanation": "Law idea, stated simply."
+    },
+    {
+      "q": "P(E) cannot be",
+      "options": [
+        "greater than 1",
+        "equal to 0",
+        "equal to 1",
+        "equal to 1/2"
+      ],
+      "answer": 0,
+      "explanation": "Range."
+    },
+    {
+      "q": "If P(E) = 0.3, P(not E) is",
+      "options": [
+        "0.7",
+        "0.3",
+        "1.3",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "1 − 0.3."
+    },
+    {
+      "q": "A fair die has outcomes",
+      "options": [
+        "6",
+        "2",
+        "4",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Faces 1 to 6."
+    }
+  ],
+  "test": [
+    {
+      "q": "P(E) =",
+      "options": [
+        "favourable/total",
+        "total/favourable",
+        "favourable+total",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "P(heads) =",
+      "options": [
+        "1/2",
+        "1",
+        "0",
+        "1/4"
+      ],
+      "answer": 0,
+      "explanation": "Coin."
+    },
+    {
+      "q": "P(even on a die) =",
+      "options": [
+        "1/2",
+        "1/6",
+        "1/3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Three even faces."
+    },
+    {
+      "q": "P(ace) =",
+      "options": [
+        "1/13",
+        "1/52",
+        "4/13",
+        "1/4"
+      ],
+      "answer": 0,
+      "explanation": "4/52."
+    },
+    {
+      "q": "P(not ace) =",
+      "options": [
+        "12/13",
+        "1/13",
+        "1/2",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "Complement."
+    },
+    {
+      "q": "Impossible event has probability",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "Sure event has probability",
+      "options": [
+        "1",
+        "0",
+        "1/2",
+        "1/6"
+      ],
+      "answer": 0,
+      "explanation": "Definition."
+    },
+    {
+      "q": "P(E)+P(not E) =",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "P(E)"
+      ],
+      "answer": 0,
+      "explanation": "Complement."
+    },
+    {
+      "q": "Two coins, P(two heads) =",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "One of four."
+    },
+    {
+      "q": "P(red card) =",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/13",
+        "1/26"
+      ],
+      "answer": 0,
+      "explanation": "26/52."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "Classical probability of E is",
+          "options": [
+            "favourable outcomes / total outcomes",
+            "total / favourable",
+            "favourable + total",
+            "1 always"
+          ],
+          "answer": 0,
+          "explanation": "Equally likely outcomes."
+        },
+        {
+          "q": "P(E) always satisfies",
+          "options": [
+            "0 ≤ P(E) ≤ 1",
+            "P(E) > 1",
+            "P(E) < 0",
+            "P(E) = 2"
+          ],
+          "answer": 0,
+          "explanation": "Probability range."
+        },
+        {
+          "q": "P(E) + P(not E) equals",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "P(E)"
+          ],
+          "answer": 0,
+          "explanation": "Complement."
+        },
+        {
+          "q": "P(heads) for a fair coin is",
+          "options": [
+            "1/2",
+            "1",
+            "0",
+            "1/4"
+          ],
+          "answer": 0,
+          "explanation": "Two equally likely faces."
+        },
+        {
+          "q": "P(even number) on a fair die is",
+          "options": [
+            "1/2",
+            "1/6",
+            "1/3",
+            "2/3"
+          ],
+          "answer": 0,
+          "explanation": "2, 4, 6 out of 6."
+        },
+        {
+          "q": "P(ace) from 52 cards is",
+          "options": [
+            "1/13",
+            "1/52",
+            "4/13",
+            "1/4"
+          ],
+          "answer": 0,
+          "explanation": "4/52 = 1/13."
+        }
+      ],
+      "fill": [
+        "P(E) = favourable outcomes / ___.",
+        "P(heads) for a fair coin = ___.",
+        "P(ace) = ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "A fair die is thrown once. Find the probability of an even number."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "One card is drawn from a pack of 52. Find the probability that it is an ace."
+      ],
+      "application": [
+        "A game with a fair die uses equally likely outcomes."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "P(not an ace) is",
+          "options": [
+            "12/13",
+            "1/13",
+            "4/52",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "1 − 1/13."
+        },
+        {
+          "q": "P(two heads) with two fair coins is",
+          "options": [
+            "1/4",
+            "1/2",
+            "1/3",
+            "1"
+          ],
+          "answer": 0,
+          "explanation": "HH out of HH, HT, TH, TT."
+        },
+        {
+          "q": "An impossible event has probability",
+          "options": [
+            "0",
+            "1",
+            "1/2",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "A sure event has probability",
+          "options": [
+            "1",
+            "0",
+            "1/2",
+            "2"
+          ],
+          "answer": 0,
+          "explanation": "Definition."
+        },
+        {
+          "q": "P(number greater than 6) on one die is",
+          "options": [
+            "0",
+            "1",
+            "1/6",
+            "1/2"
+          ],
+          "answer": 0,
+          "explanation": "Impossible."
+        },
+        {
+          "q": "P(number less than 7) on one die is",
+          "options": [
+            "1",
+            "0",
+            "1/6",
+            "1/2"
+          ],
+          "answer": 0,
+          "explanation": "Sure event."
+        }
+      ],
+      "fill": [
+        "P(E) = favourable outcomes / ___.",
+        "P(heads) for a fair coin = ___.",
+        "P(ace) = ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "A fair die is thrown once. Find the probability of an even number."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "One card is drawn from a pack of 52. Find the probability that it is an ace."
+      ],
+      "application": [
+        "A game with a fair die uses equally likely outcomes."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "A pack has how many cards?",
+          "options": [
+            "52",
+            "54",
+            "50",
+            "13"
+          ],
+          "answer": 0,
+          "explanation": "Standard pack, without jokers."
+        },
+        {
+          "q": "A pack has how many suits?",
+          "options": [
+            "4",
+            "2",
+            "13",
+            "52"
+          ],
+          "answer": 0,
+          "explanation": "Hearts, diamonds, clubs, spades."
+        },
+        {
+          "q": "Each suit has how many cards?",
+          "options": [
+            "13",
+            "4",
+            "52",
+            "26"
+          ],
+          "answer": 0,
+          "explanation": "Standard."
+        },
+        {
+          "q": "P(king) is",
+          "options": [
+            "1/13",
+            "1/52",
+            "4/13",
+            "1/2"
+          ],
+          "answer": 0,
+          "explanation": "4 kings."
+        },
+        {
+          "q": "P(red card) is",
+          "options": [
+            "1/2",
+            "1/4",
+            "1/13",
+            "1/26"
+          ],
+          "answer": 0,
+          "explanation": "26 red cards."
+        },
+        {
+          "q": "P(heart) is",
+          "options": [
+            "1/4",
+            "1/2",
+            "1/13",
+            "1/52"
+          ],
+          "answer": 0,
+          "explanation": "13 hearts."
+        }
+      ],
+      "fill": [
+        "P(E) = favourable outcomes / ___.",
+        "P(heads) for a fair coin = ___.",
+        "P(ace) = ___."
+      ],
+      "tf": [
+        "A formula may be used without checking its conditions.",
+        "A worked solution should show each algebraic step.",
+        "An unchecked numerical answer is enough for this worksheet."
+      ],
+      "match": [
+        [
+          "Given data",
+          "What the question states"
+        ],
+        [
+          "Formula",
+          "The relation used"
+        ],
+        [
+          "Answer",
+          "The verified result"
+        ]
+      ],
+      "vsa": [
+        "State one definition from this chapter.",
+        "Write one formula from this chapter."
+      ],
+      "short": [
+        "A fair die is thrown once. Find the probability of an even number."
+      ],
+      "long": [
+        "Solve the short-answer problem again and check the result by a second method or by substitution."
+      ],
+      "numerical": [
+        "One card is drawn from a pack of 52. Find the probability that it is an ace."
+      ],
+      "application": [
+        "A game with a fair die uses equally likely outcomes."
+      ],
+      "hots": [
+        "Explain what goes wrong if the main condition of this chapter is ignored."
+      ],
+      "case": [
+        "A student uses the chapter formula but forgets the condition. Say whether the answer can be trusted, and why."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Find P(even) on a die.",
+      "Find P(ace).",
+      "Find P(not ace)."
+    ],
+    "extra": [
+      "Two coins are tossed. Find P(at least one head)."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "total outcomes",
+      "1/2",
+      "1/13"
+    ],
+    "intermediate": [
+      "total outcomes",
+      "1/2",
+      "1/13"
+    ],
+    "advanced": [
+      "total outcomes",
+      "1/2",
+      "1/13"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "False",
+      "True",
+      "False"
+    ],
+    "advanced": [
+      "False",
+      "True",
+      "False"
+    ]
+  },
+  "lesson_steps": [
+    {
+      "title": "List the outcomes",
+      "body": "Count only equally likely outcomes."
+    },
+    {
+      "title": "Count the favourable outcomes",
+      "body": "Write the probability as a fraction in lowest terms."
+    },
+    {
+      "title": "Use the complement",
+      "body": "P(not E) = 1 − P(E)."
+    }
+  ],
+  "revision_points": [
+    "Probability is favourable outcomes divided by total outcomes.",
+    "A probability lies between 0 and 1.",
+    "Complementary probabilities add to 1."
+  ],
+  "summary": [
+    "Classical probability needs equally likely outcomes.",
+    "Coins, dice and cards are standard models."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Outcomes[Equally likely outcomes] --> Prob[Probability]\n  Prob --> Comp[Complement]\n  Prob --> Exp[Experiment]",
+  "exam_points": [
+    "Probability is favourable outcomes divided by total outcomes.",
+    "A probability lies between 0 and 1.",
+    "Complementary probabilities add to 1."
+  ]
+}

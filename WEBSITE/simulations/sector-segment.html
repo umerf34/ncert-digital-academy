@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sector and segment</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#f6f1e8;margin:0;padding:16px;color:#1c2430}
+label{display:flex;gap:8px;align-items:center;margin:6px 0;font-weight:600}
+input[type=range]{width:min(260px,65vw)}
+canvas{display:block;width:100%;max-width:720px;height:auto;background:#fff;border:1px solid #d9d0c1;border-radius:12px;margin-top:12px}
+</style></head>
+<body>
+<h1>Sector and segment</h1>
+<p>Move the radius and the central angle. Segment area is shown for angles below 180°. CBSE segment problems use 60°, 90° and 120°.</p>
+<label>Radius r <input id="r" type="range" min="4" max="14" step="1" value="7"><output id="rv">7</output></label>
+<label>Angle θ <input id="th" type="range" min="30" max="150" step="30" value="90"><output id="tv">90°</output></label>
+<canvas id="cv" width="720" height="400"></canvas>
+<p id="out"></p>
+<script>
+const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
+function draw(){
+  const r=Number(document.getElementById("r").value);
+  const deg=Number(document.getElementById("th").value);
+  document.getElementById("rv").value=r;
+  document.getElementById("tv").value=deg+"°";
+  const th=deg*Math.PI/180;
+  const cx=360, cy=210, R=r*12;
+  ctx.clearRect(0,0,720,400);
+  ctx.strokeStyle="#99a"; ctx.beginPath(); ctx.arc(cx,cy,R,0,Math.PI*2); ctx.stroke();
+  ctx.fillStyle="rgba(196,92,38,0.25)";
+  ctx.beginPath(); ctx.moveTo(cx,cy); ctx.arc(cx,cy,R,-Math.PI/2,-Math.PI/2+th); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle="#0f4c5c"; ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(cx,cy-R);
+  ctx.lineTo(cx+R*Math.sin(th), cy-R*Math.cos(th)); ctx.closePath(); ctx.stroke();
+  const pi=22/7;
+  const arc=(deg/360)*2*pi*r;
+  const sector=(deg/360)*pi*r*r;
+  const tri=0.5*r*r*Math.sin(th);
+  const segment=sector-tri;
+  document.getElementById("out").textContent=`Using π = 22/7: arc length = ${arc.toFixed(2)}, sector area = ${sector.toFixed(2)}, triangle area = ${tri.toFixed(2)}, minor segment area = ${segment.toFixed(2)}.`;
+}
+document.getElementById("r").oninput=draw;
+document.getElementById("th").oninput=draw;
+draw();
+</script></body></html>
