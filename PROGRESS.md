@@ -2,7 +2,9 @@
 
 Academic session 2026-27. Status marks: ☐ not started, ◐ in progress, ✓ approved by QA, — not applicable.
 
-Pilot batch (this release): C10-PHY-CH09 and C8-MATH-P1-CH01 are marked approved after numerical, MCQ-key and link QA.
+Pilot batch: C10-PHY-CH09 and C8-MATH-P1-CH01 are marked approved after numerical, MCQ-key and link QA.
+
+Batch 2 (Class 10 Physics remaining chapters): C10-PHY-CH10, C10-PHY-CH11 and C10-PHY-CH12 are marked approved after numerical, MCQ-key and link QA.
 
 Pages deploy retriggered: 2027-01-01 09:52 UTC, after Settings > Pages > Source was set to GitHub Actions.
 
@@ -96,9 +98,9 @@ Physics includes core and interdisciplinary chapters. Interdisciplinary chapters
 | ID | Book | NCERT Ch. | Chapter | Scope | A | B | C | D | E | F | G | H | I | J | K | L | M |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | C10-PHY-CH09 | Science | 9 | Light – Reflection and Refraction | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| C10-PHY-CH10 | Science | 10 | The Human Eye and the Colourful World | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-PHY-CH11 | Science | 11 | Electricity | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| C10-PHY-CH12 | Science | 12 | Magnetic Effects of Electric Current | core | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| C10-PHY-CH10 | Science | 10 | The Human Eye and the Colourful World | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-PHY-CH11 | Science | 11 | Electricity | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| C10-PHY-CH12 | Science | 12 | Magnetic Effects of Electric Current | core | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ## Class 10 — Mathematics (14 chapters)
 

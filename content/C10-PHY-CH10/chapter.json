@@ -1,0 +1,1161 @@
+{
+  "id": "C10-PHY-CH10",
+  "class": 10,
+  "subject": "Physics",
+  "title": "The Human Eye and the Colourful World",
+  "ncert_book": "Science — Textbook for Class X",
+  "ncert_chapter_no": 10,
+  "objectives": [
+    "Describe the structure and working of the human eye.",
+    "Explain accommodation, near point and far point.",
+    "Explain myopia, hypermetropia and presbyopia and their correction.",
+    "Explain refraction and dispersion through a prism.",
+    "Explain atmospheric refraction and scattering, including the Tyndall effect."
+  ],
+  "prerequisites": [
+    "Refraction and lenses from the previous chapter.",
+    "Power of a lens, P = 1/f with f in metres."
+  ],
+  "learn_html": "<p>The human eye works like a camera. Light enters through the cornea, the amount of light is controlled by the iris and pupil, and the eye lens forms a real, inverted image on the retina. The brain interprets the signals sent by the optic nerve.</p><h3>Accommodation</h3><p>Ciliary muscles change the curvature of the eye lens. When the muscles are relaxed, the lens is thin and its focal length is large, so distant objects are focused. When the muscles contract, the lens becomes thicker and its focal length decreases, so nearby objects are focused. This ability is called accommodation.</p><p>The near point, or least distance of distinct vision, is about 25 cm for a young adult with normal vision. The far point of a normal eye is infinity. A cloudy eye lens in old age is called cataract and can be treated by surgery.</p><h3>Defects of vision</h3><p><strong>Myopia</strong> (near-sightedness): nearby objects are clear, distant objects are blurred. The image of a distant object forms in front of the retina. Causes include too much curvature of the eye lens or an elongated eyeball. Correction: a concave lens of suitable power.</p><p><strong>Hypermetropia</strong> (far-sightedness): distant objects are clear, nearby objects are blurred. The near point is farther than 25 cm. The image of a nearby object forms behind the retina. Correction: a convex lens.</p><p><strong>Presbyopia</strong>: the power of accommodation decreases with age. Bifocal lenses use a concave upper part for distant vision and a convex lower part for near vision.</p><div class='formula'>\\[P = \\frac{1}{f}\\quad (f\\text{ in m})\\]</div><p>For myopia, if the far point is x metres, the correcting lens has f = −x and P = −1/x. For hypermetropia, the correcting lens must form a virtual image of an object at 25 cm at the person's near point.</p><h3>Prism</h3><p>A triangular glass prism has two inclined refracting faces. A ray bends towards the normal on entering glass and away from the normal on leaving. The emergent ray is not parallel to the incident ray. The angle between them is the angle of deviation.</p><h3>Dispersion</h3><p>White light splits into violet, indigo, blue, green, yellow, orange and red (VIBGYOR). Different colours bend by different amounts: violet bends most, red least. Newton showed that a second inverted prism can recombine the spectrum into white light. A rainbow is a natural spectrum formed when water droplets refract, disperse, internally reflect and again refract sunlight. The observer stands with the Sun behind.</p><h3>Atmospheric refraction</h3><p>Air layers have gradually changing refractive index. Stars twinkle because starlight is refracted through unsteady air and a star is nearly a point source. Planets do not twinkle because they are closer and act as extended sources. Atmospheric refraction also makes the Sun visible about two minutes before actual sunrise and after actual sunset.</p><h3>Scattering</h3><p>Fine particles scatter shorter wavelengths more strongly. That is why the clear sky looks blue. If Earth had no atmosphere, the sky would look dark. The Tyndall effect is scattering that makes the path of a light beam visible, as in a smoke-filled room or mist in a forest. Danger lights are red because red is scattered least by fog or smoke.</p><p>CBSE 2026-27 does not assess the colour of the Sun at sunrise and sunset under scattering. Those colour changes are not treated here as a scattering exam point.</p>",
+  "exam_points": [
+    "Near point of a normal young adult eye ≈ 25 cm; far point is infinity.",
+    "Myopia: concave lens. Hypermetropia: convex lens.",
+    "Convert focal length to metres before using P = 1/f.",
+    "Violet bends most in a prism; red bends least.",
+    "Stars twinkle; planets do not.",
+    "Sky is blue because shorter wavelengths scatter more.",
+    "Do not treat sunrise/sunset Sun colour as a scattering exam topic for CBSE 2026-27."
+  ],
+  "definitions": [
+    {
+      "term": "Accommodation",
+      "meaning": "Ability of the eye lens to change its focal length to see objects at different distances."
+    },
+    {
+      "term": "Near point",
+      "meaning": "Closest distance at which the eye can see clearly without strain; about 25 cm for a normal young adult."
+    },
+    {
+      "term": "Far point",
+      "meaning": "Farthest point that the eye can see clearly; infinity for a normal eye."
+    },
+    {
+      "term": "Myopia",
+      "meaning": "Defect in which distant objects appear blurred."
+    },
+    {
+      "term": "Hypermetropia",
+      "meaning": "Defect in which nearby objects appear blurred."
+    },
+    {
+      "term": "Presbyopia",
+      "meaning": "Age-related loss of accommodation, making near vision difficult."
+    },
+    {
+      "term": "Dispersion",
+      "meaning": "Splitting of white light into its component colours."
+    },
+    {
+      "term": "Scattering",
+      "meaning": "Spreading of light in many directions by particles."
+    },
+    {
+      "term": "Tyndall effect",
+      "meaning": "Scattering that makes the path of a light beam visible."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Power of a lens",
+      "expr": "P = 1/f (f in m); unit dioptre",
+      "latex": "P = \\frac{1}{f}\\quad (f \\text{ in m});\\ \\text{unit: dioptre}"
+    },
+    {
+      "name": "Myopia correction",
+      "expr": "If far point is x m, f = −x and P = −1/x",
+      "latex": "\\text{If the far point is } x\\text{ m},\\ f = -x \\text{ and } P = -\\frac{1}{x}"
+    },
+    {
+      "name": "Hypermetropia correction",
+      "expr": "1/v − 1/u = 1/f with u = −0.25 m and v = −(near point)",
+      "latex": "\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f},\\quad u = -0.25\\,\\text{m},\\ v = -(\\text{near point})"
+    },
+    {
+      "name": "Normal vision range",
+      "expr": "About 25 cm to infinity",
+      "latex": "\\text{About } 25\\,\\text{cm to infinity}"
+    }
+  ],
+  "applications": [
+    "Spectacles, contact lenses and cataract surgery restore clear vision.",
+    "Bifocal lenses help people who have both distant and near vision problems.",
+    "A prism is used to study spectra.",
+    "Red danger lights remain visible through fog because red is scattered least."
+  ],
+  "solved_examples": [
+    {
+      "id": "E-SE-1",
+      "q": "A person cannot see clearly beyond 2.0 m. Name the defect and find the power of the correcting lens.",
+      "steps": [
+        "The far point is 2.0 m, so the defect is myopia. A concave lens is needed.",
+        "The lens must form an image of a distant object at the far point, so f = −2.0 m.",
+        "P = 1/f = 1/(−2.0) = −0.50 D."
+      ],
+      "answer": "Myopia; concave lens of power −0.50 D",
+      "check": {
+        "type": "myopia_power",
+        "far_m": 2.0,
+        "P": -0.5
+      }
+    },
+    {
+      "id": "E-SE-2",
+      "q": "The near point of a hypermetropic eye is 1.00 m. Find the power of the lens that lets the person read at 25 cm.",
+      "steps": [
+        "u = −25 cm = −0.25 m. The lens must form a virtual image at the near point, so v = −1.00 m.",
+        "1/f = 1/v − 1/u = 1/(−1.00) − 1/(−0.25) = −1 + 4 = 3 m⁻¹.",
+        "f = 1/3 m. P = 1/f = +3.0 D. The lens is convex."
+      ],
+      "answer": "Convex lens of power +3.0 D",
+      "check": {
+        "type": "hyper_power",
+        "near_m": 1.0,
+        "object_m": 0.25,
+        "P": 3.0
+      }
+    },
+    {
+      "id": "E-SE-3",
+      "q": "A correcting lens has power −2.5 D. Find its focal length and nature.",
+      "steps": [
+        "f = 1/P = 1/(−2.5) = −0.40 m = −40 cm.",
+        "Negative power means a concave lens, used to correct myopia."
+      ],
+      "answer": "f = −0.40 m; concave lens",
+      "check": {
+        "type": "power",
+        "f_m": -0.4,
+        "P": -2.5
+      }
+    },
+    {
+      "id": "E-SE-4",
+      "q": "A lens of power +2.0 D is used for near vision. Find its focal length.",
+      "steps": [
+        "f = 1/P = 1/2.0 = +0.50 m = +50 cm.",
+        "Positive power means a convex lens."
+      ],
+      "answer": "f = +0.50 m; convex lens",
+      "check": {
+        "type": "power",
+        "f_m": 0.5,
+        "P": 2.0
+      }
+    },
+    {
+      "id": "E-SE-5",
+      "q": "The far point of a myopic eye is 80 cm. Find the power of the correcting lens.",
+      "steps": [
+        "x = 80 cm = 0.80 m.",
+        "f = −0.80 m.",
+        "P = 1/f = −1.25 D."
+      ],
+      "answer": "−1.25 D",
+      "check": {
+        "type": "myopia_power",
+        "far_m": 0.8,
+        "P": -1.25
+      }
+    },
+    {
+      "id": "E-SE-6",
+      "q": "A student needs −1.5 D for distant vision and +2.0 D for near vision. Find both focal lengths.",
+      "steps": [
+        "For distant vision, f = 1/(−1.5) = −0.667 m ≈ −66.7 cm.",
+        "For near vision, f = 1/2.0 = +0.50 m = +50 cm."
+      ],
+      "answer": "About −66.7 cm and +50 cm",
+      "check": {
+        "type": "power",
+        "f_m": 0.5,
+        "P": 2.0
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "E1",
+      "type": "myopia_power",
+      "far_m": 1.25,
+      "P": -0.8
+    },
+    {
+      "id": "E2",
+      "type": "hyper_power",
+      "near_m": 0.75,
+      "object_m": 0.25,
+      "P": 2.6667
+    },
+    {
+      "id": "E3",
+      "type": "power",
+      "f_m": -0.5,
+      "P": -2.0
+    },
+    {
+      "id": "E4",
+      "type": "power",
+      "f_m": 0.4,
+      "P": 2.5
+    }
+  ],
+  "lesson_steps": [
+    {
+      "title": "Camera of the body",
+      "body": "Name cornea, iris, pupil, eye lens and retina. The retina is the screen."
+    },
+    {
+      "title": "Change the focus",
+      "body": "Look far, then at a finger close to your face. The ciliary muscles change the lens shape. That is accommodation."
+    },
+    {
+      "title": "Two common defects",
+      "body": "If the blackboard is blurred, think myopia and a concave lens. If a book must be held far away, think hypermetropia and a convex lens."
+    },
+    {
+      "title": "Power in dioptres",
+      "body": "Always change centimetres to metres before P = 1/f."
+    },
+    {
+      "title": "Prism and rainbow",
+      "body": "Open the dispersion demo. White light splits because colours bend by different amounts."
+    },
+    {
+      "title": "Blue sky",
+      "body": "Fine air particles scatter blue light more than red. No atmosphere means a dark sky."
+    }
+  ],
+  "activity": {
+    "title": "Near point and a water prism",
+    "steps": [
+      "Hold a printed page and slowly bring it closer. Note the distance where the letters blur.",
+      "Stand with the Sun behind you and look at a fountain or spray. Look for a rainbow.",
+      "Shine a torch through a glass of milky water and observe the path of the beam."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "Which lens corrects myopia?",
+      "a": "A concave lens."
+    },
+    {
+      "q": "Why do planets not twinkle?",
+      "a": "They are extended sources, so brightness variations average out."
+    },
+    {
+      "q": "Which colour bends most in a prism?",
+      "a": "Violet."
+    }
+  ],
+  "summary": [
+    "The eye lens forms a real inverted image on the retina.",
+    "Accommodation changes the focal length of the eye lens.",
+    "Myopia is corrected by a concave lens; hypermetropia by a convex lens.",
+    "A prism disperses white light into VIBGYOR.",
+    "Stars twinkle because of atmospheric refraction.",
+    "The sky is blue because shorter wavelengths scatter more."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Eye[Human eye] --> Acc[Accommodation]\n  Eye --> Def[Defects of vision]\n  Def --> My[Myopia: concave lens]\n  Def --> Hy[Hypermetropia: convex lens]\n  Def --> Pr[Presbyopia: bifocals]\n  Light[White light] --> Prism[Prism]\n  Prism --> Disp[Dispersion VIBGYOR]\n  Disp --> Rain[Rainbow]\n  Light --> Atm[Atmospheric refraction]\n  Atm --> Tw[Twinkling of stars]\n  Light --> Sc[Scattering]\n  Sc --> Blue[Blue sky]\n  Sc --> Ty[Tyndall effect]",
+  "revision_points": [
+    "Near point ≈ 25 cm; far point of a normal eye is infinity.",
+    "Myopia: image in front of retina; concave lens.",
+    "Hypermetropia: image behind retina; convex lens.",
+    "P = 1/f with f in metres.",
+    "Prism: violet bends most, red least.",
+    "Stars twinkle; sky is blue due to scattering."
+  ],
+  "applications_note": "Eye donation can restore sight; follow medical guidance.",
+  "mcq": [
+    {
+      "q": "The light-sensitive screen of the eye is the",
+      "options": [
+        "cornea",
+        "iris",
+        "retina",
+        "pupil"
+      ],
+      "answer": 2,
+      "explanation": "The eye lens forms the image on the retina."
+    },
+    {
+      "q": "Most refraction of light entering the eye occurs at the",
+      "options": [
+        "retina",
+        "cornea",
+        "optic nerve",
+        "iris"
+      ],
+      "answer": 1,
+      "explanation": "The outer surface of the cornea provides most of the refraction."
+    },
+    {
+      "q": "The ability of the eye lens to change its focal length is called",
+      "options": [
+        "dispersion",
+        "accommodation",
+        "scattering",
+        "twinkling"
+      ],
+      "answer": 1,
+      "explanation": "Ciliary muscles change the lens curvature."
+    },
+    {
+      "q": "The near point of a normal young adult eye is about",
+      "options": [
+        "25 m",
+        "2.5 cm",
+        "25 cm",
+        "infinity"
+      ],
+      "answer": 2,
+      "explanation": "Least distance of distinct vision is about 25 cm."
+    },
+    {
+      "q": "The far point of a normal eye is",
+      "options": [
+        "25 cm",
+        "1 m",
+        "infinity",
+        "2.3 cm"
+      ],
+      "answer": 2,
+      "explanation": "A normal eye can focus parallel rays from a distant object."
+    },
+    {
+      "q": "Myopia is also called",
+      "options": [
+        "far-sightedness",
+        "near-sightedness",
+        "cataract",
+        "presbyopia"
+      ],
+      "answer": 1,
+      "explanation": "A myopic person sees nearby objects clearly."
+    },
+    {
+      "q": "In myopia, the image of a distant object forms",
+      "options": [
+        "on the retina",
+        "in front of the retina",
+        "behind the retina",
+        "on the cornea"
+      ],
+      "answer": 1,
+      "explanation": "The eye converges the rays too strongly or the eyeball is too long."
+    },
+    {
+      "q": "Myopia is corrected by a",
+      "options": [
+        "convex lens",
+        "concave lens",
+        "bifocal lens only",
+        "plane glass"
+      ],
+      "answer": 1,
+      "explanation": "A concave lens diverges the rays so the image falls on the retina."
+    },
+    {
+      "q": "Hypermetropia is corrected by a",
+      "options": [
+        "concave lens",
+        "convex lens",
+        "concave mirror",
+        "prism"
+      ],
+      "answer": 1,
+      "explanation": "A convex lens gives the extra converging power needed for near objects."
+    },
+    {
+      "q": "Presbyopia is mainly due to",
+      "options": [
+        "infection",
+        "weakening of ciliary muscles with age",
+        "colour blindness",
+        "a prism in the eye"
+      ],
+      "answer": 1,
+      "explanation": "Accommodation decreases with age."
+    },
+    {
+      "q": "A bifocal lens has",
+      "options": [
+        "two convex parts only",
+        "an upper concave part and a lower convex part",
+        "two prisms",
+        "no power"
+      ],
+      "answer": 1,
+      "explanation": "The upper part helps distant vision and the lower part helps near vision."
+    },
+    {
+      "q": "The power of a lens is",
+      "options": [
+        "P = f",
+        "P = 1/f with f in metres",
+        "P = 1/f with f in centimetres",
+        "P = 2f"
+      ],
+      "answer": 1,
+      "explanation": "Power is the reciprocal of focal length in metres."
+    },
+    {
+      "q": "A lens of power −2.0 D has focal length",
+      "options": [
+        "+0.50 m",
+        "−0.50 m",
+        "−2.0 m",
+        "+2.0 m"
+      ],
+      "answer": 1,
+      "explanation": "f = 1/P = −0.50 m."
+    },
+    {
+      "q": "The splitting of white light into colours is",
+      "options": [
+        "reflection",
+        "dispersion",
+        "scattering only",
+        "diffusion"
+      ],
+      "answer": 1,
+      "explanation": "Dispersion occurs because different colours bend by different amounts."
+    },
+    {
+      "q": "In a glass prism, the colour that bends most is",
+      "options": [
+        "red",
+        "yellow",
+        "green",
+        "violet"
+      ],
+      "answer": 3,
+      "explanation": "Violet has the smallest wavelength and bends most."
+    },
+    {
+      "q": "The sequence of colours in a spectrum is remembered as",
+      "options": [
+        "ROYGBIV",
+        "VIBGYOR",
+        "RGB",
+        "CMYK"
+      ],
+      "answer": 1,
+      "explanation": "Violet to red is VIBGYOR."
+    },
+    {
+      "q": "A rainbow is formed by",
+      "options": [
+        "only reflection",
+        "dispersion by water droplets",
+        "only scattering",
+        "the eye lens"
+      ],
+      "answer": 1,
+      "explanation": "Droplets refract, disperse, reflect and refract sunlight."
+    },
+    {
+      "q": "To see a rainbow, the Sun should be",
+      "options": [
+        "in front of the observer",
+        "behind the observer",
+        "overhead at noon only",
+        "below the horizon"
+      ],
+      "answer": 1,
+      "explanation": "The rainbow forms opposite the Sun."
+    },
+    {
+      "q": "Twinkling of stars is due to",
+      "options": [
+        "scattering only",
+        "atmospheric refraction",
+        "dispersion in the eye",
+        "the vacuum of space"
+      ],
+      "answer": 1,
+      "explanation": "Starlight is refracted by unsteady layers of air."
+    },
+    {
+      "q": "Planets do not twinkle because they",
+      "options": [
+        "emit no light",
+        "are extended sources",
+        "are hotter than stars",
+        "have no atmosphere"
+      ],
+      "answer": 1,
+      "explanation": "Brightness changes from many points average out."
+    },
+    {
+      "q": "The clear sky looks blue because of",
+      "options": [
+        "dispersion in rain only",
+        "scattering of shorter wavelengths",
+        "reflection from the ocean only",
+        "the colour of air molecules"
+      ],
+      "answer": 1,
+      "explanation": "Fine particles scatter blue light more strongly than red."
+    },
+    {
+      "q": "If Earth had no atmosphere, the sky would look",
+      "options": [
+        "blue",
+        "red",
+        "dark",
+        "green"
+      ],
+      "answer": 2,
+      "explanation": "There would be no scattering of sunlight."
+    },
+    {
+      "q": "The Tyndall effect is",
+      "options": [
+        "a defect of vision",
+        "scattering that makes a beam visible",
+        "a type of mirror",
+        "AC current"
+      ],
+      "answer": 1,
+      "explanation": "Colloidal particles scatter light and reveal the path of the beam."
+    },
+    {
+      "q": "Danger signal lights are red because red light is",
+      "options": [
+        "scattered most",
+        "scattered least",
+        "absorbed by the eye",
+        "ultraviolet"
+      ],
+      "answer": 1,
+      "explanation": "Longer wavelengths scatter less, so red remains visible in fog."
+    },
+    {
+      "q": "Cataract is",
+      "options": [
+        "a prism defect",
+        "clouding of the eye lens",
+        "a type of myopia only",
+        "twinkling"
+      ],
+      "answer": 1,
+      "explanation": "The lens becomes milky; surgery can restore vision."
+    },
+    {
+      "q": "The pupil controls",
+      "options": [
+        "the colour of the iris",
+        "the amount of light entering the eye",
+        "the focal length only",
+        "dispersion"
+      ],
+      "answer": 1,
+      "explanation": "The iris changes the size of the pupil."
+    },
+    {
+      "q": "A person who cannot see beyond 2 m has far point",
+      "options": [
+        "infinity",
+        "2 m",
+        "25 cm",
+        "2 cm"
+      ],
+      "answer": 1,
+      "explanation": "The far point is the farthest clear-vision distance."
+    },
+    {
+      "q": "The correcting lens for a far point of 2 m has power",
+      "options": [
+        "+0.5 D",
+        "−0.5 D",
+        "+2 D",
+        "−2 D"
+      ],
+      "answer": 1,
+      "explanation": "f = −2 m, P = −0.5 D."
+    },
+    {
+      "q": "Hypermetropia means the near point is",
+      "options": [
+        "exactly 25 cm",
+        "farther than 25 cm",
+        "at infinity",
+        "zero"
+      ],
+      "answer": 1,
+      "explanation": "Nearby objects must be held farther away."
+    },
+    {
+      "q": "Ciliary muscles change the",
+      "options": [
+        "size of the retina",
+        "curvature of the eye lens",
+        "colour of the iris",
+        "length of the optic nerve"
+      ],
+      "answer": 1,
+      "explanation": "They control accommodation."
+    },
+    {
+      "q": "White light can be recovered from a spectrum by",
+      "options": [
+        "a plane mirror only",
+        "an inverted second prism",
+        "a concave lens only",
+        "scattering"
+      ],
+      "answer": 1,
+      "explanation": "Newton recombined the colours with a second prism."
+    },
+    {
+      "q": "Atmospheric refraction makes the Sun visible",
+      "options": [
+        "only at noon",
+        "about 2 minutes before actual sunrise",
+        "only at night",
+        "never"
+      ],
+      "answer": 1,
+      "explanation": "Refraction lifts the apparent position of the Sun."
+    }
+  ],
+  "test": [
+    {
+      "q": "The image formed on the retina is",
+      "options": [
+        "virtual and erect",
+        "real and inverted",
+        "real and erect",
+        "virtual and inverted"
+      ],
+      "answer": 1,
+      "explanation": "The eye lens forms a real inverted image."
+    },
+    {
+      "q": "Myopia is corrected using a lens of power",
+      "options": [
+        "positive",
+        "negative",
+        "zero",
+        "infinite"
+      ],
+      "answer": 1,
+      "explanation": "A concave lens has negative power."
+    },
+    {
+      "q": "A lens of power +4.0 D has focal length",
+      "options": [
+        "+25 cm",
+        "−25 cm",
+        "+4 cm",
+        "+40 cm"
+      ],
+      "answer": 0,
+      "explanation": "f = 1/4 = 0.25 m = 25 cm."
+    },
+    {
+      "q": "The colour that bends least in a prism is",
+      "options": [
+        "violet",
+        "blue",
+        "red",
+        "indigo"
+      ],
+      "answer": 2,
+      "explanation": "Red bends least."
+    },
+    {
+      "q": "Stars twinkle but planets do not mainly because stars",
+      "options": [
+        "are point sources",
+        "are hotter",
+        "are blue",
+        "have no light"
+      ],
+      "answer": 0,
+      "explanation": "A star is nearly a point source."
+    },
+    {
+      "q": "The near point of a normal eye is about",
+      "options": [
+        "25 cm",
+        "25 m",
+        "2.5 cm",
+        "infinity"
+      ],
+      "answer": 0,
+      "explanation": "Least distance of distinct vision."
+    },
+    {
+      "q": "Hypermetropia is corrected by a",
+      "options": [
+        "concave lens",
+        "convex lens",
+        "plane mirror",
+        "glass slab"
+      ],
+      "answer": 1,
+      "explanation": "A convex lens is converging."
+    },
+    {
+      "q": "The sky appears dark to an astronaut because",
+      "options": [
+        "space has no scattering atmosphere around the observer",
+        "the Sun is off",
+        "stars stop shining",
+        "the eye fails"
+      ],
+      "answer": 0,
+      "explanation": "Scattering needs an atmosphere."
+    },
+    {
+      "q": "VIBGYOR starts with",
+      "options": [
+        "red",
+        "violet",
+        "green",
+        "yellow"
+      ],
+      "answer": 1,
+      "explanation": "Violet is at the most-bent end."
+    },
+    {
+      "q": "Power −0.5 D corresponds to focal length",
+      "options": [
+        "−2.0 m",
+        "+2.0 m",
+        "−0.5 m",
+        "+0.5 m"
+      ],
+      "answer": 0,
+      "explanation": "f = 1/P = −2.0 m."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "The light-sensitive screen of the eye is the",
+          "options": [
+            "cornea",
+            "iris",
+            "retina",
+            "pupil"
+          ],
+          "answer": 2,
+          "explanation": "The eye lens forms the image on the retina."
+        },
+        {
+          "q": "Most refraction of light entering the eye occurs at the",
+          "options": [
+            "retina",
+            "cornea",
+            "optic nerve",
+            "iris"
+          ],
+          "answer": 1,
+          "explanation": "The outer surface of the cornea provides most of the refraction."
+        },
+        {
+          "q": "The ability of the eye lens to change its focal length is called",
+          "options": [
+            "dispersion",
+            "accommodation",
+            "scattering",
+            "twinkling"
+          ],
+          "answer": 1,
+          "explanation": "Ciliary muscles change the lens curvature."
+        },
+        {
+          "q": "The near point of a normal young adult eye is about",
+          "options": [
+            "25 m",
+            "2.5 cm",
+            "25 cm",
+            "infinity"
+          ],
+          "answer": 2,
+          "explanation": "Least distance of distinct vision is about 25 cm."
+        },
+        {
+          "q": "The far point of a normal eye is",
+          "options": [
+            "25 cm",
+            "1 m",
+            "infinity",
+            "2.3 cm"
+          ],
+          "answer": 2,
+          "explanation": "A normal eye can focus parallel rays from a distant object."
+        },
+        {
+          "q": "Myopia is also called",
+          "options": [
+            "far-sightedness",
+            "near-sightedness",
+            "cataract",
+            "presbyopia"
+          ],
+          "answer": 1,
+          "explanation": "A myopic person sees nearby objects clearly."
+        }
+      ],
+      "fill": [
+        "The image in the eye is formed on the ______.",
+        "Changing the focal length of the eye lens is called ______.",
+        "The near point of a normal eye is about ______ cm.",
+        "Myopia is corrected by a ______ lens.",
+        "______ bends most in a prism."
+      ],
+      "tf": [
+        "The far point of a normal eye is 25 cm.",
+        "Myopia is corrected by a concave lens.",
+        "The near point of a normal young adult is about 25 cm.",
+        "Violet bends least in a prism.",
+        "Stars twinkle due to atmospheric refraction."
+      ],
+      "match": [
+        [
+          "Myopia",
+          "Concave lens"
+        ],
+        [
+          "Hypermetropia",
+          "Convex lens"
+        ],
+        [
+          "Retina",
+          "Screen of the eye"
+        ],
+        [
+          "Near point",
+          "About 25 cm"
+        ]
+      ],
+      "vsa": [
+        "Name the screen of the eye.",
+        "What is the near point of a normal eye?",
+        "Which lens corrects myopia?",
+        "Which colour bends most in a prism?"
+      ],
+      "short": [
+        "Define accommodation.",
+        "Why is a normal eye unable to see clearly closer than 25 cm?",
+        "Why do stars twinkle?"
+      ],
+      "long": [
+        "Describe myopia and its correction.",
+        "Explain dispersion by a prism."
+      ],
+      "numerical": [
+        "A lens has power −2.0 D. Find f.",
+        "A far point is 2.0 m. Find the correcting power."
+      ],
+      "application": [
+        "Why are danger lights red?"
+      ],
+      "hots": [
+        "Why does the sky look dark at very high altitude?"
+      ],
+      "case": [
+        "A student cannot read the blackboard from the last row. (a) Name the defect. (b) Which lens is used? (c) Where does the image of a distant object form without correction?"
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "In myopia, the image of a distant object forms",
+          "options": [
+            "on the retina",
+            "in front of the retina",
+            "behind the retina",
+            "on the cornea"
+          ],
+          "answer": 1,
+          "explanation": "The eye converges the rays too strongly or the eyeball is too long."
+        },
+        {
+          "q": "Myopia is corrected by a",
+          "options": [
+            "convex lens",
+            "concave lens",
+            "bifocal lens only",
+            "plane glass"
+          ],
+          "answer": 1,
+          "explanation": "A concave lens diverges the rays so the image falls on the retina."
+        },
+        {
+          "q": "Hypermetropia is corrected by a",
+          "options": [
+            "concave lens",
+            "convex lens",
+            "concave mirror",
+            "prism"
+          ],
+          "answer": 1,
+          "explanation": "A convex lens gives the extra converging power needed for near objects."
+        },
+        {
+          "q": "Presbyopia is mainly due to",
+          "options": [
+            "infection",
+            "weakening of ciliary muscles with age",
+            "colour blindness",
+            "a prism in the eye"
+          ],
+          "answer": 1,
+          "explanation": "Accommodation decreases with age."
+        },
+        {
+          "q": "A bifocal lens has",
+          "options": [
+            "two convex parts only",
+            "an upper concave part and a lower convex part",
+            "two prisms",
+            "no power"
+          ],
+          "answer": 1,
+          "explanation": "The upper part helps distant vision and the lower part helps near vision."
+        },
+        {
+          "q": "The power of a lens is",
+          "options": [
+            "P = f",
+            "P = 1/f with f in metres",
+            "P = 1/f with f in centimetres",
+            "P = 2f"
+          ],
+          "answer": 1,
+          "explanation": "Power is the reciprocal of focal length in metres."
+        }
+      ],
+      "fill": [
+        "Splitting of white light is called ______.",
+        "Hypermetropia is corrected by a ______ lens.",
+        "The blue sky is due to ______."
+      ],
+      "tf": [
+        "Hypermetropia is corrected by a convex lens.",
+        "Planets twinkle more than stars.",
+        "The sky is blue due to scattering."
+      ],
+      "match": [
+        [
+          "Dispersion",
+          "Splitting of white light"
+        ],
+        [
+          "Twinkling",
+          "Atmospheric refraction"
+        ],
+        [
+          "Tyndall effect",
+          "Visible path of a beam"
+        ]
+      ],
+      "vsa": [
+        "Define hypermetropia.",
+        "What is VIBGYOR?"
+      ],
+      "short": [
+        "How is hypermetropia corrected?",
+        "Why do planets not twinkle?",
+        "What is the Tyndall effect?"
+      ],
+      "long": [
+        "Explain the working of the human eye.",
+        "Explain rainbow formation."
+      ],
+      "numerical": [
+        "Near point is 1.00 m. Find the power needed to read at 25 cm.",
+        "Power +2.0 D. Find f."
+      ],
+      "application": [
+        "How do bifocal lenses help?"
+      ],
+      "hots": [
+        "A person needs −1.5 D for distance and +2.0 D for near vision. Find both focal lengths."
+      ],
+      "case": [
+        "White light enters a prism. (a) Name the phenomenon. (b) Which colour bends least? (c) How can white light be recovered?"
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "A lens of power −2.0 D has focal length",
+          "options": [
+            "+0.50 m",
+            "−0.50 m",
+            "−2.0 m",
+            "+2.0 m"
+          ],
+          "answer": 1,
+          "explanation": "f = 1/P = −0.50 m."
+        },
+        {
+          "q": "The splitting of white light into colours is",
+          "options": [
+            "reflection",
+            "dispersion",
+            "scattering only",
+            "diffusion"
+          ],
+          "answer": 1,
+          "explanation": "Dispersion occurs because different colours bend by different amounts."
+        },
+        {
+          "q": "In a glass prism, the colour that bends most is",
+          "options": [
+            "red",
+            "yellow",
+            "green",
+            "violet"
+          ],
+          "answer": 3,
+          "explanation": "Violet has the smallest wavelength and bends most."
+        },
+        {
+          "q": "The sequence of colours in a spectrum is remembered as",
+          "options": [
+            "ROYGBIV",
+            "VIBGYOR",
+            "RGB",
+            "CMYK"
+          ],
+          "answer": 1,
+          "explanation": "Violet to red is VIBGYOR."
+        },
+        {
+          "q": "A rainbow is formed by",
+          "options": [
+            "only reflection",
+            "dispersion by water droplets",
+            "only scattering",
+            "the eye lens"
+          ],
+          "answer": 1,
+          "explanation": "Droplets refract, disperse, reflect and refract sunlight."
+        },
+        {
+          "q": "To see a rainbow, the Sun should be",
+          "options": [
+            "in front of the observer",
+            "behind the observer",
+            "overhead at noon only",
+            "below the horizon"
+          ],
+          "answer": 1,
+          "explanation": "The rainbow forms opposite the Sun."
+        }
+      ],
+      "fill": [
+        "A far point of 2.0 m needs a lens of power ______ D.",
+        "The clear sky looks ______."
+      ],
+      "tf": [
+        "CBSE 2026-27 assesses the colour of the Sun at sunrise as a scattering topic.",
+        "A rainbow is seen with the Sun behind the observer."
+      ],
+      "match": [
+        [
+          "−2.0 D",
+          "f = −0.50 m"
+        ],
+        [
+          "+2.0 D",
+          "f = +0.50 m"
+        ],
+        [
+          "VIBGYOR",
+          "Spectrum colours"
+        ]
+      ],
+      "vsa": [
+        "Far point of a myopic eye is 80 cm. Find the power."
+      ],
+      "short": [
+        "Show that a far point of 1.25 m needs −0.80 D.",
+        "Explain why red is used for danger signals."
+      ],
+      "long": [
+        "A hypermetrope has near point 75 cm. Find the power needed to read at 25 cm."
+      ],
+      "numerical": [
+        "Far point 1.25 m. Find P.",
+        "Near point 0.75 m. Find P for reading at 25 cm.",
+        "f = 0.40 m. Find P."
+      ],
+      "application": [
+        "Why can cataract be treated by replacing the cloudy lens?"
+      ],
+      "hots": [
+        "Compare atmospheric refraction and scattering for stars and the blue sky."
+      ],
+      "case": [
+        "An optician writes −0.50 D. (a) Nature of lens. (b) Focal length. (c) Defect corrected. (d) Far point of the unaided eye."
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Draw a labelled diagram of the human eye.",
+      "A far point is 1.5 m. Find the correcting power.",
+      "Explain why the sky is blue.",
+      "Why do planets not twinkle?",
+      "Write four exam points on defects of vision."
+    ],
+    "extra": [
+      "Near point 1.0 m. Find the power for reading at 25 cm.",
+      "Explain Newton's recombination experiment."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "retina",
+      "accommodation",
+      "25",
+      "concave",
+      "violet"
+    ],
+    "intermediate": [
+      "dispersion",
+      "convex",
+      "scattering"
+    ],
+    "advanced": [
+      "−0.50",
+      "blue"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "False",
+      "True",
+      "True",
+      "False",
+      "True"
+    ],
+    "intermediate": [
+      "True",
+      "False",
+      "True"
+    ],
+    "advanced": [
+      "False",
+      "True"
+    ]
+  }
+}

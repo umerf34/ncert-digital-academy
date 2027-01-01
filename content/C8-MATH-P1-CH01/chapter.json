@@ -18,7 +18,7 @@
     "Factors, multiples and prime numbers.",
     "Area of a square and volume of a cube."
   ],
-  "learn_html": "<p>A square number is formed when an integer is multiplied by itself. We write 7 × 7 = 7<sup>2</sup> = 49. Squares of natural numbers are called <strong>perfect squares</strong>: 1, 4, 9, 16, 25, …</p><p>A cube number is formed when an integer is multiplied by itself three times. We write 4 × 4 × 4 = 4<sup>3</sup> = 64. Perfect cubes begin 1, 8, 27, 64, 125, …</p><h3>Why squares have an odd number of factors</h3><p>Factors usually come in pairs. In 36 = 6 × 6 the middle factor is repeated, so 36 has an odd count of factors. Only square numbers have this property. This idea explains the locker puzzle: a locker is toggled once for each factor, so only square-numbered lockers stay open.</p><h3>Units digits of squares</h3><p>A perfect square can end only with 0, 1, 4, 5, 6 or 9. If a number ends with 2, 3, 7 or 8, it is definitely not a square. Ending with 0, 1, 4, 5, 6 or 9 does not prove that the number is a square. For example, 26 ends with 6 but is not a square.</p><p>A square can end only with an even number of zeros. If a number ends with three zeros, its square ends with six zeros.</p><h3>Odd numbers and squares</h3><div class='formula'>1 + 3 + 5 + … + (2n − 1) = n<sup>2</sup></div><p>The difference of consecutive squares is the next odd number: (n + 1)<sup>2</sup> − n<sup>2</sup> = 2n + 1. So if 35<sup>2</sup> = 1225, then 36<sup>2</sup> = 1225 + 71 = 1296, because the 36th odd number is 71.</p><p>Between n<sup>2</sup> and (n + 1)<sup>2</sup> there are 2n whole numbers. Between 16<sup>2</sup> and 17<sup>2</sup> there are 32 numbers.</p><h3>Square roots</h3><p>If y = x<sup>2</sup>, then x is a square root of y. Every positive perfect square has two integer square roots, one positive and one negative. In this class we usually take the positive root, written √y.</p><p>To test a number, write its prime factorisation. If every prime has an even exponent, the number is a perfect square. Pair the factors; the product of one from each pair is the square root.</p><div class='formula'>324 = 2<sup>2</sup> × 3<sup>4</sup> = (2 × 3<sup>2</sup>)<sup>2</sup> = 18<sup>2</sup></div><p>To estimate a root, trap the number between two known squares. For √250: 15<sup>2</sup> = 225 and 16<sup>2</sup> = 256, so √250 is a little less than 16.</p><h3>Cubes</h3><p>A cube of side n units contains n<sup>3</sup> unit cubes. Cubes can end with any digit 0 to 9. The cube of an odd number is odd; the cube of an even number is even. The cube of a 2-digit number has 4, 5 or 6 digits, never 3 digits and never 7 or more.</p><p>The smallest number that is the sum of two positive cubes in two different ways is 1729:</p><div class='formula'>1729 = 1<sup>3</sup> + 12<sup>3</sup> = 9<sup>3</sup> + 10<sup>3</sup></div><p>This is the Hardy–Ramanujan number. Numbers with this property are called taxicab numbers.</p><h3>Cubes and odd numbers</h3><p>Cubes can also be written as sums of consecutive odd numbers:</p><ul><li>1 = 1<sup>3</sup></li><li>3 + 5 = 8 = 2<sup>3</sup></li><li>7 + 9 + 11 = 27 = 3<sup>3</sup></li><li>13 + 15 + 17 + 19 = 64 = 4<sup>3</sup></li></ul><h3>Cube roots</h3><p>If y = x<sup>3</sup>, then x is the cube root of y, written ∛y. In the prime factorisation of a perfect cube, every exponent is a multiple of 3. Group the primes in triplets; the product of one from each triplet is the cube root.</p><div class='formula'>3375 = 3<sup>3</sup> × 5<sup>3</sup> = 15<sup>3</sup>, so ∛3375 = 15</div><h3>A pinch of history</h3><p>Babylonian clay tablets listed squares and cubes for measurement. In Sanskrit, a square was called <em>varga</em> and a cube <em>ghana</em>. The square root was <em>varga-mula</em> and the cube root <em>ghana-mula</em>. The word <em>mula</em> means root, which is why we still say “square root”.</p><h3>Applications</h3><ul><li>Side of a square field = square root of its area.</li><li>Edge of a cube-shaped tank = cube root of its volume.</li><li>Smallest multiplier to make a square or cube: raise each prime exponent to the next even number or next multiple of 3.</li></ul>",
+  "learn_html": "<p>A square number is formed when an integer is multiplied by itself. We write 7 × 7 = 7<sup>2</sup> = 49. Squares of natural numbers are called <strong>perfect squares</strong>: 1, 4, 9, 16, 25, …</p><p>A cube number is formed when an integer is multiplied by itself three times. We write 4 × 4 × 4 = 4<sup>3</sup> = 64. Perfect cubes begin 1, 8, 27, 64, 125, …</p><h3>Why squares have an odd number of factors</h3><p>Factors usually come in pairs. In 36 = 6 × 6 the middle factor is repeated, so 36 has an odd count of factors. Only square numbers have this property. This idea explains the locker puzzle: a locker is toggled once for each factor, so only square-numbered lockers stay open.</p><h3>Units digits of squares</h3><p>A perfect square can end only with 0, 1, 4, 5, 6 or 9. If a number ends with 2, 3, 7 or 8, it is definitely not a square. Ending with 0, 1, 4, 5, 6 or 9 does not prove that the number is a square. For example, 26 ends with 6 but is not a square.</p><p>A square can end only with an even number of zeros. If a number ends with three zeros, its square ends with six zeros.</p><h3>Odd numbers and squares</h3><div class='formula'>\\[1+3+5+\\cdots+(2n-1)=n^{2}\\]</div><p>The difference of consecutive squares is the next odd number: (n + 1)<sup>2</sup> − n<sup>2</sup> = 2n + 1. So if 35<sup>2</sup> = 1225, then 36<sup>2</sup> = 1225 + 71 = 1296, because the 36th odd number is 71.</p><p>Between n<sup>2</sup> and (n + 1)<sup>2</sup> there are 2n whole numbers. Between 16<sup>2</sup> and 17<sup>2</sup> there are 32 numbers.</p><h3>Square roots</h3><p>If y = x<sup>2</sup>, then x is a square root of y. Every positive perfect square has two integer square roots, one positive and one negative. In this class we usually take the positive root, written √y.</p><p>To test a number, write its prime factorisation. If every prime has an even exponent, the number is a perfect square. Pair the factors; the product of one from each pair is the square root.</p><div class='formula'>\\[324 = 2^{2} \\times 3^{4} = (2 \\times 3^{2})^{2} = 18^{2}\\]</div><p>To estimate a root, trap the number between two known squares. For √250: 15<sup>2</sup> = 225 and 16<sup>2</sup> = 256, so √250 is a little less than 16.</p><h3>Cubes</h3><p>A cube of side n units contains n<sup>3</sup> unit cubes. Cubes can end with any digit 0 to 9. The cube of an odd number is odd; the cube of an even number is even. The cube of a 2-digit number has 4, 5 or 6 digits, never 3 digits and never 7 or more.</p><p>The smallest number that is the sum of two positive cubes in two different ways is 1729:</p><div class='formula'>\\[1729 = 1^{3} + 12^{3} = 9^{3} + 10^{3}\\]</div><p>This is the Hardy–Ramanujan number. Numbers with this property are called taxicab numbers.</p><h3>Cubes and odd numbers</h3><p>Cubes can also be written as sums of consecutive odd numbers:</p><ul><li>1 = 1<sup>3</sup></li><li>3 + 5 = 8 = 2<sup>3</sup></li><li>7 + 9 + 11 = 27 = 3<sup>3</sup></li><li>13 + 15 + 17 + 19 = 64 = 4<sup>3</sup></li></ul><h3>Cube roots</h3><p>If y = x<sup>3</sup>, then x is the cube root of y, written ∛y. In the prime factorisation of a perfect cube, every exponent is a multiple of 3. Group the primes in triplets; the product of one from each triplet is the cube root.</p><div class='formula'>\\[3375 = 3^{3} \\times 5^{3} = 15^{3},\\quad \\sqrt[3]{3375}=15\\]</div><h3>A pinch of history</h3><p>Babylonian clay tablets listed squares and cubes for measurement. In Sanskrit, a square was called <em>varga</em> and a cube <em>ghana</em>. The square root was <em>varga-mula</em> and the cube root <em>ghana-mula</em>. The word <em>mula</em> means root, which is why we still say “square root”.</p><h3>Applications</h3><ul><li>Side of a square field = square root of its area.</li><li>Edge of a cube-shaped tank = cube root of its volume.</li><li>Smallest multiplier to make a square or cube: raise each prime exponent to the next even number or next multiple of 3.</li></ul>",
   "exam_points": [
     "A square never ends with 2, 3, 7 or 8.",
     "Even exponents in prime factorisation → perfect square. Multiples of 3 → perfect cube.",
@@ -60,31 +60,38 @@
   "formulas": [
     {
       "name": "Square",
-      "expr": "n² = n × n"
+      "expr": "n² = n × n",
+      "latex": "n^{2} = n \\times n"
     },
     {
       "name": "Cube",
-      "expr": "n³ = n × n × n"
+      "expr": "n³ = n × n × n",
+      "latex": "n^{3} = n \\times n \\times n"
     },
     {
       "name": "Odd-number sum",
-      "expr": "1 + 3 + … + (2n − 1) = n²"
+      "expr": "1 + 3 + … + (2n − 1) = n²",
+      "latex": "1 + 3 + \\cdots + (2n - 1) = n^{2}"
     },
     {
       "name": "Consecutive squares",
-      "expr": "(n + 1)² − n² = 2n + 1"
+      "expr": "(n + 1)² − n² = 2n + 1",
+      "latex": "(n + 1)^{2} - n^{2} = 2n + 1"
     },
     {
       "name": "Numbers between squares",
-      "expr": "Between n² and (n+1)² there are 2n natural numbers"
+      "expr": "Between n² and (n+1)² there are 2n natural numbers",
+      "latex": "\\text{Between } n^{2} \\text{ and } (n+1)^{2} \\text{ there are } 2n \\text{ natural numbers}"
     },
     {
       "name": "Perfect square test",
-      "expr": "Every prime exponent is even"
+      "expr": "Every prime exponent is even",
+      "latex": "\\text{Every prime exponent is even}"
     },
     {
       "name": "Perfect cube test",
-      "expr": "Every prime exponent is a multiple of 3"
+      "expr": "Every prime exponent is a multiple of 3",
+      "latex": "\\text{Every prime exponent is a multiple of } 3"
     }
   ],
   "solved_examples": [
@@ -1138,5 +1145,11 @@
     "Even exponents → square; exponents multiple of 3 → cube.",
     "√ and ∛ undo square and cube.",
     "1729 = 1³ + 12³ = 9³ + 10³."
+  ],
+  "applications": [
+    "The side of a square field is the square root of its area.",
+    "The edge of a cube-shaped box is the cube root of its volume.",
+    "Prime factorisation tells whether a count of tiles can fill a square grid.",
+    "Estimating a root helps when a measured area is not a perfect square."
   ]
 }

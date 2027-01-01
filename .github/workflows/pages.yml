@@ -32,6 +32,8 @@ jobs:
       - name: Fill question banks and generate study PDFs
         run: |
           python3 scripts/fill_questions.py
+          python3 scripts/fill_questions_batch2.py
+          python3 scripts/apply_latex.py
           python3 scripts/generate_pdfs.py
 
       - name: Verify numerical answers and MCQ keys

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 from pathlib import Path
 
 import matplotlib
@@ -15,6 +16,8 @@ from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import cm, mm
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
     Image,
     ListFlowable,
@@ -30,34 +33,35 @@ from reportlab.platypus import (
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE_W, PAGE_H = A4
+pdfmetrics.registerFont(TTFont("DejaVu", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"))
+pdfmetrics.registerFont(TTFont("DejaVuBold", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"))
+
+import sys
+sys.path.insert(0, str(ROOT / "scripts"))
+from published import PUBLISHED
 
 CHAPTERS = [
     {
-        "id": "C10-PHY-CH09",
-        "json": ROOT / "content/C10-PHY-CH09/chapter.json",
-        "class_dir": ROOT / "CLASS-10/PHYSICS",
-        "slug": "light-reflection-refraction",
-    },
-    {
-        "id": "C8-MATH-P1-CH01",
-        "json": ROOT / "content/C8-MATH-P1-CH01/chapter.json",
-        "class_dir": ROOT / "CLASS-8/MATHEMATICS",
-        "slug": "a-square-and-a-cube",
-    },
+        "id": cid,
+        "json": meta["json"],
+        "class_dir": ROOT / meta["class_dir"],
+        "slug": meta["slug"],
+    }
+    for cid, meta in PUBLISHED.items()
 ]
 
 
 def styles():
     ss = getSampleStyleSheet()
-    ss.add(ParagraphStyle(name="CoverTitle", fontName="Times-Bold", fontSize=22, leading=26, alignment=TA_CENTER, spaceAfter=12))
-    ss.add(ParagraphStyle(name="H1", fontName="Times-Bold", fontSize=16, leading=20, spaceBefore=12, spaceAfter=8, textColor=colors.HexColor("#0f4c5c")))
-    ss.add(ParagraphStyle(name="H2", fontName="Times-Bold", fontSize=13, leading=16, spaceBefore=10, spaceAfter=6, textColor=colors.HexColor("#1c2430")))
-    ss.add(ParagraphStyle(name="Body", fontName="Times-Roman", fontSize=11, leading=15, alignment=TA_JUSTIFY, spaceAfter=6))
-    ss.add(ParagraphStyle(name="Small", fontName="Times-Roman", fontSize=9, leading=12, textColor=colors.HexColor("#333333")))
-    ss.add(ParagraphStyle(name="Center", fontName="Times-Roman", fontSize=11, leading=14, alignment=TA_CENTER))
-    ss.add(ParagraphStyle(name="Formula", fontName="Times-Bold", fontSize=11, leading=14, alignment=TA_CENTER, spaceBefore=4, spaceAfter=8, textColor=colors.HexColor("#0f4c5c")))
-    ss.add(ParagraphStyle(name="Footer", fontName="Times-Roman", fontSize=8, alignment=TA_CENTER))
-    ss.add(ParagraphStyle(name="Q", fontName="Times-Roman", fontSize=11, leading=14, spaceBefore=4, spaceAfter=2))
+    ss.add(ParagraphStyle(name="CoverTitle", fontName="DejaVuBold", fontSize=20, leading=24, alignment=TA_CENTER, spaceAfter=12))
+    ss.add(ParagraphStyle(name="H1", fontName="DejaVuBold", fontSize=15, leading=19, spaceBefore=12, spaceAfter=8, textColor=colors.HexColor("#0f4c5c")))
+    ss.add(ParagraphStyle(name="H2", fontName="DejaVuBold", fontSize=12, leading=16, spaceBefore=10, spaceAfter=6, textColor=colors.HexColor("#1c2430")))
+    ss.add(ParagraphStyle(name="Body", fontName="DejaVu", fontSize=10, leading=14, alignment=TA_JUSTIFY, spaceAfter=6))
+    ss.add(ParagraphStyle(name="Small", fontName="DejaVu", fontSize=8.5, leading=11, textColor=colors.HexColor("#333333")))
+    ss.add(ParagraphStyle(name="Center", fontName="DejaVu", fontSize=10, leading=14, alignment=TA_CENTER))
+    ss.add(ParagraphStyle(name="Formula", fontName="DejaVuBold", fontSize=11, leading=14, alignment=TA_CENTER, spaceBefore=4, spaceAfter=8, textColor=colors.HexColor("#0f4c5c")))
+    ss.add(ParagraphStyle(name="Footer", fontName="DejaVu", fontSize=8, alignment=TA_CENTER))
+    ss.add(ParagraphStyle(name="Q", fontName="DejaVu", fontSize=10, leading=14, spaceBefore=4, spaceAfter=2))
     return ss
 
 
@@ -69,7 +73,7 @@ def header_footer(canvas, doc, title):
     canvas.setStrokeColor(colors.HexColor("#0f4c5c"))
     canvas.setLineWidth(1)
     canvas.line(18 * mm, PAGE_H - 14 * mm, PAGE_W - 18 * mm, PAGE_H - 14 * mm)
-    canvas.setFont("Times-Roman", 8)
+    canvas.setFont("DejaVu", 8)
     canvas.setFillColor(colors.HexColor("#0f4c5c"))
     canvas.drawString(18 * mm, PAGE_H - 12 * mm, "NCERT Digital Academy  ·  2026-27")
     canvas.drawRightString(PAGE_W - 18 * mm, PAGE_H - 12 * mm, title[:60])
@@ -247,6 +251,50 @@ def diagram_square(tmpdir: Path):
     return paths
 
 
+def pdf_clean(text: str) -> str:
+    text = text.replace("\\(", "").replace("\\)", "").replace("\\[", "").replace("\\]", "")
+    text = re.sub(r"\\frac\{([^{}]+)\}\{([^{}]+)\}", r"(\1)/(\2)", text)
+    text = text.replace("\\rho", "ρ").replace("\\,", " ").replace("\\quad", " ")
+    text = text.replace("^{2}", "²").replace("^{3}", "³").replace("^{6}", "⁶")
+    text = text.replace("\\times", "×").replace("\\cdots", "…")
+    return text
+
+
+def mathtext_safe(latex: str) -> str:
+    text = latex
+    text = text.replace(r"\text{", r"\mathrm{")
+    text = text.replace(r"\quad", r"\ ")
+    text = text.replace(r"\,", r"\ ")
+    text = text.replace(r"\cdots", r"\ldots")
+    return text
+
+
+def render_latex(latex: str, path: Path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fig = plt.figure(figsize=(6.8, 0.62))
+    fig.patch.set_facecolor("white")
+    fig.text(0.02, 0.45, f"${mathtext_safe(latex)}$", fontsize=15, color="#0f4c5c")
+    fig.savefig(path, dpi=160, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+    return path
+
+
+def math_flowable(latex: str, folder: Path, name: str):
+    if latex.strip().startswith(r"\text{"):
+        plain = latex.replace(r"\text{", "").replace(r"\mathrm{", "").rstrip("}").replace(r"\ ", " ")
+        return P(plain, "Formula")
+    img_path = render_latex(latex, folder / f"{name}.png")
+    from PIL import Image as PILImage
+    with PILImage.open(img_path) as im:
+        w, h = im.size
+    natural_w = w * 72 / 160
+    draw_w = min(11 * cm, max(3.2 * cm, natural_w))
+    draw_h = draw_w * h / w
+    flow = Image(str(img_path), width=draw_w, height=draw_h)
+    flow.hAlign = "CENTER"
+    return flow
+
+
 def img(path: Path, width=15 * cm):
     im = Image(str(path), width=width, height=width * 0.48)
     im.hAlign = "CENTER"
@@ -299,39 +347,38 @@ def build_study(data, out: Path, diagrams):
             repl = "\n\n"
         text = text.replace(tag, repl)
     text = text.replace("&nbsp;", " ")
+    math_dir = ROOT / "content" / data["id"] / "math"
+    eq_i = 0
     for para in [p.strip() for p in text.split("\n") if p.strip()]:
         if para in data.get("exam_points", []):
             continue
-        story.append(P(para))
-    if data["id"].startswith("C10"):
-        story += [img(diagrams["reflection"]), img(diagrams["concave"]), img(diagrams["refraction"]), img(diagrams["lens"])]
-    else:
-        story += [img(diagrams["square"], 9 * cm), img(diagrams["odds"], 12 * cm), img(diagrams["cube"], 9 * cm)]
+        stripped = para.strip()
+        if stripped.startswith("\\[") and stripped.endswith("\\]"):
+            eq_i += 1
+            story.append(math_flowable(stripped[2:-2], math_dir, f"study-eq-{eq_i}"))
+        else:
+            story.append(P(pdf_clean(para)))
+    for key, width in diagrams.get("_order", []):
+        story.append(img(diagrams[key], width))
     story += [P("4. Definitions", "H1")]
     story.append(table([["Term", "Meaning"]] + [[d["term"], d["meaning"]] for d in data["definitions"]], [5 * cm, 11 * cm]))
     story += [P("5. Formulae", "H1")]
-    for f in data["formulas"]:
-        story.append(P(f"{f['name']}: {f['expr']}", "Formula"))
+    math_dir = ROOT / "content" / data["id"] / "math"
+    for i, f in enumerate(data["formulas"], start=1):
+        story.append(P(f"{i}. {f['name']}", "Body"))
+        if f.get("latex"):
+            story.append(math_flowable(f["latex"], math_dir, f"formula-{i}"))
+        else:
+            story.append(P(f["expr"], "Formula"))
     story += [P("6. Solved examples", "H1")]
     for ex in data["solved_examples"]:
         story.append(P(ex["q"], "H2"))
         story.append(numbered(ex["steps"]))
         story.append(P(f"<b>Answer:</b> {ex['answer']}"))
     story += [P("7. Real-world applications", "H1")]
-    if data["id"].startswith("C10"):
-        story.append(bullets([
-            "Headlights and torches use concave mirrors to send a nearly parallel beam.",
-            "Vehicle rear-view mirrors are convex so the driver sees an erect, wide view.",
-            "A magnifying glass is a convex lens used with the object inside the focal length.",
-            "Opticians write lens power in dioptres, which add when thin lenses are placed in contact.",
-        ]))
-    else:
-        story.append(bullets([
-            "The side of a square field is the square root of its area.",
-            "The edge of a cube-shaped box is the cube root of its volume.",
-            "Prime factorisation tells a carpenter or a student whether a count of tiles can fill a square grid.",
-            "Estimating a root helps when a measured area is not a perfect square.",
-        ]))
+    story.append(bullets(data.get("applications") or [
+        "Use the ideas of this chapter in everyday observations and in the NCERT activities.",
+    ]))
     story += [P("8. Summary", "H1"), bullets(data["summary"])]
     story += [P("9. Exam points", "H1"), bullets(data["exam_points"])]
     doc.build(story, onFirstPage=lambda c, d: header_footer(c, d, data["title"]), onLaterPages=lambda c, d: header_footer(c, d, data["title"]))
@@ -346,8 +393,13 @@ def build_lecture(data, out: Path):
     for i, step in enumerate(data["lesson_steps"], start=1):
         story += [P(f"Lesson beat {i}: {step['title']}", "H1"), P(step["body"])]
     story += [P("Board formulae", "H1")]
-    for f in data["formulas"]:
-        story.append(P(f"{f['name']}: {f['expr']}", "Formula"))
+    math_dir = ROOT / "content" / data["id"] / "math"
+    for i, f in enumerate(data["formulas"], start=1):
+        story.append(P(f["name"], "Body"))
+        if f.get("latex"):
+            story.append(math_flowable(f["latex"], math_dir, f"lec-{i}"))
+        else:
+            story.append(P(f["expr"], "Formula"))
     story += [P("Worked classroom examples", "H1")]
     for ex in data["solved_examples"][:4]:
         story.append(P(ex["q"], "H2"))
@@ -365,8 +417,12 @@ def build_revision(data, out: Path):
     story = [P(f"One-page revision: {data['title']}", "H1"), P(f"Class {data['class']} · {data['subject']} · NCERT Ch {data['ncert_chapter_no']}", "Center")]
     story.append(bullets(data["revision_points"]))
     story.append(P("Must-know formulae", "H2"))
-    for f in data["formulas"]:
-        story.append(P(f"{f['name']}: {f['expr']}", "Formula"))
+    math_dir = ROOT / "content" / data["id"] / "math"
+    for i, f in enumerate(data["formulas"], start=1):
+        if f.get("latex") and not f["latex"].strip().startswith(r"\text{"):
+            story.append(math_flowable(f["latex"], math_dir, f"rev-{i}"))
+        else:
+            story.append(P(f"{f['name']}: {f['expr']}", "Formula"))
     story.append(P("Quick check", "H2"))
     for kc in data["knowledge_check"]:
         story.append(P(f"• {kc['q']}"))
@@ -380,8 +436,14 @@ def build_formulas(data, out: Path):
     story += [P("Definitions", "H1")]
     story.append(table([["Term", "Meaning"]] + [[d["term"], d["meaning"]] for d in data["definitions"]], [5 * cm, 11 * cm]))
     story += [Spacer(1, 0.4 * cm), P("Formulae and relations", "H1")]
-    story.append(table([["Name", "Relation"]] + [[f["name"], f["expr"]] for f in data["formulas"]], [6 * cm, 10 * cm]))
-    if data["id"].startswith("C10"):
+    math_dir = ROOT / "content" / data["id"] / "math"
+    for i, f in enumerate(data["formulas"], start=1):
+        story.append(P(f["name"], "H2"))
+        if f.get("latex"):
+            story.append(math_flowable(f["latex"], math_dir, f"sheet-{i}"))
+        else:
+            story.append(P(f["expr"], "Formula"))
+    if data["id"] == "C10-PHY-CH09":
         story += [P("Sign convention reminders", "H1"), bullets([
             "Object distance u is negative.",
             "Concave mirror and concave lens: f is negative.",
@@ -461,8 +523,9 @@ def build_mcq(data, out: Path):
 
 
 def tf_answers(data):
-    # Deterministic keys matching worksheet statements
-    if data["id"].startswith("C10"):
+    if data.get("tf_answers"):
+        return data["tf_answers"]
+    if data["id"] == "C10-PHY-CH09":
         return {
             "basic": ["False", "True", "False", "True", "False"],
             "intermediate": ["True", "False", "True"],
@@ -476,7 +539,9 @@ def tf_answers(data):
 
 
 def fill_answers(data):
-    if data["id"].startswith("C10"):
+    if data.get("fill_answers"):
+        return data["fill_answers"]
+    if data["id"] == "C10-PHY-CH09":
         return {
             "basic": ["reflection", "pole", "2", "dioptre", "towards"],
             "intermediate": ["−v/u", "1/f", "c/v"],
@@ -560,10 +625,106 @@ def build_summary(data, out: Path):
     doc.build(story, onFirstPage=lambda c, d: header_footer(c, d, data["title"]), onLaterPages=lambda c, d: header_footer(c, d, data["title"]))
 
 
+def diagram_eye(tmpdir: Path):
+    paths = {}
+    fig, ax = plt.subplots(figsize=(6.2, 2.8))
+    ax.set_xlim(0, 10)
+    ax.set_ylim(0, 5)
+    ax.axis("off")
+    eye = plt.Circle((7.2, 2.5), 1.6, fill=False, lw=2, color="#0f4c5c")
+    ax.add_patch(eye)
+    ax.plot([5.7, 5.7], [1.6, 3.4], color="#c45c26", lw=3)
+    ax.annotate("", xy=(8.6, 2.5), xytext=(1.2, 3.4), arrowprops=dict(arrowstyle="->", color="#1f7a4d"))
+    ax.annotate("", xy=(8.6, 2.5), xytext=(1.2, 1.6), arrowprops=dict(arrowstyle="->", color="#1f7a4d"))
+    ax.text(0.4, 4.4, "Distant object")
+    ax.text(5.3, 3.6, "Eye lens")
+    ax.text(8.3, 1.0, "Retina")
+    ax.set_title("Normal eye: image of a distant object on the retina")
+    paths["eye"] = save_fig(fig, tmpdir / "eye.png")
+
+    fig, ax = plt.subplots(figsize=(6.2, 2.6))
+    ax.set_xlim(0, 10)
+    ax.set_ylim(0, 4)
+    ax.axis("off")
+    ax.add_patch(plt.Polygon([[4.2, 0.6], [6.4, 2.0], [4.2, 3.4]], closed=True, fill=False, lw=2, color="#0f4c5c"))
+    ax.annotate("", xy=(4.3, 2.0), xytext=(0.6, 2.0), arrowprops=dict(arrowstyle="->", color="#c45c26"))
+    colours = ["#7b2cbf", "#3a0ca3", "#4361ee", "#2a9d8f", "#e9c46a", "#f4a261", "#e76f51"]
+    for i, col in enumerate(colours):
+        ax.annotate("", xy=(9.2, 0.6 + i * 0.4), xytext=(6.2, 2.0), arrowprops=dict(arrowstyle="->", color=col))
+    ax.set_title("A prism disperses white light: violet bends most, red least")
+    paths["prism"] = save_fig(fig, tmpdir / "prism.png")
+    paths["_order"] = [("eye", 14 * cm), ("prism", 14 * cm)]
+    return paths
+
+
+def diagram_electricity(tmpdir: Path):
+    paths = {}
+    fig, ax = plt.subplots(figsize=(6.2, 2.6))
+    ax.set_xlim(0, 10)
+    ax.set_ylim(0, 4)
+    ax.axis("off")
+    ax.plot([1, 3, 3, 7, 7, 9, 9, 1, 1], [2, 2, 3.2, 3.2, 2, 2, 0.8, 0.8, 2], color="#0f4c5c", lw=2)
+    ax.add_patch(plt.Rectangle((4.2, 2.9), 1.6, 0.6, fill=False, lw=2))
+    ax.text(4.5, 3.05, "R")
+    ax.text(0.4, 2.1, "+")
+    ax.text(0.4, 0.6, "Battery")
+    ax.set_title("A simple circuit: current, potential difference and resistance")
+    paths["circuit"] = save_fig(fig, tmpdir / "circuit.png")
+
+    fig, ax = plt.subplots(figsize=(6.2, 2.4))
+    xs = [1, 2, 3, 4, 5]
+    ys = [0.5, 1.0, 1.5, 2.0, 2.5]
+    ax.plot(xs, ys, "o-", color="#c45c26")
+    ax.set_xlabel("Current I (A)")
+    ax.set_ylabel("V (V)")
+    ax.set_title("Ohm's law: V proportional to I if R is constant")
+    ax.grid(True, alpha=0.3)
+    paths["ohm"] = save_fig(fig, tmpdir / "ohm.png")
+    paths["_order"] = [("circuit", 14 * cm), ("ohm", 12 * cm)]
+    return paths
+
+
+def diagram_magnet(tmpdir: Path):
+    paths = {}
+    fig, ax = plt.subplots(figsize=(5.2, 3.4))
+    ax.set_xlim(-3, 3)
+    ax.set_ylim(-3, 3)
+    ax.set_aspect("equal")
+    ax.axis("off")
+    ax.plot([0], [0], "o", color="#c45c26", ms=10)
+    for r in (0.8, 1.4, 2.0):
+        circ = plt.Circle((0, 0), r, fill=False, color="#0f4c5c")
+        ax.add_patch(circ)
+    ax.set_title("Magnetic field lines around a straight wire are circles")
+    paths["wire"] = save_fig(fig, tmpdir / "wire.png")
+
+    fig, ax = plt.subplots(figsize=(6.0, 2.6))
+    ax.set_xlim(0, 10)
+    ax.set_ylim(0, 4)
+    ax.axis("off")
+    for x in (2.2, 3.2, 4.2, 5.2, 6.2, 7.2):
+        ax.add_patch(plt.Circle((x, 2.0), 0.45, fill=False, lw=2, color="#0f4c5c"))
+    ax.annotate("", xy=(9.0, 2.0), xytext=(1.0, 2.0), arrowprops=dict(arrowstyle="->", color="#c45c26"))
+    ax.set_title("A solenoid: field inside is nearly uniform")
+    paths["solenoid"] = save_fig(fig, tmpdir / "solenoid.png")
+    paths["_order"] = [("wire", 10 * cm), ("solenoid", 14 * cm)]
+    return paths
+
+
 def generate_one(meta):
     data = json.loads(meta["json"].read_text())
     tmp = ROOT / "content" / meta["id"] / "diagrams"
-    diagrams = diagram_light(tmp) if meta["id"].startswith("C10") else diagram_square(tmp)
+    makers = {
+        "C10-PHY-CH09": (diagram_light, [("reflection", 15 * cm), ("concave", 15 * cm), ("refraction", 15 * cm), ("lens", 15 * cm)]),
+        "C8-MATH-P1-CH01": (diagram_square, [("square", 9 * cm), ("odds", 12 * cm), ("cube", 9 * cm)]),
+        "C10-PHY-CH10": (diagram_eye, None),
+        "C10-PHY-CH11": (diagram_electricity, None),
+        "C10-PHY-CH12": (diagram_magnet, None),
+    }
+    maker, order = makers[meta["id"]]
+    diagrams = maker(tmp)
+    if order:
+        diagrams["_order"] = order
     d = meta["class_dir"]
     slug = meta["slug"]
     mapping = {

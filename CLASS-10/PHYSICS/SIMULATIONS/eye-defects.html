@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eye defects and correcting lenses</title>
+  <style>
+    body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #f6f1e8; color: #1c2430; }
+    header, main { padding: 12px 16px; }
+    canvas { width: 100%; max-width: 920px; background: #fff; border: 1px solid #d9d0c1; border-radius: 12px; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 8px 0; }
+    .card { background: #fff; border: 1px solid #d9d0c1; border-radius: 12px; padding: 10px 12px; max-width: 920px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Eye defects and correcting lenses</h1>
+    <p>Choose a defect. The model shows where a distant or near object is focused, then adds the correcting lens. Power uses P = 1/f with f in metres.</p>
+  </header>
+  <main>
+    <div class="row">
+      <label>Eye
+        <select id="defect">
+          <option value="normal">Normal eye</option>
+          <option value="myopia">Myopia</option>
+          <option value="hyper">Hypermetropia</option>
+        </select>
+      </label>
+      <label>Object
+        <select id="obj">
+          <option value="far">Distant object</option>
+          <option value="near">Near object at 25 cm</option>
+        </select>
+      </label>
+      <label><input id="correct" type="checkbox"> Use correcting lens</label>
+      <label>Far point / near point (m) <input id="point" type="range" min="0.5" max="2.5" step="0.05" value="1.25"></label>
+      <span id="pval"></span>
+    </div>
+    <canvas id="c" width="920" height="320"></canvas>
+    <div class="card" id="out"></div>
+  </main>
+  <script>
+    const c = document.getElementById("c");
+    const ctx = c.getContext("2d");
+    function draw() {
+      const defect = document.getElementById("defect").value;
+      const obj = document.getElementById("obj").value;
+      const correct = document.getElementById("correct").checked;
+      const point = Number(document.getElementById("point").value);
+      document.getElementById("pval").textContent = point.toFixed(2) + " m";
+      ctx.clearRect(0, 0, c.width, c.height);
+      ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, c.width, c.height);
+      const eyeX = 620, retina = 760, axis = 160;
+      ctx.strokeStyle = "#0f4c5c"; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.arc(eyeX + 40, axis, 90, -1.1, 1.1); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(retina, axis - 70); ctx.lineTo(retina, axis + 70); ctx.stroke();
+      ctx.fillStyle = "#1c2430"; ctx.font = "14px sans-serif";
+      ctx.fillText("Eye lens", eyeX - 10, axis - 80);
+      ctx.fillText("Retina", retina - 10, axis + 90);
+      let focus = retina;
+      let note = "Normal eye: the image falls on the retina.";
+      if (defect === "myopia" && obj === "far" && !correct) { focus = retina - 70; note = "Myopia: distant rays focus in front of the retina."; }
+      if (defect === "hyper" && obj === "near" && !correct) { focus = retina + 70; note = "Hypermetropia: near rays would focus behind the retina."; }
+      if (correct && defect === "myopia") note = "A concave lens diverges the rays so the image returns to the retina.";
+      if (correct && defect === "hyper") note = "A convex lens converges the rays so the image returns to the retina.";
+      if (correct && defect !== "normal") {
+        ctx.strokeStyle = defect === "myopia" ? "#1d6fd8" : "#c45c26";
+        ctx.beginPath();
+        if (defect === "myopia") { ctx.moveTo(500, axis - 50); ctx.quadraticCurveTo(520, axis, 500, axis + 50); }
+        else { ctx.moveTo(500, axis - 50); ctx.quadraticCurveTo(480, axis, 500, axis + 50); }
+        ctx.stroke();
+        ctx.fillText(defect === "myopia" ? "Concave lens" : "Convex lens", 450, axis - 60);
+      }
+      ctx.strokeStyle = "#c45c26"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(40, axis - 40); ctx.lineTo(eyeX, axis - 40); ctx.lineTo(focus, axis); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(40, axis + 40); ctx.lineTo(eyeX, axis + 40); ctx.lineTo(focus, axis); ctx.stroke();
+      ctx.fillStyle = focus === retina || correct ? "#1f7a4d" : "#b42318";
+      ctx.fillText(focus === retina || (correct && defect !== "normal") ? "Clear image" : "Blurred image", focus - 20, axis - 12);
+
+      let powerText = "No correcting lens needed for this model case.";
+      if (defect === "myopia") {
+        const P = -1 / point;
+        powerText = `Far point ${point.toFixed(2)} m → f = −${point.toFixed(2)} m → P = ${P.toFixed(2)} D.`;
+      } else if (defect === "hyper") {
+        const u = -0.25, v = -point;
+        const f = 1 / (1 / v - 1 / u);
+        const P = 1 / f;
+        powerText = `Near point ${point.toFixed(2)} m, reading at 0.25 m → f = ${f.toFixed(3)} m → P = +${P.toFixed(2)} D.`;
+      }
+      document.getElementById("out").innerHTML = `<p>${note}</p><p>${powerText}</p><p>This is a ray model for Class 10. It does not include the cornea's full optics.</p>`;
+    }
+    ["defect", "obj", "correct", "point"].forEach((id) => document.getElementById(id).addEventListener("input", draw));
+    draw();
+  </script>
+</body>
+</html>

@@ -20,7 +20,7 @@
     "A plane mirror forms a virtual, erect image of the same size.",
     "Fractions, reciprocals and simple algebra."
   ],
-  "learn_html": "<p>We see an object when light from it enters our eyes. In this chapter we treat light as travelling in straight lines, called rays. Two everyday changes in a ray's path are reflection and refraction.</p><h3>Reflection</h3><p>A smooth surface such as a mirror sends most of the incident light back. The laws of reflection hold for plane and curved mirrors:</p><ul><li>The angle of incidence equals the angle of reflection.</li><li>The incident ray, the reflected ray and the normal at the point of incidence lie in one plane.</li></ul><p>A plane mirror forms a virtual, erect image, the same size as the object, as far behind the mirror as the object is in front, and laterally inverted.</p><h3>Spherical mirrors</h3><p>A spherical mirror is a polished part of a sphere. If the reflecting surface is hollowed inwards it is a <strong>concave</strong> mirror. If it bulges outwards it is a <strong>convex</strong> mirror.</p><ul><li><strong>Pole (P)</strong>: centre of the reflecting surface.</li><li><strong>Centre of curvature (C)</strong>: centre of the sphere of which the mirror is a part. It is not on the mirror.</li><li><strong>Radius of curvature (R)</strong>: distance PC.</li><li><strong>Principal axis</strong>: the line through P and C.</li><li><strong>Principal focus (F)</strong>: for a concave mirror, rays parallel to the principal axis meet at F after reflection. For a convex mirror they appear to come from F.</li><li><strong>Focal length (f)</strong>: distance PF. For small apertures, R = 2f.</li><li><strong>Aperture</strong>: diameter of the reflecting surface.</li></ul><div class='formula'>R = 2f</div><h3>Images by a concave mirror</h3><table><thead><tr><th>Object position</th><th>Image position</th><th>Size</th><th>Nature</th></tr></thead><tbody><tr><td>At infinity</td><td>At F</td><td>Highly diminished</td><td>Real, inverted</td></tr><tr><td>Beyond C</td><td>Between F and C</td><td>Diminished</td><td>Real, inverted</td></tr><tr><td>At C</td><td>At C</td><td>Same size</td><td>Real, inverted</td></tr><tr><td>Between C and F</td><td>Beyond C</td><td>Enlarged</td><td>Real, inverted</td></tr><tr><td>At F</td><td>At infinity</td><td>—</td><td>No finite image</td></tr><tr><td>Between P and F</td><td>Behind the mirror</td><td>Enlarged</td><td>Virtual, erect</td></tr></tbody></table><p>Concave mirrors are used in torches, headlights, shaving mirrors, dentists' mirrors and solar furnaces.</p><h3>Images by a convex mirror</h3><p>A convex mirror always forms a virtual, erect and diminished image between P and F, behind the mirror. Drivers use convex rear-view mirrors because the image is erect and the field of view is wide.</p><h3>Ray rules for mirrors</h3><ol><li>A ray parallel to the principal axis passes through F after reflection from a concave mirror, or appears to diverge from F for a convex mirror.</li><li>A ray through F (or directed towards F) becomes parallel to the principal axis.</li><li>A ray through C (or directed towards C) retraces its path.</li><li>A ray to the pole reflects with equal angles to the principal axis.</li></ol><h3>NCERT sign convention for mirrors</h3><ul><li>The pole is the origin. The object is always on the left.</li><li>Distances measured in the direction of incident light are positive; opposite distances are negative.</li><li>Heights above the principal axis are positive; below it, negative.</li></ul><p>So u is always negative. For a concave mirror f and R are negative. For a convex mirror f and R are positive.</p><div class='formula'>1/v + 1/u = 1/f &nbsp;&nbsp; m = h′/h = −v/u</div><p>A negative magnification means a real, inverted image. A positive magnification means a virtual, erect image.</p><h3>Refraction</h3><p>When light goes from one transparent medium to another, it changes speed and usually changes direction. This is refraction. A pencil in water looks bent, and a coin in a bowl appears raised, because of refraction.</p><p>Light bends towards the normal when it enters a denser medium, and away from the normal when it enters a rarer medium. A ray along the normal goes straight through.</p><p>Through a rectangular glass slab, the emergent ray is parallel to the incident ray but shifted sideways. The shift is called lateral displacement.</p><div class='formula'>Absolute refractive index n = c / v</div><p>Here c is the speed of light in vacuum (about 3 × 10<sup>8</sup> m/s) and v is the speed in the medium. For two media, Snell's law is n<sub>1</sub> sin i = n<sub>2</sub> sin r. The relative refractive index of medium 2 with respect to medium 1 is n<sub>21</sub> = n<sub>2</sub>/n<sub>1</sub> = sin i / sin r when light travels from 1 to 2.</p><h3>Spherical lenses</h3><p>A convex (converging) lens is thicker in the middle. A concave (diverging) lens is thinner in the middle. Important terms: optical centre O, principal axis, principal foci F<sub>1</sub> and F<sub>2</sub>, focal length, and aperture.</p><h3>Images by a convex lens</h3><table><thead><tr><th>Object position</th><th>Image position</th><th>Size</th><th>Nature</th></tr></thead><tbody><tr><td>At infinity</td><td>At F<sub>2</sub></td><td>Highly diminished</td><td>Real, inverted</td></tr><tr><td>Beyond 2F<sub>1</sub></td><td>Between F<sub>2</sub> and 2F<sub>2</sub></td><td>Diminished</td><td>Real, inverted</td></tr><tr><td>At 2F<sub>1</sub></td><td>At 2F<sub>2</sub></td><td>Same size</td><td>Real, inverted</td></tr><tr><td>Between F<sub>1</sub> and 2F<sub>1</sub></td><td>Beyond 2F<sub>2</sub></td><td>Enlarged</td><td>Real, inverted</td></tr><tr><td>At F<sub>1</sub></td><td>At infinity</td><td>—</td><td>No finite image</td></tr><tr><td>Between O and F<sub>1</sub></td><td>Same side as object</td><td>Enlarged</td><td>Virtual, erect</td></tr></tbody></table><p>A concave lens always forms a virtual, erect and diminished image on the same side as the object.</p><h3>Sign convention and formulae for lenses</h3><p>Distances are measured from the optical centre. The focal length of a convex lens is positive; of a concave lens, negative. Object distance u is negative.</p><div class='formula'>1/v − 1/u = 1/f &nbsp;&nbsp; m = h′/h = v/u &nbsp;&nbsp; P = 1/f (f in metres)</div><p>The SI unit of power is the dioptre (D). 1 D is the power of a lens of focal length 1 m. Convex lenses have positive power; concave lenses have negative power. For thin lenses in contact, P = P<sub>1</sub> + P<sub>2</sub> + …</p><h3>Real-world uses</h3><ul><li>Convex lenses: cameras, magnifying glasses, projectors, the eye's lens.</li><li>Concave lenses: peepholes, some spectacles, spreading a beam.</li><li>The lens formula is used by opticians together with power in dioptres.</li></ul>",
+  "learn_html": "<p>We see an object when light from it enters our eyes. In this chapter we treat light as travelling in straight lines, called rays. Two everyday changes in a ray's path are reflection and refraction.</p><h3>Reflection</h3><p>A smooth surface such as a mirror sends most of the incident light back. The laws of reflection hold for plane and curved mirrors:</p><ul><li>The angle of incidence equals the angle of reflection.</li><li>The incident ray, the reflected ray and the normal at the point of incidence lie in one plane.</li></ul><p>A plane mirror forms a virtual, erect image, the same size as the object, as far behind the mirror as the object is in front, and laterally inverted.</p><h3>Spherical mirrors</h3><p>A spherical mirror is a polished part of a sphere. If the reflecting surface is hollowed inwards it is a <strong>concave</strong> mirror. If it bulges outwards it is a <strong>convex</strong> mirror.</p><ul><li><strong>Pole (P)</strong>: centre of the reflecting surface.</li><li><strong>Centre of curvature (C)</strong>: centre of the sphere of which the mirror is a part. It is not on the mirror.</li><li><strong>Radius of curvature (R)</strong>: distance PC.</li><li><strong>Principal axis</strong>: the line through P and C.</li><li><strong>Principal focus (F)</strong>: for a concave mirror, rays parallel to the principal axis meet at F after reflection. For a convex mirror they appear to come from F.</li><li><strong>Focal length (f)</strong>: distance PF. For small apertures, \\(R = 2f\\).</li><li><strong>Aperture</strong>: diameter of the reflecting surface.</li></ul><div class='formula'>\\[R = 2f\\]</div><h3>Images by a concave mirror</h3><table><thead><tr><th>Object position</th><th>Image position</th><th>Size</th><th>Nature</th></tr></thead><tbody><tr><td>At infinity</td><td>At F</td><td>Highly diminished</td><td>Real, inverted</td></tr><tr><td>Beyond C</td><td>Between F and C</td><td>Diminished</td><td>Real, inverted</td></tr><tr><td>At C</td><td>At C</td><td>Same size</td><td>Real, inverted</td></tr><tr><td>Between C and F</td><td>Beyond C</td><td>Enlarged</td><td>Real, inverted</td></tr><tr><td>At F</td><td>At infinity</td><td>—</td><td>No finite image</td></tr><tr><td>Between P and F</td><td>Behind the mirror</td><td>Enlarged</td><td>Virtual, erect</td></tr></tbody></table><p>Concave mirrors are used in torches, headlights, shaving mirrors, dentists' mirrors and solar furnaces.</p><h3>Images by a convex mirror</h3><p>A convex mirror always forms a virtual, erect and diminished image between P and F, behind the mirror. Drivers use convex rear-view mirrors because the image is erect and the field of view is wide.</p><h3>Ray rules for mirrors</h3><ol><li>A ray parallel to the principal axis passes through F after reflection from a concave mirror, or appears to diverge from F for a convex mirror.</li><li>A ray through F (or directed towards F) becomes parallel to the principal axis.</li><li>A ray through C (or directed towards C) retraces its path.</li><li>A ray to the pole reflects with equal angles to the principal axis.</li></ol><h3>NCERT sign convention for mirrors</h3><ul><li>The pole is the origin. The object is always on the left.</li><li>Distances measured in the direction of incident light are positive; opposite distances are negative.</li><li>Heights above the principal axis are positive; below it, negative.</li></ul><p>So u is always negative. For a concave mirror f and R are negative. For a convex mirror f and R are positive.</p><div class='formula'>\\[\\frac{1}{v}+\\frac{1}{u}=\\frac{1}{f},\\qquad m=\\frac{h'}{h}=-\\frac{v}{u}\\]</div><p>A negative magnification means a real, inverted image. A positive magnification means a virtual, erect image.</p><h3>Refraction</h3><p>When light goes from one transparent medium to another, it changes speed and usually changes direction. This is refraction. A pencil in water looks bent, and a coin in a bowl appears raised, because of refraction.</p><p>Light bends towards the normal when it enters a denser medium, and away from the normal when it enters a rarer medium. A ray along the normal goes straight through.</p><p>Through a rectangular glass slab, the emergent ray is parallel to the incident ray but shifted sideways. The shift is called lateral displacement.</p><div class='formula'>\\[n = \\frac{c}{v}\\]</div><p>Here c is the speed of light in vacuum (about 3 × 10<sup>8</sup> m/s) and v is the speed in the medium. For two media, Snell's law is n<sub>1</sub> sin i = n<sub>2</sub> sin r. The relative refractive index of medium 2 with respect to medium 1 is n<sub>21</sub> = n<sub>2</sub>/n<sub>1</sub> = sin i / sin r when light travels from 1 to 2.</p><h3>Spherical lenses</h3><p>A convex (converging) lens is thicker in the middle. A concave (diverging) lens is thinner in the middle. Important terms: optical centre O, principal axis, principal foci F<sub>1</sub> and F<sub>2</sub>, focal length, and aperture.</p><h3>Images by a convex lens</h3><table><thead><tr><th>Object position</th><th>Image position</th><th>Size</th><th>Nature</th></tr></thead><tbody><tr><td>At infinity</td><td>At F<sub>2</sub></td><td>Highly diminished</td><td>Real, inverted</td></tr><tr><td>Beyond 2F<sub>1</sub></td><td>Between F<sub>2</sub> and 2F<sub>2</sub></td><td>Diminished</td><td>Real, inverted</td></tr><tr><td>At 2F<sub>1</sub></td><td>At 2F<sub>2</sub></td><td>Same size</td><td>Real, inverted</td></tr><tr><td>Between F<sub>1</sub> and 2F<sub>1</sub></td><td>Beyond 2F<sub>2</sub></td><td>Enlarged</td><td>Real, inverted</td></tr><tr><td>At F<sub>1</sub></td><td>At infinity</td><td>—</td><td>No finite image</td></tr><tr><td>Between O and F<sub>1</sub></td><td>Same side as object</td><td>Enlarged</td><td>Virtual, erect</td></tr></tbody></table><p>A concave lens always forms a virtual, erect and diminished image on the same side as the object.</p><h3>Sign convention and formulae for lenses</h3><p>Distances are measured from the optical centre. The focal length of a convex lens is positive; of a concave lens, negative. Object distance u is negative.</p><div class='formula'>\\[\\frac{1}{v}-\\frac{1}{u}=\\frac{1}{f},\\qquad m=\\frac{h'}{h}=\\frac{v}{u},\\qquad P=\\frac{1}{f}\\ (f\\text{ in m})\\]</div><p>The SI unit of power is the dioptre (D). 1 D is the power of a lens of focal length 1 m. Convex lenses have positive power; concave lenses have negative power. For thin lenses in contact, P = P<sub>1</sub> + P<sub>2</sub> + …</p><h3>Real-world uses</h3><ul><li>Convex lenses: cameras, magnifying glasses, projectors, the eye's lens.</li><li>Concave lenses: peepholes, some spectacles, spreading a beam.</li><li>The lens formula is used by opticians together with power in dioptres.</li></ul>",
   "exam_points": [
     "Always write the sign of u, f and R before substituting in a formula.",
     "Mirror formula: 1/v + 1/u = 1/f. Lens formula: 1/v − 1/u = 1/f.",
@@ -79,43 +79,53 @@
   "formulas": [
     {
       "name": "Laws of reflection",
-      "expr": "∠i = ∠r"
+      "expr": "∠i = ∠r",
+      "latex": "\\angle i = \\angle r"
     },
     {
       "name": "Mirror relation",
-      "expr": "R = 2f"
+      "expr": "R = 2f",
+      "latex": "R = 2f"
     },
     {
       "name": "Mirror formula",
-      "expr": "1/v + 1/u = 1/f"
+      "expr": "1/v + 1/u = 1/f",
+      "latex": "\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}"
     },
     {
       "name": "Mirror magnification",
-      "expr": "m = h′/h = −v/u"
+      "expr": "m = h′/h = −v/u",
+      "latex": "m = \\frac{h'}{h} = -\\frac{v}{u}"
     },
     {
       "name": "Absolute refractive index",
-      "expr": "n = c/v"
+      "expr": "n = c/v",
+      "latex": "n = \\frac{c}{v}"
     },
     {
       "name": "Snell's law",
-      "expr": "n1 sin i = n2 sin r"
+      "expr": "n1 sin i = n2 sin r",
+      "latex": "n_1 \\sin i = n_2 \\sin r"
     },
     {
       "name": "Lens formula",
-      "expr": "1/v − 1/u = 1/f"
+      "expr": "1/v − 1/u = 1/f",
+      "latex": "\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}"
     },
     {
       "name": "Lens magnification",
-      "expr": "m = h′/h = v/u"
+      "expr": "m = h′/h = v/u",
+      "latex": "m = \\frac{h'}{h} = \\frac{v}{u}"
     },
     {
       "name": "Power",
-      "expr": "P = 1/f (f in m); unit: dioptre (D)"
+      "expr": "P = 1/f (f in m); unit: dioptre (D)",
+      "latex": "P = \\frac{1}{f}\\quad (f \\text{ in m});\\ \\text{unit: dioptre (D)}"
     },
     {
       "name": "Lenses in contact",
-      "expr": "P = P1 + P2 + …"
+      "expr": "P = P1 + P2 + …",
+      "latex": "P = P_1 + P_2 + \\cdots"
     }
   ],
   "solved_examples": [
@@ -1217,5 +1227,11 @@
     "1/v − 1/u = 1/f; m = v/u for lenses.",
     "n = c/v; denser medium → smaller speed → ray bends towards the normal.",
     "P = 1/f (f in m). Convex: +P. Concave: −P."
+  ],
+  "applications": [
+    "Headlights and torches use concave mirrors to send a nearly parallel beam.",
+    "Vehicle rear-view mirrors are convex so the driver sees an erect, wide view.",
+    "A magnifying glass is a convex lens used with the object inside the focal length.",
+    "Opticians write lens power in dioptres, which add when thin lenses are placed in contact."
   ]
 }

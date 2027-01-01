@@ -11,25 +11,9 @@ SITE = ROOT / "_site"
 WEB = ROOT / "WEBSITE"
 CURRICULUM = json.loads((ROOT / "RESEARCH/curriculum.json").read_text())
 
-PILOTS = {
-    "C10-PHY-CH09": {
-        "json": ROOT / "content/C10-PHY-CH09/chapter.json",
-        "slug": "light-reflection-refraction",
-        "class_dir": "CLASS-10/PHYSICS",
-        "sims": [
-            ("Ray diagram bench", "simulations/light-ray-bench.html"),
-            ("Snell's law demo", "simulations/snell-refraction.html"),
-        ],
-    },
-    "C8-MATH-P1-CH01": {
-        "json": ROOT / "content/C8-MATH-P1-CH01/chapter.json",
-        "slug": "a-square-and-a-cube",
-        "class_dir": "CLASS-8/MATHEMATICS",
-        "sims": [
-            ("Square and cube lab", "simulations/square-cube-lab.html"),
-        ],
-    },
-}
+import sys
+sys.path.insert(0, str(ROOT / "scripts"))
+from published import PUBLISHED as PILOTS
 
 PDFS = [
     ("Study PDF", "STUDY-PDF", "{slug}-study.pdf"),
@@ -84,6 +68,7 @@ def shell(title: str, body: str, depth: int, extra_head: str = "", chapter_id: s
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap">
   <link rel="stylesheet" href="{css}">
+  <link rel="stylesheet" href="{href_from(depth, "vendor/katex/katex.min.css")}">
   {extra_head}
 </head>
 <body{data_attr}>
@@ -114,6 +99,22 @@ def shell(title: str, body: str, depth: int, extra_head: str = "", chapter_id: s
     </div>
   </footer>
   <script src="{js}"></script>
+  <script defer src="{href_from(depth, "vendor/katex/katex.min.js")}"></script>
+  <script defer src="{href_from(depth, "vendor/katex/auto-render.min.js")}"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {{
+      if (window.renderMathInElement) {{
+        renderMathInElement(document.body, {{
+          delimiters: [
+            {{left: "$$", right: "$$", display: true}},
+            {{left: "\\\\[", right: "\\\\]", display: true}},
+            {{left: "\\\\(", right: "\\\\)", display: false}}
+          ],
+          throwOnError: false
+        }});
+      }}
+    }});
+  </script>
 </body>
 </html>
 """
@@ -146,7 +147,7 @@ def build_home(all_ch):
     <section class="hero">
       <p class="kicker">Academic session 2026-27</p>
       <h1>Physics and Mathematics, chapter by chapter.</h1>
-      <p class="lede">A free learning site for Classes 8, 9 and 10. Every chapter from the current NCERT books is listed. Two pilot chapters are fully ready; the rest are marked coming soon.</p>
+      <p class="lede">A free learning site for Classes 8, 9 and 10. Every chapter from the current NCERT books is listed. Ready chapters have full lessons; the rest are marked coming soon.</p>
       <p><a class="btn btn-primary" href="search/index.html">Search chapters</a>
          <a class="btn" href="dashboard/index.html">Open dashboard</a></p>
     </section>
@@ -236,6 +237,58 @@ def chapter_nav(prev_ch, next_ch, depth):
     return f'<nav class="chapter-nav" aria-label="Chapter">{left}{right}</nav>'
 
 
+def markdown_to_html(md: str) -> str:
+    lines = md.splitlines()
+    out = []
+    in_list = False
+    in_math = False
+    math = []
+    para = []
+
+    def flush_para():
+        nonlocal para
+        if para:
+            out.append("<p>" + " ".join(para) + "</p>")
+            para = []
+
+    def close_list():
+        nonlocal in_list
+        if in_list:
+            out.append("</ul>")
+            in_list = False
+
+    for line in lines:
+        if line.strip() == "$$":
+            flush_para(); close_list()
+            if in_math:
+                out.append("<div class='formula'>\\[" + " ".join(math) + "\\]</div>")
+                math = []
+                in_math = False
+            else:
+                in_math = True
+            continue
+        if in_math:
+            math.append(line.strip())
+            continue
+        if line.startswith("### "):
+            flush_para(); close_list()
+            out.append(f"<h3>{line[4:]}</h3>")
+        elif line.startswith("- "):
+            flush_para()
+            if not in_list:
+                out.append("<ul>")
+                in_list = True
+            item = line[2:].replace("**", "")
+            out.append(f"<li>{item}</li>")
+        elif not line.strip():
+            flush_para(); close_list()
+        else:
+            close_list()
+            para.append(line.strip())
+    flush_para(); close_list()
+    return "\n".join(out)
+
+
 def published_page(ch, data, prev_ch, next_ch):
     depth = 2
     tabs = [
@@ -275,9 +328,15 @@ def published_page(ch, data, prev_ch, next_ch):
     extra = "".join(f"<li>{h}</li>" for h in data["homework"]["extra"])
     downloads = pdf_links(ch["id"], depth)
 
+    learn_body = data["learn_html"]
+    formula_html = "".join(
+        f"<div class='formula'>\\[{f.get('latex') or f['expr']}\\]</div>"
+        for f in data["formulas"]
+    )
     panels = f"""
     <section class="panel" data-panel="learn">
-      <div class="card">{data['learn_html']}</div>
+      <div class="card">{learn_body}</div>
+      <div class="card"><h2>Formulae</h2>{formula_html}</div>
       <h2>Interactive lesson</h2>
       <p><strong>Prerequisites:</strong> {'; '.join(data['prerequisites'])}</p>
       <div class="grid">{lesson_steps}</div>
@@ -338,7 +397,7 @@ def published_page(ch, data, prev_ch, next_ch):
     """
     body = f"""
     <section class="hero">
-      <p class="kicker">Class {ch['class']} · {ch['subject']} · Pilot chapter</p>
+      <p class="kicker">Class {ch['class']} · {ch['subject']} · Ready chapter</p>
       <h1>{ch['title']}</h1>
       <p class="lede">{ch['ncert_book']} · NCERT Chapter {ch['ncert_chapter_no']}{' · Part ' + ch['part'] if ch.get('part') else ''}</p>
     </section>
@@ -376,6 +435,8 @@ def copy_assets():
     shutil.copytree(WEB / "css", SITE / "css", dirs_exist_ok=True)
     shutil.copytree(WEB / "js", SITE / "js", dirs_exist_ok=True)
     shutil.copytree(WEB / "simulations", SITE / "simulations", dirs_exist_ok=True)
+    if (WEB / "vendor").exists():
+        shutil.copytree(WEB / "vendor", SITE / "vendor", dirs_exist_ok=True)
     for meta in PILOTS.values():
         src = ROOT / meta["class_dir"]
         dst = SITE / "files" / meta["class_dir"]
@@ -383,13 +444,14 @@ def copy_assets():
             shutil.copytree(src, dst, dirs_exist_ok=True)
     (SITE / ".nojekyll").write_text("")
     # copy simulations into class folders for the requested layout
-    light_dir = ROOT / "CLASS-10/PHYSICS/SIMULATIONS"
-    math_dir = ROOT / "CLASS-8/MATHEMATICS/SIMULATIONS"
-    light_dir.mkdir(parents=True, exist_ok=True)
-    math_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copy(WEB / "simulations/light-ray-bench.html", light_dir / "light-ray-bench.html")
-    shutil.copy(WEB / "simulations/snell-refraction.html", light_dir / "snell-refraction.html")
-    shutil.copy(WEB / "simulations/square-cube-lab.html", math_dir / "square-cube-lab.html")
+    for meta in PILOTS.values():
+        sim_dir = ROOT / meta["class_dir"] / "SIMULATIONS"
+        sim_dir.mkdir(parents=True, exist_ok=True)
+        for _title, src in meta["sims"]:
+            name = Path(src).name
+            source = WEB / src
+            if source.exists():
+                shutil.copy(source, sim_dir / name)
     # lesson and concept map files
     for cid, meta in PILOTS.items():
         data = json.loads(meta["json"].read_text())

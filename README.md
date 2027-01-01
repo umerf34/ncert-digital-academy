@@ -58,8 +58,12 @@ PDF source is the chapter JSON plus `scripts/generate_pdfs.py`.
 
 ```bash
 python3 scripts/fill_questions.py
+python3 scripts/fill_questions_batch2.py
+python3 scripts/apply_latex.py
 python3 scripts/generate_pdfs.py
 ```
+
+Lesson prose is also exported to `content/<CHAPTER-ID>/learn.md`, separate from the site layout. Formulae carry a `latex` field. The website renders that LaTeX with self-hosted KaTeX. PDFs typeset the same LaTeX with matplotlib mathtext.
 
 The GitHub Actions workflow regenerates PDFs, runs QA, builds the site and deploys to Pages on every push to `main`.
 

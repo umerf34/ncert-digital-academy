@@ -1,0 +1,1161 @@
+{
+  "id": "C10-PHY-CH12",
+  "class": 10,
+  "subject": "Physics",
+  "title": "Magnetic Effects of Electric Current",
+  "ncert_book": "Science — Textbook for Class X",
+  "ncert_chapter_no": 12,
+  "objectives": [
+    "Draw magnetic field lines and state their properties.",
+    "Find the direction of the magnetic field due to a straight wire, a loop and a solenoid.",
+    "Apply Fleming's left-hand rule.",
+    "Distinguish AC and DC.",
+    "Describe domestic circuits, earthing and fuses."
+  ],
+  "prerequisites": [
+    "A compass needle points north-south.",
+    "Electric current and simple circuits from the previous chapter."
+  ],
+  "learn_html": "<p>A magnet has a north pole and a south pole. Like poles repel; unlike poles attract. The region around a magnet where its force can be felt is the magnetic field. Field lines show the direction of the field. Outside a bar magnet they run from the north pole to the south pole. Field lines never cross. Crowded lines mean a stronger field.</p><h3>Field due to a current</h3><p>A current-carrying conductor produces a magnetic field. Around a straight wire the field lines are concentric circles. The right-hand thumb rule gives the direction: if the thumb points in the direction of current, the curled fingers give the direction of the field.</p><p>For a circular loop, the field at the centre is strong and the loop acts like a thin magnet. A solenoid is a long coil of many turns. Inside a long solenoid the field is nearly uniform, like the field of a bar magnet. An electromagnet is a solenoid with a soft-iron core.</p><h3>Force on a current-carrying conductor</h3><p>A magnetic field exerts a force on a current-carrying conductor. The force is largest when the current is perpendicular to the field. Fleming's left-hand rule: stretch the thumb, forefinger and middle finger of the left hand at right angles. Forefinger: field. Middle finger: current. Thumb: force or motion.</p><p>The electric motor, generator and electromagnetic induction are in the NCERT chapter, but CBSE 2026-27 treats motor, electromagnetic induction and electric generator as formative only. They are labelled formative on this site and are not treated as year-end exam topics.</p><h3>AC and DC</h3><p>Direct current flows in one direction. Alternating current reverses direction periodically. In India the domestic supply is AC of frequency 50 Hz, so the time period is \\(T = \\frac{1}{f}\\) = 0.020 s. The potential difference between live and neutral is 220 V.</p><div class='formula'>\\[T = \\frac{1}{f}\\]</div><h3>Domestic circuits</h3><p>Live wire is usually red or brown; neutral is black or light blue; earth is green. Appliances are connected in parallel. A 15 A circuit is used for heavy appliances and a 5 A circuit for lights and fans. The earth wire keeps the metal body of an appliance at earth potential and reduces the risk of shock. A fuse melts if the current is too high, including during a short circuit. Overloading happens when too many appliances are connected or when live and neutral touch directly.</p>",
+  "exam_points": [
+    "Field lines never intersect and form closed curves.",
+    "Right-hand thumb rule: thumb current, fingers field.",
+    "Fleming's left-hand rule: field, current, force.",
+    "Domestic AC in India: 50 Hz, 220 V.",
+    "T = 1/f.",
+    "Earth wire and fuse are safety devices.",
+    "Motor, induction and generator are formative only for CBSE 2026-27."
+  ],
+  "definitions": [
+    {
+      "term": "Magnetic field",
+      "meaning": "Region around a magnet or a current where magnetic force can be detected."
+    },
+    {
+      "term": "Magnetic field lines",
+      "meaning": "Curves that show the direction of the magnetic field."
+    },
+    {
+      "term": "Solenoid",
+      "meaning": "A long coil of many circular turns of insulated wire."
+    },
+    {
+      "term": "Electromagnet",
+      "meaning": "A solenoid with a soft-iron core that acts as a magnet while current flows."
+    },
+    {
+      "term": "Direct current",
+      "meaning": "Current that flows in one direction only."
+    },
+    {
+      "term": "Alternating current",
+      "meaning": "Current that reverses direction periodically."
+    },
+    {
+      "term": "Short circuit",
+      "meaning": "A fault in which live and neutral wires touch and a large current flows."
+    },
+    {
+      "term": "Overloading",
+      "meaning": "Drawing more current than a circuit is designed to carry."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Right-hand thumb rule",
+      "expr": "Thumb: current; curled fingers: magnetic field",
+      "latex": "\\text{Thumb: current; curled fingers: magnetic field}"
+    },
+    {
+      "name": "Fleming's left-hand rule",
+      "expr": "Forefinger: field; middle finger: current; thumb: force",
+      "latex": "\\text{Forefinger: field; middle finger: current; thumb: force}"
+    },
+    {
+      "name": "Frequency and period",
+      "expr": "T = 1/f",
+      "latex": "T = \\frac{1}{f}"
+    },
+    {
+      "name": "Domestic supply in India",
+      "expr": "220 V AC, 50 Hz",
+      "latex": "220\\,\\text{V AC},\\ 50\\,\\text{Hz}"
+    },
+    {
+      "name": "Current from power",
+      "expr": "I = P/V",
+      "latex": "I = \\frac{P}{V}"
+    }
+  ],
+  "applications": [
+    "A compass uses Earth's magnetic field.",
+    "Electromagnets lift scrap iron and work electric bells.",
+    "Domestic wiring uses parallel connections, fuses and earthing.",
+    "MRI uses magnetic fields for medical imaging."
+  ],
+  "solved_examples": [
+    {
+      "id": "M-SE-1",
+      "q": "The frequency of AC in India is 50 Hz. Find the time period.",
+      "steps": [
+        "T = 1/f = 1/50 = 0.020 s."
+      ],
+      "answer": "0.020 s",
+      "check": {
+        "type": "period",
+        "f": 50,
+        "T": 0.02
+      }
+    },
+    {
+      "id": "M-SE-2",
+      "q": "A current in a horizontal wire flows from east to west. Using the right-hand thumb rule, what is the field direction at a point directly below the wire?",
+      "steps": [
+        "Point the right thumb from east to west, the direction of the current.",
+        "The curled fingers give the field direction.",
+        "At a point directly below the wire, the field points towards the south.",
+        "At a point directly above the wire, the field points towards the north."
+      ],
+      "answer": "Towards the south",
+      "check": {
+        "type": "direction",
+        "value": "south"
+      }
+    },
+    {
+      "id": "M-SE-3",
+      "q": "An electric oven rated 2.0 kW is connected to a 220 V, 5 A circuit. Find the current drawn and state whether the fuse is suitable.",
+      "steps": [
+        "P = 2000 W, V = 220 V.",
+        "I = P/V = 2000/220 = 9.09 A.",
+        "9.09 A is greater than 5 A, so the 5 A fuse will melt. The oven needs a higher-rated circuit."
+      ],
+      "answer": "About 9.09 A; the 5 A fuse is not suitable",
+      "check": {
+        "type": "current_pv",
+        "P": 2000,
+        "V": 220,
+        "I": 9.0909
+      }
+    },
+    {
+      "id": "M-SE-4",
+      "q": "If AC has a time period of 0.025 s, find its frequency.",
+      "steps": [
+        "f = 1/T = 1/0.025 = 40 Hz."
+      ],
+      "answer": "40 Hz",
+      "check": {
+        "type": "period",
+        "f": 40,
+        "T": 0.025
+      }
+    },
+    {
+      "id": "M-SE-5",
+      "q": "A 1000 W appliance works on 220 V. Find the current.",
+      "steps": [
+        "I = P/V = 1000/220 = 4.55 A."
+      ],
+      "answer": "4.55 A",
+      "check": {
+        "type": "current_pv",
+        "P": 1000,
+        "V": 220,
+        "I": 4.5455
+      }
+    },
+    {
+      "id": "M-SE-6",
+      "q": "Formative: a generator coil rotates at 50 revolutions per second. What is the frequency of the induced AC?",
+      "steps": [
+        "This item is formative only for CBSE 2026-27.",
+        "One revolution produces one cycle, so f = 50 Hz."
+      ],
+      "answer": "50 Hz (formative)",
+      "check": {
+        "type": "period",
+        "f": 50,
+        "T": 0.02
+      }
+    }
+  ],
+  "numericals": [
+    {
+      "id": "G1",
+      "type": "period",
+      "f": 50,
+      "T": 0.02
+    },
+    {
+      "id": "G2",
+      "type": "period",
+      "f": 25,
+      "T": 0.04
+    },
+    {
+      "id": "G3",
+      "type": "current_pv",
+      "P": 2200,
+      "V": 220,
+      "I": 10.0
+    },
+    {
+      "id": "G4",
+      "type": "current_pv",
+      "P": 60,
+      "V": 220,
+      "I": 0.2727
+    }
+  ],
+  "lesson_steps": [
+    {
+      "title": "See the field",
+      "body": "Sprinkle iron filings around a bar magnet. The pattern is the magnetic field. Lines leave the north pole and enter the south pole outside the magnet."
+    },
+    {
+      "title": "Current makes a field",
+      "body": "Open the field simulator. A straight wire gives circles. Reverse the current and the arrows reverse."
+    },
+    {
+      "title": "Loop and solenoid",
+      "body": "A loop behaves like a thin magnet. A solenoid has a nearly uniform field inside."
+    },
+    {
+      "title": "Left-hand rule",
+      "body": "Use Fleming's left-hand rule for the force on a current-carrying wire. The motor demo is formative."
+    },
+    {
+      "title": "AC at home",
+      "body": "Indian mains is 220 V, 50 Hz. T = 0.020 s."
+    },
+    {
+      "title": "Stay safe",
+      "body": "Earth wire, fuse, and no overloading. Appliances are connected in parallel."
+    }
+  ],
+  "activity": {
+    "title": "Compass and wire",
+    "steps": [
+      "Place a compass near a straight wire connected to a cell and a switch. Close the switch and watch the needle.",
+      "Reverse the cell connections and observe the needle again.",
+      "Never connect a wire directly across a mains socket."
+    ]
+  },
+  "knowledge_check": [
+    {
+      "q": "What is the frequency of domestic AC in India?",
+      "a": "50 Hz."
+    },
+    {
+      "q": "Which hand rule gives the force on a current-carrying conductor?",
+      "a": "Fleming's left-hand rule."
+    },
+    {
+      "q": "Why is an earth wire used?",
+      "a": "It keeps the metal body of an appliance at earth potential and reduces shock risk."
+    }
+  ],
+  "summary": [
+    "Magnetic field lines form closed curves and never cross.",
+    "A current produces a magnetic field; the right-hand thumb rule gives its direction.",
+    "A solenoid behaves like a bar magnet.",
+    "Fleming's left-hand rule gives the force on a current-carrying conductor.",
+    "Domestic supply in India is 220 V AC at 50 Hz.",
+    "Fuse and earth wire are safety devices.",
+    "Motor, induction and generator are formative only in CBSE 2026-27."
+  ],
+  "concept_map_mermaid": "flowchart TD\n  Mag[Magnet] --> Lines[Field lines]\n  I[Current] --> Field[Magnetic field]\n  Field --> Wire[Straight wire: circles]\n  Field --> Loop[Circular loop]\n  Field --> Sol[Solenoid]\n  Field --> Force[Force on conductor]\n  Force --> Left[Fleming left-hand rule]\n  Force --> Motor[Motor: formative]\n  AC[AC 50 Hz] --> Home[Domestic circuit]\n  Home --> Fuse[Fuse]\n  Home --> Earth[Earth wire]",
+  "revision_points": [
+    "Field lines never intersect.",
+    "Right-hand thumb rule for field direction.",
+    "Solenoid field inside is nearly uniform.",
+    "Fleming's left-hand rule for force.",
+    "India: 220 V, 50 Hz, T = 0.020 s.",
+    "Fuse and earthing protect the circuit and the user.",
+    "Motor and generator: formative only."
+  ],
+  "mcq": [
+    {
+      "q": "Magnetic field lines outside a bar magnet run from",
+      "options": [
+        "south to north",
+        "north to south",
+        "east to west",
+        "the centre outward only"
+      ],
+      "answer": 1,
+      "explanation": "By convention, field lines leave the north pole and enter the south pole outside the magnet."
+    },
+    {
+      "q": "Magnetic field lines",
+      "options": [
+        "cross each other",
+        "never cross",
+        "are always straight",
+        "start at infinity only"
+      ],
+      "answer": 1,
+      "explanation": "Crossing would mean two directions at one point."
+    },
+    {
+      "q": "Crowded field lines mean the field is",
+      "options": [
+        "weaker",
+        "stronger",
+        "zero",
+        "electric"
+      ],
+      "answer": 1,
+      "explanation": "The density of lines shows field strength."
+    },
+    {
+      "q": "A compass needle is",
+      "options": [
+        "a charged rod",
+        "a small magnet",
+        "a fuse",
+        "a solenoid only"
+      ],
+      "answer": 1,
+      "explanation": "It aligns with the magnetic field."
+    },
+    {
+      "q": "A current-carrying wire produces",
+      "options": [
+        "only heat",
+        "a magnetic field",
+        "only light",
+        "no field"
+      ],
+      "answer": 1,
+      "explanation": "Oersted's observation."
+    },
+    {
+      "q": "Field lines around a straight current-carrying wire are",
+      "options": [
+        "straight lines",
+        "concentric circles",
+        "parabolas",
+        "random dots"
+      ],
+      "answer": 1,
+      "explanation": "The field circles the wire."
+    },
+    {
+      "q": "The right-hand thumb rule gives",
+      "options": [
+        "force on a wire",
+        "direction of magnetic field due to current",
+        "resistance",
+        "power"
+      ],
+      "answer": 1,
+      "explanation": "Thumb: current; fingers: field."
+    },
+    {
+      "q": "A solenoid carrying current behaves like a",
+      "options": [
+        "charged sphere",
+        "bar magnet",
+        "fuse",
+        "lens"
+      ],
+      "answer": 1,
+      "explanation": "One end acts as north and the other as south."
+    },
+    {
+      "q": "The field inside a long solenoid is",
+      "options": [
+        "zero",
+        "nearly uniform",
+        "circular only",
+        "always changing randomly"
+      ],
+      "answer": 1,
+      "explanation": "Field lines inside are nearly parallel."
+    },
+    {
+      "q": "An electromagnet often has a core of",
+      "options": [
+        "wood",
+        "soft iron",
+        "glass",
+        "rubber"
+      ],
+      "answer": 1,
+      "explanation": "Soft iron is strongly magnetised and demagnetised easily."
+    },
+    {
+      "q": "Fleming's left-hand rule gives the direction of",
+      "options": [
+        "magnetic field due to a wire",
+        "force on a current-carrying conductor",
+        "current in a cell",
+        "induced charge only"
+      ],
+      "answer": 1,
+      "explanation": "Forefinger field, middle finger current, thumb force."
+    },
+    {
+      "q": "In Fleming's left-hand rule, the forefinger shows",
+      "options": [
+        "current",
+        "magnetic field",
+        "force",
+        "voltage"
+      ],
+      "answer": 1,
+      "explanation": "Field direction."
+    },
+    {
+      "q": "The force on a current-carrying conductor is largest when current and field are",
+      "options": [
+        "parallel",
+        "perpendicular",
+        "at 0°",
+        "unrelated"
+      ],
+      "answer": 1,
+      "explanation": "The force is maximum at 90°."
+    },
+    {
+      "q": "Direct current",
+      "options": [
+        "reverses every second",
+        "flows in one direction",
+        "has frequency 50 Hz always",
+        "exists only in magnets"
+      ],
+      "answer": 1,
+      "explanation": "DC does not reverse."
+    },
+    {
+      "q": "Alternating current",
+      "options": [
+        "flows only one way",
+        "reverses direction periodically",
+        "is produced only by a cell",
+        "has zero frequency"
+      ],
+      "answer": 1,
+      "explanation": "AC changes direction periodically."
+    },
+    {
+      "q": "Frequency of domestic AC in India is",
+      "options": [
+        "60 Hz",
+        "50 Hz",
+        "220 Hz",
+        "5 Hz"
+      ],
+      "answer": 1,
+      "explanation": "Indian mains is 50 Hz."
+    },
+    {
+      "q": "Time period of 50 Hz AC is",
+      "options": [
+        "50 s",
+        "0.02 s",
+        "0.5 s",
+        "2 s"
+      ],
+      "answer": 1,
+      "explanation": "T = 1/f = 0.02 s."
+    },
+    {
+      "q": "Potential difference between live and neutral in India is",
+      "options": [
+        "5 V",
+        "220 V",
+        "50 V",
+        "15 V"
+      ],
+      "answer": 1,
+      "explanation": "Domestic supply is 220 V."
+    },
+    {
+      "q": "The earth wire is usually",
+      "options": [
+        "red",
+        "green",
+        "black",
+        "blue only"
+      ],
+      "answer": 1,
+      "explanation": "Green insulation is used for earth."
+    },
+    {
+      "q": "Appliances in a house are connected in",
+      "options": [
+        "series",
+        "parallel",
+        "open circuit",
+        "a single fuse only"
+      ],
+      "answer": 1,
+      "explanation": "Each appliance then gets 220 V."
+    },
+    {
+      "q": "A fuse is connected in the",
+      "options": [
+        "earth wire only",
+        "live wire",
+        "neutral only always",
+        "appliance body only"
+      ],
+      "answer": 1,
+      "explanation": "It must break the live supply if current is too high."
+    },
+    {
+      "q": "A short circuit happens when",
+      "options": [
+        "the switch is open",
+        "live and neutral touch directly",
+        "the earth wire is connected",
+        "the voltage is 220 V normally"
+      ],
+      "answer": 1,
+      "explanation": "Resistance becomes very small and current becomes very large."
+    },
+    {
+      "q": "Overloading can be caused by",
+      "options": [
+        "one low-power bulb",
+        "too many appliances on one socket",
+        "an open switch",
+        "a compass"
+      ],
+      "answer": 1,
+      "explanation": "The total current exceeds the rating."
+    },
+    {
+      "q": "A 15 A circuit is used for",
+      "options": [
+        "only a night lamp",
+        "heavy appliances such as a geyser",
+        "the earth wire",
+        "a compass"
+      ],
+      "answer": 1,
+      "explanation": "Higher current rating for high-power devices."
+    },
+    {
+      "q": "Earthing protects the user because the metal body is kept at",
+      "options": [
+        "220 V",
+        "earth potential",
+        "50 Hz",
+        "infinite potential"
+      ],
+      "answer": 1,
+      "explanation": "Leakage current flows to earth instead of through the user."
+    },
+    {
+      "q": "If current in a wire is reversed, the magnetic field",
+      "options": [
+        "stays the same",
+        "reverses",
+        "becomes zero",
+        "becomes electric"
+      ],
+      "answer": 1,
+      "explanation": "Field direction depends on current direction."
+    },
+    {
+      "q": "MRI uses",
+      "options": [
+        "only lenses",
+        "magnetic fields of the body",
+        "only fuses",
+        "dispersion"
+      ],
+      "answer": 1,
+      "explanation": "Magnetic resonance imaging."
+    },
+    {
+      "q": "The motor, generator and electromagnetic induction are",
+      "options": [
+        "the only exam topics",
+        "formative only in CBSE 2026-27",
+        "not in NCERT",
+        "chemistry topics"
+      ],
+      "answer": 1,
+      "explanation": "They remain in the book but are formative for the year-end exam."
+    },
+    {
+      "q": "Like magnetic poles",
+      "options": [
+        "attract",
+        "repel",
+        "have no effect",
+        "become electric"
+      ],
+      "answer": 1,
+      "explanation": "North-north or south-south repel."
+    },
+    {
+      "q": "A 1000 W, 220 V appliance draws about",
+      "options": [
+        "4.55 A",
+        "220 A",
+        "1000 A",
+        "0.22 A"
+      ],
+      "answer": 0,
+      "explanation": "I = P/V ≈ 4.55 A."
+    },
+    {
+      "q": "A 2 kW oven on 220 V draws about",
+      "options": [
+        "9.09 A",
+        "2 A",
+        "220 A",
+        "5 A exactly"
+      ],
+      "answer": 0,
+      "explanation": "2000/220 ≈ 9.09 A, so a 5 A circuit is unsuitable."
+    },
+    {
+      "q": "Field lines form",
+      "options": [
+        "open curves that stop in space",
+        "closed curves",
+        "only straight lines",
+        "squares"
+      ],
+      "answer": 1,
+      "explanation": "Inside the magnet they continue from south to north."
+    }
+  ],
+  "test": [
+    {
+      "q": "T = 1/f. For f = 50 Hz, T is",
+      "options": [
+        "0.02 s",
+        "50 s",
+        "0.5 s",
+        "2 s"
+      ],
+      "answer": 0,
+      "explanation": "1/50 = 0.02 s."
+    },
+    {
+      "q": "Right-hand thumb rule: the thumb shows",
+      "options": [
+        "field",
+        "current",
+        "force",
+        "voltage"
+      ],
+      "answer": 1,
+      "explanation": "Thumb points along the current."
+    },
+    {
+      "q": "Fleming's left-hand rule uses the",
+      "options": [
+        "right hand",
+        "left hand",
+        "both feet",
+        "a compass only"
+      ],
+      "answer": 1,
+      "explanation": "It is the left-hand rule."
+    },
+    {
+      "q": "Domestic supply in India is",
+      "options": [
+        "DC 50 V",
+        "AC 220 V, 50 Hz",
+        "AC 5 V",
+        "DC 220 V"
+      ],
+      "answer": 1,
+      "explanation": "Standard Indian mains."
+    },
+    {
+      "q": "The earth wire is",
+      "options": [
+        "live",
+        "a safety wire",
+        "the fuse itself",
+        "always red"
+      ],
+      "answer": 1,
+      "explanation": "It reduces shock risk."
+    },
+    {
+      "q": "A fuse melts due to",
+      "options": [
+        "dispersion",
+        "heating by excess current",
+        "refraction",
+        "twinkling"
+      ],
+      "answer": 1,
+      "explanation": "Joule heating."
+    },
+    {
+      "q": "Inside a long solenoid the field is",
+      "options": [
+        "zero",
+        "nearly uniform",
+        "only circular",
+        "random"
+      ],
+      "answer": 1,
+      "explanation": "Like a bar magnet inside."
+    },
+    {
+      "q": "I = P/V. P = 2200 W, V = 220 V. I is",
+      "options": [
+        "10 A",
+        "1 A",
+        "220 A",
+        "0.1 A"
+      ],
+      "answer": 0,
+      "explanation": "2200/220 = 10 A."
+    },
+    {
+      "q": "Motor and generator in CBSE 2026-27 are",
+      "options": [
+        "summative only",
+        "formative only",
+        "deleted from NCERT",
+        "maths topics"
+      ],
+      "answer": 1,
+      "explanation": "Formative assessment only."
+    },
+    {
+      "q": "Field lines",
+      "options": [
+        "cross at poles",
+        "never intersect",
+        "are imaginary so they may cross",
+        "exist only in wires"
+      ],
+      "answer": 1,
+      "explanation": "Two directions at one point are impossible."
+    }
+  ],
+  "worksheet": {
+    "basic": {
+      "mcq": [
+        {
+          "q": "Magnetic field lines outside a bar magnet run from",
+          "options": [
+            "south to north",
+            "north to south",
+            "east to west",
+            "the centre outward only"
+          ],
+          "answer": 1,
+          "explanation": "By convention, field lines leave the north pole and enter the south pole outside the magnet."
+        },
+        {
+          "q": "Magnetic field lines",
+          "options": [
+            "cross each other",
+            "never cross",
+            "are always straight",
+            "start at infinity only"
+          ],
+          "answer": 1,
+          "explanation": "Crossing would mean two directions at one point."
+        },
+        {
+          "q": "Crowded field lines mean the field is",
+          "options": [
+            "weaker",
+            "stronger",
+            "zero",
+            "electric"
+          ],
+          "answer": 1,
+          "explanation": "The density of lines shows field strength."
+        },
+        {
+          "q": "A compass needle is",
+          "options": [
+            "a charged rod",
+            "a small magnet",
+            "a fuse",
+            "a solenoid only"
+          ],
+          "answer": 1,
+          "explanation": "It aligns with the magnetic field."
+        },
+        {
+          "q": "A current-carrying wire produces",
+          "options": [
+            "only heat",
+            "a magnetic field",
+            "only light",
+            "no field"
+          ],
+          "answer": 1,
+          "explanation": "Oersted's observation."
+        },
+        {
+          "q": "Field lines around a straight current-carrying wire are",
+          "options": [
+            "straight lines",
+            "concentric circles",
+            "parabolas",
+            "random dots"
+          ],
+          "answer": 1,
+          "explanation": "The field circles the wire."
+        }
+      ],
+      "fill": [
+        "Outside a bar magnet, field lines leave the ______ pole.",
+        "Outside a bar magnet, field lines enter the ______ pole.",
+        "Field lines around a straight wire are ______.",
+        "AC frequency in India is ______ Hz.",
+        "The earth wire is usually ______."
+      ],
+      "tf": [
+        "Magnetic field lines never cross.",
+        "Magnetic field lines cross at the poles.",
+        "A current-carrying solenoid acts like a bar magnet.",
+        "AC frequency in India is 50 Hz.",
+        "The earth wire is red."
+      ],
+      "match": [
+        [
+          "Field lines",
+          "Never cross"
+        ],
+        [
+          "Right-hand thumb rule",
+          "Field due to current"
+        ],
+        [
+          "Solenoid",
+          "Bar-magnet-like field"
+        ],
+        [
+          "Fuse",
+          "Safety device"
+        ]
+      ],
+      "vsa": [
+        "What is a magnetic field?",
+        "State one property of field lines.",
+        "Frequency of AC in India?",
+        "Colour of the earth wire?"
+      ],
+      "short": [
+        "State the right-hand thumb rule.",
+        "What is a solenoid?",
+        "Why are appliances connected in parallel?"
+      ],
+      "long": [
+        "Draw field lines of a bar magnet and state two properties.",
+        "Describe a domestic circuit."
+      ],
+      "numerical": [
+        "f = 50 Hz. Find T.",
+        "P = 1000 W, V = 220 V. Find I."
+      ],
+      "application": [
+        "Why is a fuse used?"
+      ],
+      "hots": [
+        "Why can field lines never intersect?"
+      ],
+      "case": [
+        "A compass is placed near a current-carrying wire. (a) What does the deflection show? (b) What happens if current is reversed? (c) Name the rule for field direction."
+      ]
+    },
+    "intermediate": {
+      "mcq": [
+        {
+          "q": "The right-hand thumb rule gives",
+          "options": [
+            "force on a wire",
+            "direction of magnetic field due to current",
+            "resistance",
+            "power"
+          ],
+          "answer": 1,
+          "explanation": "Thumb: current; fingers: field."
+        },
+        {
+          "q": "A solenoid carrying current behaves like a",
+          "options": [
+            "charged sphere",
+            "bar magnet",
+            "fuse",
+            "lens"
+          ],
+          "answer": 1,
+          "explanation": "One end acts as north and the other as south."
+        },
+        {
+          "q": "The field inside a long solenoid is",
+          "options": [
+            "zero",
+            "nearly uniform",
+            "circular only",
+            "always changing randomly"
+          ],
+          "answer": 1,
+          "explanation": "Field lines inside are nearly parallel."
+        },
+        {
+          "q": "An electromagnet often has a core of",
+          "options": [
+            "wood",
+            "soft iron",
+            "glass",
+            "rubber"
+          ],
+          "answer": 1,
+          "explanation": "Soft iron is strongly magnetised and demagnetised easily."
+        },
+        {
+          "q": "Fleming's left-hand rule gives the direction of",
+          "options": [
+            "magnetic field due to a wire",
+            "force on a current-carrying conductor",
+            "current in a cell",
+            "induced charge only"
+          ],
+          "answer": 1,
+          "explanation": "Forefinger field, middle finger current, thumb force."
+        },
+        {
+          "q": "In Fleming's left-hand rule, the forefinger shows",
+          "options": [
+            "current",
+            "magnetic field",
+            "force",
+            "voltage"
+          ],
+          "answer": 1,
+          "explanation": "Field direction."
+        }
+      ],
+      "fill": [
+        "A long coil of many turns is a ______.",
+        "Fleming's ______-hand rule gives the force on a conductor.",
+        "A ______ melts when current is too high."
+      ],
+      "tf": [
+        "Fleming's left-hand rule gives the direction of force.",
+        "DC reverses 50 times each second.",
+        "A fuse melts when the current is too high."
+      ],
+      "match": [
+        [
+          "AC",
+          "Reverses periodically"
+        ],
+        [
+          "DC",
+          "One direction"
+        ],
+        [
+          "Earth wire",
+          "Shock protection"
+        ]
+      ],
+      "vsa": [
+        "State Fleming's left-hand rule.",
+        "Define short circuit."
+      ],
+      "short": [
+        "Distinguish AC and DC.",
+        "Explain earthing.",
+        "What is overloading?"
+      ],
+      "long": [
+        "Explain the magnetic field of a straight wire, a loop and a solenoid.",
+        "Explain the force on a current-carrying conductor."
+      ],
+      "numerical": [
+        "T = 0.025 s. Find f.",
+        "2 kW oven on 220 V. Find I and comment on a 5 A fuse."
+      ],
+      "application": [
+        "Why is soft iron used in an electromagnet?"
+      ],
+      "hots": [
+        "Current east to west. Field direction below the wire?"
+      ],
+      "case": [
+        "A 5 A circuit supplies a 2 kW oven at 220 V. (a) Find I. (b) What happens to the fuse? (c) What precaution is needed?"
+      ]
+    },
+    "advanced": {
+      "mcq": [
+        {
+          "q": "The force on a current-carrying conductor is largest when current and field are",
+          "options": [
+            "parallel",
+            "perpendicular",
+            "at 0°",
+            "unrelated"
+          ],
+          "answer": 1,
+          "explanation": "The force is maximum at 90°."
+        },
+        {
+          "q": "Direct current",
+          "options": [
+            "reverses every second",
+            "flows in one direction",
+            "has frequency 50 Hz always",
+            "exists only in magnets"
+          ],
+          "answer": 1,
+          "explanation": "DC does not reverse."
+        },
+        {
+          "q": "Alternating current",
+          "options": [
+            "flows only one way",
+            "reverses direction periodically",
+            "is produced only by a cell",
+            "has zero frequency"
+          ],
+          "answer": 1,
+          "explanation": "AC changes direction periodically."
+        },
+        {
+          "q": "Frequency of domestic AC in India is",
+          "options": [
+            "60 Hz",
+            "50 Hz",
+            "220 Hz",
+            "5 Hz"
+          ],
+          "answer": 1,
+          "explanation": "Indian mains is 50 Hz."
+        },
+        {
+          "q": "Time period of 50 Hz AC is",
+          "options": [
+            "50 s",
+            "0.02 s",
+            "0.5 s",
+            "2 s"
+          ],
+          "answer": 1,
+          "explanation": "T = 1/f = 0.02 s."
+        },
+        {
+          "q": "Potential difference between live and neutral in India is",
+          "options": [
+            "5 V",
+            "220 V",
+            "50 V",
+            "15 V"
+          ],
+          "answer": 1,
+          "explanation": "Domestic supply is 220 V."
+        }
+      ],
+      "fill": [
+        "The time period of 50 Hz AC is ______ s.",
+        "Domestic appliances are connected in ______."
+      ],
+      "tf": [
+        "Motor and generator are summative topics in CBSE 2026-27.",
+        "Domestic appliances are connected in parallel."
+      ],
+      "match": [
+        [
+          "50 Hz",
+          "0.020 s"
+        ],
+        [
+          "220 V",
+          "Live to neutral"
+        ],
+        [
+          "Formative",
+          "Motor and generator"
+        ]
+      ],
+      "vsa": [
+        "Label motor and generator as summative or formative for CBSE 2026-27."
+      ],
+      "short": [
+        "A 2200 W heater on 220 V. Find I.",
+        "Explain why the field inside a solenoid is uniform."
+      ],
+      "long": [
+        "Describe safety measures in domestic circuits, including fuse, earthing and avoiding overload."
+      ],
+      "numerical": [
+        "f = 25 Hz. Find T.",
+        "P = 60 W, V = 220 V. Find I.",
+        "P = 2200 W, V = 220 V. Find I."
+      ],
+      "application": [
+        "How does MRI use magnetism?"
+      ],
+      "hots": [
+        "Formative: why does a current-carrying coil in a magnetic field rotate in a motor?"
+      ],
+      "case": [
+        "Live and neutral wires touch because insulation is damaged. (a) Name the fault. (b) What happens to current? (c) How does a fuse help? (d) Why is earthing still needed for metal appliances?"
+      ]
+    }
+  },
+  "homework": {
+    "homework": [
+      "Find T for 50 Hz.",
+      "State the right-hand thumb rule.",
+      "State Fleming's left-hand rule.",
+      "A 1500 W heater on 220 V. Find I.",
+      "Why is earthing needed?"
+    ],
+    "extra": [
+      "Current east to west: field direction above and below the wire.",
+      "Label motor and generator as formative for CBSE 2026-27."
+    ]
+  },
+  "fill_answers": {
+    "basic": [
+      "north",
+      "south",
+      "circles",
+      "50",
+      "green"
+    ],
+    "intermediate": [
+      "solenoid",
+      "left",
+      "fuse"
+    ],
+    "advanced": [
+      "0.020",
+      "parallel"
+    ]
+  },
+  "tf_answers": {
+    "basic": [
+      "True",
+      "False",
+      "True",
+      "True",
+      "False"
+    ],
+    "intermediate": [
+      "True",
+      "False",
+      "True"
+    ],
+    "advanced": [
+      "False",
+      "True"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 CHECKS
-Checked 784 internal/local links across 78 HTML files
-Found 22 PDFs in the built site
+Checked 1061 internal/local links across 89 HTML files
+Found 55 PDFs in the built site
 
 ERRORS
 none

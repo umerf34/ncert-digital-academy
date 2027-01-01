@@ -45,6 +45,93 @@ def snell_r(n1, n2, i_deg):
     return math.degrees(math.asin((n1 / n2) * math.sin(i)))
 
 
+def check_physics_num(cid, n):
+    t = n["type"]
+    nid = n.get("id", "?")
+    if t == "power":
+        if not almost(1 / n["f_m"], n["P"]):
+            fail(f"{cid} {nid}: power check failed")
+        else:
+            ok(f"{cid} {nid}: power check OK")
+    elif t == "myopia_power":
+        p = -1 / n["far_m"]
+        if not almost(p, n["P"], 1e-3):
+            fail(f"{cid} {nid}: myopia power {p} != {n['P']}")
+        else:
+            ok(f"{cid} {nid}: myopia power OK")
+    elif t == "hyper_power":
+        u = -n["object_m"]
+        v = -n["near_m"]
+        f = 1 / (1 / v - 1 / u)
+        p = 1 / f
+        if not almost(p, n["P"], 1e-3):
+            fail(f"{cid} {nid}: hypermetropia power {p} != {n['P']}")
+        else:
+            ok(f"{cid} {nid}: hypermetropia power OK")
+    elif t == "current":
+        if not almost(n["Q"] / n["t"], n["I"]):
+            fail(f"{cid} {nid}: current check failed")
+        else:
+            ok(f"{cid} {nid}: current check OK")
+    elif t == "ohm":
+        if not almost(n["V"] / n["R"], n["I"], 1e-3):
+            fail(f"{cid} {nid}: Ohm check failed")
+        else:
+            ok(f"{cid} {nid}: Ohm check OK")
+    elif t == "series":
+        if not almost(sum(n["Rs"]), n["R"]):
+            fail(f"{cid} {nid}: series check failed")
+        else:
+            ok(f"{cid} {nid}: series check OK")
+    elif t == "parallel":
+        r = 1 / sum(1 / x for x in n["Rs"])
+        if not almost(r, n["R"], 1e-3):
+            fail(f"{cid} {nid}: parallel check failed")
+        else:
+            ok(f"{cid} {nid}: parallel check OK")
+    elif t == "heat":
+        h = n["I"] ** 2 * n["R"] * n["t"]
+        if not almost(h, n["H"]):
+            fail(f"{cid} {nid}: heat check failed")
+        else:
+            ok(f"{cid} {nid}: heat check OK")
+    elif t == "kwh":
+        kwh = (n["P_W"] / 1000) * n["hours"]
+        joule = kwh * 3.6e6
+        if not almost(kwh, n["kwh"]) or not almost(joule, n["joule"], 1):
+            fail(f"{cid} {nid}: kWh check failed")
+        else:
+            ok(f"{cid} {nid}: kWh and joule check OK")
+    elif t == "power_vi":
+        if not almost(n["V"] * n["I"], n["P"]):
+            fail(f"{cid} {nid}: P=VI check failed")
+        else:
+            ok(f"{cid} {nid}: P=VI check OK")
+    elif t == "resistivity":
+        r = n["rho"] * n["l"] / n["A"]
+        if not almost(r, n["R"], 1e-6):
+            fail(f"{cid} {nid}: resistivity check failed")
+        else:
+            ok(f"{cid} {nid}: resistivity and units OK")
+    elif t == "period":
+        if not almost(1 / n["f"], n["T"], 1e-6):
+            fail(f"{cid} {nid}: period check failed")
+        else:
+            ok(f"{cid} {nid}: T=1/f OK")
+    elif t == "current_pv":
+        if not almost(n["P"] / n["V"], n["I"], 1e-3):
+            fail(f"{cid} {nid}: I=P/V check failed")
+        else:
+            ok(f"{cid} {nid}: I=P/V OK")
+    elif t == "direction":
+        if n.get("value") not in {"north", "south", "east", "west"}:
+            fail(f"{cid} {nid}: direction value missing")
+        else:
+            ok(f"{cid} {nid}: direction recorded as {n['value']}")
+    else:
+        fail(f"{cid} {nid}: unknown numerical type {t}")
+
+
 def verify_chapter(path: Path):
     data = json.loads(path.read_text())
     cid = data["id"]
@@ -119,6 +206,8 @@ def verify_chapter(path: Path):
                 fail(f"{cid} {ex['id']}: nearest sqrt mismatch")
             else:
                 ok(f"{cid} {ex['id']}: estimated root matches")
+        elif t:
+            check_physics_num(cid, {**chk, "id": ex["id"]})
 
     for n in data.get("numericals", []):
         t = n["type"]
@@ -183,6 +272,8 @@ def verify_chapter(path: Path):
                 fail(f"{cid} {n['id']}: cube numerical failed")
             else:
                 ok(f"{cid} {n['id']}: cube numerical OK")
+        else:
+            check_physics_num(cid, n)
 
     # Independent MCQ spot checks
     if cid == "C10-PHY-CH09":
@@ -208,6 +299,58 @@ def verify_chapter(path: Path):
             fail(f"{cid}: chapter test power key is wrong")
         else:
             ok(f"{cid}: chapter test power key verified")
+    if cid == "C10-PHY-CH10":
+        keys = {item["q"]: item["options"][item["answer"]] for item in data["mcq"]}
+        expect = {
+            "A lens of power −2.0 D has focal length": "−0.50 m",
+            "The correcting lens for a far point of 2 m has power": "−0.5 D",
+            "Myopia is corrected by a": "concave lens",
+        }
+        for qq, ans in expect.items():
+            if keys.get(qq) != ans:
+                fail(f"{cid}: MCQ key mismatch for '{qq}'")
+            else:
+                ok(f"{cid}: MCQ key verified for '{qq}'")
+        tkeys = {item["q"]: item["options"][item["answer"]] for item in data["test"]}
+        if tkeys.get("A lens of power +4.0 D has focal length") != "+25 cm":
+            fail(f"{cid}: chapter test power key is wrong")
+        else:
+            ok(f"{cid}: chapter test power key verified")
+    if cid == "C10-PHY-CH11":
+        keys = {item["q"]: item["options"][item["answer"]] for item in data["mcq"]}
+        expect = {
+            "Series resistance of 2 Ω and 3 Ω is": "5 Ω",
+            "Parallel resistance of 3 Ω and 6 Ω is": "2 Ω",
+            "If V = 12 V and R = 4 Ω, I is": "3 A",
+            "1 kWh equals": "3.6 × 10^6 J",
+        }
+        for qq, ans in expect.items():
+            if keys.get(qq) != ans:
+                fail(f"{cid}: MCQ key mismatch for '{qq}'")
+            else:
+                ok(f"{cid}: MCQ key verified for '{qq}'")
+        tkeys = {item["q"]: item["options"][item["answer"]] for item in data["test"]}
+        if tkeys.get("H = I²Rt. I = 2 A, R = 5 Ω, t = 10 s. H is") != "200 J":
+            fail(f"{cid}: chapter test heat key is wrong")
+        else:
+            ok(f"{cid}: chapter test heat key verified")
+    if cid == "C10-PHY-CH12":
+        keys = {item["q"]: item["options"][item["answer"]] for item in data["mcq"]}
+        expect = {
+            "Time period of 50 Hz AC is": "0.02 s",
+            "A 2 kW oven on 220 V draws about": "9.09 A",
+            "Frequency of domestic AC in India is": "50 Hz",
+        }
+        for qq, ans in expect.items():
+            if keys.get(qq) != ans:
+                fail(f"{cid}: MCQ key mismatch for '{qq}'")
+            else:
+                ok(f"{cid}: MCQ key verified for '{qq}'")
+        tkeys = {item["q"]: item["options"][item["answer"]] for item in data["test"]}
+        if tkeys.get("I = P/V. P = 2200 W, V = 220 V. I is") != "10 A":
+            fail(f"{cid}: chapter test current key is wrong")
+        else:
+            ok(f"{cid}: chapter test current key verified")
     if cid == "C8-MATH-P1-CH01":
         keys = {item["q"]: item["options"][item["answer"]] for item in data["mcq"]}
         expect = {
@@ -275,11 +418,12 @@ def check_links(site: Path):
 
 
 def check_pdfs_exist():
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from published import PUBLISHED
     expected = []
-    for class_dir, slug in (
-        (ROOT / "CLASS-10/PHYSICS", "light-reflection-refraction"),
-        (ROOT / "CLASS-8/MATHEMATICS", "a-square-and-a-cube"),
-    ):
+    for meta in PUBLISHED.values():
+        class_dir, slug = ROOT / meta["class_dir"], meta["slug"]
         for folder, name in (
             ("STUDY-PDF", f"{slug}-study.pdf"),
             ("LECTURE-NOTES", f"{slug}-lecture-notes.pdf"),
@@ -310,8 +454,8 @@ def main():
     args = ap.parse_args()
 
     if not args.links_only:
-        verify_chapter(ROOT / "content/C10-PHY-CH09/chapter.json")
-        verify_chapter(ROOT / "content/C8-MATH-P1-CH01/chapter.json")
+        for path in sorted((ROOT / "content").glob("*/chapter.json")):
+            verify_chapter(path)
         check_pdfs_exist()
         # curriculum count
         cur = json.loads((ROOT / "RESEARCH/curriculum.json").read_text())
