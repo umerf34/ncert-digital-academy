@@ -4,6 +4,8 @@ Academic session 2026-27. Status marks: ☐ not started, ◐ in progress, ✓ ap
 
 Pilot batch (this release): C10-PHY-CH09 and C8-MATH-P1-CH01 are marked approved after numerical, MCQ-key and link QA.
 
+Pages deploy retriggered: 2027-01-01 09:52 UTC, after Settings > Pages > Source was set to GitHub Actions.
+
 # Chapter Checklist — 2026-27
 
 All deliverables are initially not started. Use: ☐ not started, ◐ in progress, ✓ approved by QA, — not applicable.
